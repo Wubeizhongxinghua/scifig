@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the README weather workflow. Use --svg-only for a standard-library build."""
+"""Build the README weather workflow. Use --lang en for English and --svg-only for a standard-library build."""
 import argparse
 from pathlib import Path
 import shutil
@@ -8,7 +8,6 @@ import tempfile
 import xml.etree.ElementTree as ET
 
 W, H = 1000, 278
-STEM = "weather-workflow.zh-CN"
 INK, SUB, WIRE, RULE = "#203245", "#536477", "#586c7c", "#c6d0d5"
 BLUE, BL, PALE = "#476f95", "#a5c2d7", "#e8f1f7"
 GREEN, SEA, MINT = "#286f64", "#97c3b3", "#e2f1eb"
@@ -49,18 +48,20 @@ def arrow(parent, d, x, y):
     line(parent, d+f" M{x-7} {y-4} l7 4 -7 4", WIRE, 1.8)
 
 
-def structure(root):
+def structure(root, tr):
     g = group(root, "stage-headings")
-    for x, right, title in [(22,198,"观测站记录"), (222,390,"校对时区和时间戳"),
-                            (418,575,"检查数据质量"), (616,796,"按站点和小时合并"),
-                            (833,978,"输出文件")]:
-        label(g, x, 32, title, 21, INK, 650, "start")
+    for x, right, title in [(22,198,tr("Inputs", "观测站记录")),
+                            (222,390,tr("Check time zones", "校对时区和时间戳")),
+                            (418,575,tr("Quality checks", "检查数据质量")),
+                            (616,796,tr("Join by site & hour", "按站点和小时合并")),
+                            (833,978,tr("Output files", "输出文件"))]:
+        label(g, x, 32, title, tr(19, 21), INK, 650, "start")
         line(g, f"M{x} 45 H{right}", RULE, 1)
-    label(g, 198, 32, "同一时段", 15, SUB, 450, "end")
+    label(g, 198, 32, tr("Same period", "同一时段"), 15, SUB, 450, "end")
     line(g, "M22 170 H565 M842 170 H978", RULE, 1, stroke_dasharray="4 5")
     links = group(root, "data-flow")
     for y in [97,209]:
-        arrow(links, f"M152 {y} H252", 252, y)
+        arrow(links, f"M{tr(200, 152)} {y} H252", 252, y)
         arrow(links, f"M351 {y} H420", 420, y)
     line(links, "M553 97 H570 Q582 97 582 109 V141 Q582 153 594 153"
                 " M553 209 H570 Q582 209 582 197 V165 Q582 153 594 153", WIRE, 1.8)
@@ -69,14 +70,14 @@ def structure(root):
     arrow(links, "M799 153 H821 Q833 153 833 165 V197 Q833 209 845 209 H877", 877, 209)
 
 
-def observations(root):
+def observations(root, tr):
     temp = group(root, "temperature-source")
     line(temp, "M35 102 V79 a7 7 0 0 1 14 0 V102 A11 11 0 1 1 35 102 Z", BLUE, 1.35, PALE)
     line(temp, "M42 90 V111", BLUE, 5)
     dot(temp, 42, 111, 7.2, BLUE)
     for i in range(5):
         line(temp, f"M54 {77+6*i} h{9 if i%2==0 else 5}", BLUE, 1.4)
-    label(temp, 78, 104, "气温", 19, INK, 600, "start")
+    label(temp, 78, 104, tr("Temperature", "气温"), tr(17, 19), INK, 600, "start")
     label(temp, 22, 145, "temperature.csv", 17, BLUE, 500, "start", True)
     rain = group(root, "rainfall-source")
     for x, y, k in [(37,184,0.68),(51,184,0.68),(44,193,0.55)]:
@@ -86,11 +87,11 @@ def observations(root):
     line(rain, "M25 204 H63 L55 214 V231 H33 V214 Z", BLUE, 1.25, PALE)
     rect(rain, 34, 218, 20, 12, BL)
     line(rain, "M34 218 H54 M48 214 H55 M50 222 H55 M48 226 H55", BLUE, 1)
-    label(rain, 78, 216, "降水量", 19, INK, 600, "start")
+    label(rain, 78, 216, tr("Rainfall", "降水量"), tr(17, 19), INK, 600, "start")
     label(rain, 22, 257, "rain.csv", 17, BLUE, 500, "start", True)
 
 
-def clocks(root):
+def clocks(root, tr):
     for name, y in [("temperature-time",97), ("rainfall-time",209)]:
         g = group(root, name)
         globe = add(g, "g", transform=f"translate(290 {y-2})")
@@ -104,10 +105,10 @@ def clocks(root):
                  transform=f"rotate({a})")
         line(dial, "M0 -12 V0 L9 5", BLUE, 2.15)
         dot(dial, 0, 0, 2.4, BLUE)
-        label(g, 305, y+48, "核对时间", 17, SUB, 450)
+        label(g, 305, y+48, tr("Verify timestamps", "核对时间"), 17, SUB, 450)
 
 
-def checks(root):
+def checks(root, tr):
     # Schematic shapes only. Neither trace encodes measured values.
     temp = group(root,"reading-range")
     rect(temp,432,88,112,26,PALE)
@@ -117,39 +118,44 @@ def checks(root):
         dot(temp,x,y,2.6,BLUE)
     dot(temp,494,76,6.5,SAND,GOLD)
     dot(temp,494,76,2.8,GOLD)
-    label(temp,488,145,"读数是否超出范围")
+    label(temp,488,145,tr("Out of range?", "读数是否超出范围"))
     rain = group(root,"cumulative-rainfall")
     rect(rain,477,185,22,46,SAND)
     line(rain, "M477 185 v46 M499 185 v46", GOLD, 1, stroke_dasharray="3 4")
     line(rain, "M433 229 H448 V222 H465 V216 H477 M499 205 H516 V197 H533 V189 H543", BLUE, 2)
     for x, y in [(477,216),(499,205)]:
         dot(rain,x,y,3.2,"#fff",GOLD,1.6)
-    label(rain,488,257,"累计量是否中断")
+    label(rain,488,257,tr("Gaps in rain totals?", "累计量是否中断"))
 
 
-def merged_table(root):
+def merged_table(root, tr):
     g = group(root, "merge-by-station-hour")
     line(g, "M617 90 H794 M617 216 H794", WIRE, 1.3)
-    for x,t in [(639,"站点"),(681,"小时"),(722,"气温"),(768,"降水量")]:
-        label(g, x, 111, t, 15, INK, 550)
+    columns = [(tr(636, 639), tr("Site", "站点"), "#b1c0ca"),
+               (tr(675, 681), tr("Hour", "小时"), "#b1c0ca"),
+               (722, tr("Temp.", "气温"), BLUE),
+               (tr(770, 768), tr("Rain", "降水量"), BL)]
+    for x,t,_ in columns:
+        label(g, x, 111, t, tr(14, 15), INK, 550)
     line(g, "M617 120 H794", "#9dacb8", 1)
     for y in (144,168,192):
         line(g, f"M617 {y} H794", RULE, 0.8)
     for i,y in enumerate((132,156,180,204)):
-        for x,c in [(639,"#b1c0ca"),(681,"#b1c0ca"),(722,BLUE),(768,BL)]:
+        for x,_,c in columns:
             if i==3 and x==722:
                 label(g,x,209,"NA",15,GOLD,600,mono=True)
             else:
                 rect(g,x-12,y-3,24,6,c)
     line(g,"M722 221 V236", "#9aaab6", 0.95)
     dot(g,722,221,1.9,"#9aaab6")
-    label(g,704,257,"缺测用",16,SUB,450,"end")
+    label(g,704,257,tr("Use", "缺测用"),16,SUB,450,"end")
     label(g,722,257,"NA",16,GOLD,600,mono=True)
-    label(g,740,257,"标识",16,SUB,450,"start")
+    label(g,740,257,tr("if missing", "标识"),16,SUB,450,"start")
 
 
-def products(root):
-    for name, y, title in [("hourly-file",97,"逐小时记录"),("daily-file",209,"按日统计")]:
+def products(root, tr):
+    for name, y, title in [("hourly-file",97,tr("Hourly records", "逐小时记录")),
+                           ("daily-file",209,tr("Daily summary", "按日统计"))]:
         g=group(root,name)
         page=add(g,"g",transform=f"translate(907 {y})")
         line(page,"M-20 -24 H5 L17 -12 V22 H-20 Z", GREEN, 1.3, MINT)
@@ -169,16 +175,25 @@ def products(root):
         label(g,909,y+48,title,18,GREEN,600)
 
 
-def build():
+def build(lang="zh-CN"):
+    def tr(en, zh):
+        return zh if lang == "zh-CN" else en
+
     svg = ET.Element("svg", {"xmlns":"http://www.w3.org/2000/svg","width":str(W),"height":str(H),
-        "viewBox":f"0 0 {W} {H}","lang":"zh-CN","role":"img","aria-labelledby":"title desc"})
-    add(svg,"title", id="title").text = "观测站气温与降水量记录的处理流程"
-    add(svg,"desc", id="desc").text = (
+        "viewBox":f"0 0 {W} {H}","lang":lang,"role":"img","aria-labelledby":"title desc"})
+    add(svg,"title", id="title").text = tr(
+        "Processing temperature and rainfall records from weather stations",
+        "观测站气温与降水量记录的处理流程")
+    add(svg,"desc", id="desc").text = tr(
+        "The files temperature.csv and rain.csv cover the same period. Check the time zones "
+        "and timestamps in both files. Look for temperature readings outside the expected range "
+        "and gaps in cumulative rainfall records. Join the records by station and hour, mark "
+        "missing values as NA, and save hourly records and daily summaries in separate files.",
         "观测站同一时段的气温记录 temperature.csv 和降水量记录 rain.csv 都先校对时区和时间戳。"
         "随后检查气温读数是否超出范围、降水累计量是否中断。按站点和小时合并后，分别输出逐小时记录和按日统计两份文件。缺测用 NA 标识。")
     rect(svg,0,0,W,H,"#fff")
     for draw in (structure,observations,clocks,checks,merged_table,products):
-        draw(svg)
+        draw(svg, tr)
     ET.indent(svg)
     return ET.tostring(svg, encoding="utf-8", xml_declaration=True)
 
@@ -206,13 +221,14 @@ def render(source, executable=None):
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--lang",choices=("en","zh-CN"),default="zh-CN",help="Output language (default: zh-CN)")
     parser.add_argument("--svg-only",action="store_true")
     parser.add_argument("--chrome",help="Path to a Chrome or Chromium executable")
     parser.add_argument("--out",type=Path,default=Path("out"))
     args=parser.parse_args()
     args.out.mkdir(parents=True,exist_ok=True)
-    target=args.out.resolve()/(STEM+".svg")
-    target.write_bytes(build())
+    target=args.out.resolve()/f"weather-workflow.{args.lang}.svg"
+    target.write_bytes(build(args.lang))
     if not args.svg_only:
         render(target,args.chrome)
     print(target)

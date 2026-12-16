@@ -48,23 +48,37 @@ class GalleryTest(unittest.TestCase):
                     plt.close(fig)
 
     def test_original_images_only(self):
-        readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        gallery = readme.split("## Gallery", 1)[1].split("\n## ", 1)[0]
-        self.assertNotIn("assets/reference-set", gallery)
-        self.assertIn("assets/reference-set/gallery.html", readme)
         count = sum(len(ids) for ids in preset_ids().values())
-        self.assertRegex(readme, rf"gallery\.html\).*?{count}\s*条")
-        paths = re.findall(r"!\[[^\]]*\]\(([^)]+)\)", readme)
-        paths += re.findall(r"""<img\b[^>]*\bsrc=["']([^"']+)["']""", readme, re.I)
-        for path in paths:
-            with self.subTest(image=path):
-                file = ROOT / path
-                self.assertEqual(file.resolve().parent, ROOT / "figures")
-                self.assertTrue(file.is_file())
-        for case in self.cases:
-            for name in (f"{case}-panel.png", f"{case}-workflow.zh-CN.png"):
-                self.assertIn(f"figures/{name}", paths)
-                self.assertIn(f"figures/{name}", gallery)
+        for page, lang, heading, unit in (("README.md", "en", "Gallery", "entries"),
+                                          ("README.zh-CN.md", "zh-CN", "模拟案例", "条")):
+            readme = (ROOT / page).read_text(encoding="utf-8")
+            gallery = readme.split(f"## {heading}\n", 1)[1].split("\n## ", 1)[0]
+            self.assertNotIn("assets/reference-set", gallery)
+            self.assertIn("assets/reference-set/gallery.html", readme)
+            self.assertRegex(readme, rf"gallery\.html\).*?{count}\s*{unit}")
+            paths = re.findall(r"!\[[^\]]*\]\(([^)]+)\)", readme)
+            paths += re.findall(r'<img\b[^>]*\bsrc="([^"]+)"', readme, re.I)
+            paths.remove("assets/language/" + ("zh-CN.svg" if lang == "en" else "en.svg"))
+            for path in paths:
+                with self.subTest(page=page, image=path):
+                    file = ROOT / path
+                    self.assertEqual(file.resolve().parent, ROOT / "figures")
+                    self.assertTrue(file.is_file())
+            for case in self.cases:
+                for name in (f"{case}-panel.png", f"{case}-workflow.{lang}.png"):
+                    self.assertIn(f"figures/{name}", paths)
+                    self.assertIn(f"figures/{name}", gallery)
+            self.assertIn(f"figures/weather-workflow.{lang}.png", paths)
+
+    def test_weather_workflow(self):
+        with tempfile.TemporaryDirectory() as dest:
+            for lang in ("en", "zh-CN"):
+                subprocess.run([sys.executable, "examples/draw_weather.py", "--svg-only",
+                                "--out", dest, "--lang", lang], cwd=ROOT, check=True,
+                               stdout=subprocess.PIPE)
+                svg = f"weather-workflow.{lang}.svg"
+                self.assertEqual(comparable_svg((Path(dest) / svg).read_bytes()),
+                                 comparable_svg((ROOT / "figures" / svg).read_bytes()))
 
     def test_svg_comparison_keeps_labels_and_style_exact(self):
         raw = b'<path d="M1.234567890123 2.5" stroke-width="1.234567890123"/><text>1.234567890123</text>'
@@ -102,7 +116,7 @@ class GalleryTest(unittest.TestCase):
 
     def test_manuscript_section(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        section = readme.split("## 十面板稿件示例\n", 1)[1].split("\n## ", 1)[0]
+        section = readme.split("## Ten-panel manuscript figures\n", 1)[1].split("\n## ", 1)[0]
         embedded = re.findall(r"!\[[^\]]*\]\(figures/([a-z-]+)-panel\.png\)", section)
         for stem in ("spectrum", "sensor", "reference", *self.manuscript_cases):
             with self.subTest(plate=stem):

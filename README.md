@@ -1,81 +1,83 @@
+<a href="README.zh-CN.md"><img align="right" src="assets/language/zh-CN.svg" width="108" height="32" alt="简体中文"></a>
+
 # scifig
 
-面向论文与组会的科研绘图和审图技能。输入数据和希望读者看懂的问题，按比较关系安排图幅、点线、色阶与统计标记。定量图优先输出保留文字的 PDF，示意图输出可编辑 SVG。
+**Design and review scientific figures in Codex.** Start with your data and the question you want readers to answer. scifig helps you choose comparisons, arrange panels and export plots as PDFs with selectable text or diagrams as editable SVGs.
 
-[安装与使用](#使用) · [模拟案例](#gallery) · [十面板稿件示例](#十面板稿件示例) · [流程图与示意图](#流程图与示意图示例--svg) · [稿件预设](assets/scifig-paper.mplstyle) · [技能入口](SKILL.md)
+[Install](#installation) · [Gallery](#gallery) · [Ten-panel figures](#ten-panel-manuscript-figures) · [Diagrams](#workflows-and-schematics) · [Style presets](#style-presets) · [Reference library](#reference-library) · [Skill instructions](SKILL.md)
 
 ## Gallery
 
-[科研组图](#科研组图) · [配套流程图](#配套流程图) · [复现四组案例](#复现四组案例)
+[Figures](#research-figures) · [Workflows](#companion-workflows) · [Reproduce all four examples](#reproduce-the-four-examples)
 
-四组案例均用固定随机种子生成模拟数据。每组的科研组图和流程图共用一份数据，点击图片可查看大图。
+Each figure and its workflow use the same simulated data and a fixed random seed. Select a preview to see the full image.
 
-### 科研组图
+### Research figures
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<strong>01　脉冲对齐</strong> · 热图与平均波形<br>
-<a href="figures/pulse-panel.png"><img src="figures/pulse-panel.png" alt="同一批脉冲在时钟与触发坐标下的热图、平均曲线和六条配对波形" width="460"></a><br>
-<a href="figures/pulse-panel.pdf">矢量 PDF</a> · <a href="assets/plans/pulse.json">版面计划</a> · <a href="examples/pulse_panel.py">模拟与绘图</a> · <a href="#脉冲对齐">流程图</a>
+<strong>01　Pulse alignment</strong> · Heatmaps and traces<br>
+<a href="figures/pulse-panel.png"><img src="figures/pulse-panel.png" alt="Heatmaps, mean traces and six paired waveforms before and after alignment to an independent trigger" width="460"></a><br>
+<a href="figures/pulse-panel.pdf">Vector PDF</a> · <a href="assets/plans/pulse.json">Layout plan</a> · <a href="examples/pulse_panel.py">Code</a> · <a href="#pulse-alignment">Workflow</a>
 </td>
 <td width="50%" valign="top">
-<strong>02　配对降噪</strong> · 雨云图与空间分布<br>
-<a href="figures/paired-panel.png"><img src="figures/paired-panel.png" alt="沿路麦克风配对读数、降幅分布及达到示例目标的比例" width="460"></a><br>
-<a href="figures/paired-panel.pdf">矢量 PDF</a> · <a href="assets/plans/paired.json">版面计划</a> · <a href="examples/paired_panel.py">模拟与绘图</a> · <a href="#配对降噪">流程图</a>
+<strong>02　Noise reduction</strong> · Paired raincloud plots<br>
+<a href="figures/paired-panel.png"><img src="figures/paired-panel.png" alt="Paired microphone readings by location, the distribution of noise reductions and the fraction meeting the target" width="460"></a><br>
+<a href="figures/paired-panel.pdf">Vector PDF</a> · <a href="assets/plans/paired.json">Layout plan</a> · <a href="examples/paired_panel.py">Code</a> · <a href="#noise-reduction">Workflow</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<strong>03　多中心比较</strong> · 森林图与权重分解<br>
-<a href="figures/forest-panel.png"><img src="figures/forest-panel.png" alt="十个模拟中心的错误率差、置信区间、权重与贡献分解" width="460"></a><br>
-<a href="figures/forest-panel.pdf">矢量 PDF</a> · <a href="assets/plans/forest.json">版面计划</a> · <a href="examples/forest_panel.py">模拟与绘图</a> · <a href="#多中心比较">流程图</a>
+<strong>03　Site comparisons</strong> · Forest plot and weights<br>
+<a href="figures/forest-panel.png"><img src="figures/forest-panel.png" alt="Differences in error rates, confidence intervals, weights and contributions across ten simulated sites" width="460"></a><br>
+<a href="figures/forest-panel.pdf">Vector PDF</a> · <a href="assets/plans/forest.json">Layout plan</a> · <a href="examples/forest_panel.py">Code</a> · <a href="#site-comparisons">Workflow</a>
 </td>
 <td width="50%" valign="top">
-<strong>04　预报校准</strong> · 可靠性曲线与阈值变化<br>
-<a href="figures/calibration-panel.png"><img src="figures/calibration-panel.png" alt="模拟降雨预报校准、Brier 分数和预警去向" width="460"></a><br>
-<a href="figures/calibration-panel.pdf">矢量 PDF</a> · <a href="assets/plans/calibration.json">版面计划</a> · <a href="examples/calibration_panel.py">模拟与绘图</a> · <a href="#预报校准">流程图</a>
+<strong>04　Forecast calibration</strong> · Alert thresholds<br>
+<a href="figures/calibration-panel.png"><img src="figures/calibration-panel.png" alt="Rainfall forecast reliability, Brier scores and changes in alerts after calibration" width="460"></a><br>
+<a href="figures/calibration-panel.pdf">Vector PDF</a> · <a href="assets/plans/calibration.json">Layout plan</a> · <a href="examples/calibration_panel.py">Code</a> · <a href="#forecast-calibration">Workflow</a>
 </td>
 </tr>
 </table>
 
-### 配套流程图
+### Companion workflows
 
-#### 脉冲对齐
+#### Pulse alignment
 
-[![脉冲对齐的模拟数据与汇总步骤](figures/pulse-workflow.zh-CN.png)](figures/pulse-workflow.zh-CN.png)
+[![Pulse alignment workflow showing the simulation and analysis steps](figures/pulse-workflow.en.png)](figures/pulse-workflow.en.png)
 
-**按触发点对齐后，平均波形的峰值更高。** 64 条模拟记录沿用同一行序、时间窗和色阶。按独立触发点对齐后，平均曲线的峰值从 **0.18 mV 升到 0.87 mV**。每条记录只做时间平移，电压没有放大。流程图选取 4 条记录演示平移。[组图右侧的 6 条记录](figures/pulse-panel.png)可按编号回查热图，下方曲线的阴影表示均值的逐时刻 95% 正态近似区间。
+**Aligning the pulses raises the peak of the mean waveform from 0.18 to 0.87 mV.** The 64 simulated traces keep the same row order, time window and color scale. Each trace shifts in time to match its trigger. Its voltage stays the same. The workflow illustrates the shifts for four traces. The [six traces on the right](figures/pulse-panel.png) are labeled by heatmap row. Shading around the mean shows pointwise 95% confidence intervals from a normal approximation.
 
-[中文 SVG](figures/pulse-workflow.zh-CN.svg) · [English SVG](figures/pulse-workflow.en.svg) · [English PNG](figures/pulse-workflow.en.png) · [流程图脚本](examples/draw_pulse.py) · [对应组图](figures/pulse-panel.pdf)
+[Editable SVG](figures/pulse-workflow.en.svg) · [Chinese SVG](figures/pulse-workflow.zh-CN.svg) · [Chinese PNG](figures/pulse-workflow.zh-CN.png) · [Workflow script](examples/draw_pulse.py) · [Figure PDF](figures/pulse-panel.pdf)
 
-#### 配对降噪
+#### Noise reduction
 
-[![配对降噪的模拟数据与汇总步骤](figures/paired-workflow.zh-CN.png)](figures/paired-workflow.zh-CN.png)
+[![Noise reduction workflow showing the simulation and analysis steps](figures/paired-workflow.en.png)](figures/paired-workflow.en.png)
 
-**四段道路达到同一降幅目标的测点比例不同。** 每段模拟道路长 160 m，在相同的 32 个位置分别取安装前后的读数。连续屏障有 **29/32** 个测点降幅至少为 6 dB，三处开口的屏障有 **17/32** 个。图中开口和端点附近的降幅较小，这是模拟中设定的空间效应。
+**A continuous barrier met the 6 dB target at 29 of 32 locations, compared with 17 of 32 for a barrier with three gaps.** Each of the four simulated road segments is 160 m long. Microphones recorded noise at the same 32 positions before and after installation. The simulation assigns smaller reductions near gaps and at the ends of the barrier.
 
-[中文 SVG](figures/paired-workflow.zh-CN.svg) · [English SVG](figures/paired-workflow.en.svg) · [English PNG](figures/paired-workflow.en.png) · [流程图脚本](examples/draw_paired.py) · [对应组图](figures/paired-panel.pdf)
+[Editable SVG](figures/paired-workflow.en.svg) · [Chinese SVG](figures/paired-workflow.zh-CN.svg) · [Chinese PNG](figures/paired-workflow.zh-CN.png) · [Workflow script](examples/draw_paired.py) · [Figure PDF](figures/paired-panel.pdf)
 
-#### 多中心比较
+#### Site comparisons
 
-[![多中心比较的模拟数据与汇总步骤](figures/forest-workflow.zh-CN.png)](figures/forest-workflow.zh-CN.png)
+[![Site comparisons workflow showing the simulation and analysis steps](figures/forest-workflow.en.png)](figures/forest-workflow.en.png)
 
-**按图像数加权时，两个大中心对总体降幅的影响更大。** 10 个模拟中心的两个模型版本分别评估 17,840 张独立图像。按图像数加权，新版错误率降低 **2.92 个百分点**。各中心等权时，降幅为 **0.67 个百分点**。前两个中心的权重由 50.4% 降至 20%。区间仅反映固定中心及样本量下的图像抽样误差。
+**The drop in error rate depends on how sites are weighted.** Each model version was evaluated on a separate set of 17,840 independent images from the same ten simulated sites. The error rate fell by **2.92 percentage points** when each image had equal weight and by **0.67 percentage points** when each site had equal weight. The combined weight of the two largest sites fell from 50.4% to 20%. The intervals reflect image sampling alone, with sites and sample sizes held fixed.
 
-[中文 SVG](figures/forest-workflow.zh-CN.svg) · [English SVG](figures/forest-workflow.en.svg) · [English PNG](figures/forest-workflow.en.png) · [流程图脚本](examples/draw_forest.py) · [对应组图](figures/forest-panel.pdf)
+[Editable SVG](figures/forest-workflow.en.svg) · [Chinese SVG](figures/forest-workflow.zh-CN.svg) · [Chinese PNG](figures/forest-workflow.zh-CN.png) · [Workflow script](examples/draw_forest.py) · [Figure PDF](figures/forest-panel.pdf)
 
-#### 预报校准
+#### Forecast calibration
 
-[![预报校准的模拟数据与汇总步骤](figures/calibration-workflow.zh-CN.png)](figures/calibration-workflow.zh-CN.png)
+[![Forecast calibration workflow showing the simulation and analysis steps](figures/calibration-workflow.en.png)](figures/calibration-workflow.en.png)
 
-**整体评分改善后，固定预警线仍需单独评价。** 在 6,000 个模拟日上拟合校准参数，锁定参数后对另 12,000 个测试日评分。Brier 分数从 **0.1962 降到 0.1811**。沿用 70% 的预警线会撤去 1,231 次原预警，其中 798 天实际有雨。训练阶段为示意，模拟从固定模型的输出开始。
+**Calibration improved the Brier score, but the alert threshold still needed a separate check.** Parameters fitted on 6,000 simulated days were fixed before scoring 12,000 other days. The Brier score fell from **0.1962 to 0.1811**. At the same 70% threshold, calibration removed 1,231 alerts, including 798 on rainy days. The simulation starts with predictions from a fixed model. The training step is shown for context.
 
-[中文 SVG](figures/calibration-workflow.zh-CN.svg) · [English SVG](figures/calibration-workflow.en.svg) · [English PNG](figures/calibration-workflow.en.png) · [流程图脚本](examples/draw_calibration.py) · [对应组图](figures/calibration-panel.pdf)
+[Editable SVG](figures/calibration-workflow.en.svg) · [Chinese SVG](figures/calibration-workflow.zh-CN.svg) · [Chinese PNG](figures/calibration-workflow.zh-CN.png) · [Workflow script](examples/draw_calibration.py) · [Figure PDF](figures/calibration-panel.pdf)
 
-### 复现四组案例
+### Reproduce the four examples
 
-在仓库根目录执行以下命令。每个程序默认写入 `out/`，绘制 PNG 流程图需要 Chrome 或 Chromium。只需要可编辑流程图时，在第二条 Python 命令末尾加 `--svg-only`。
+Run these commands from the repository root with NumPy and Matplotlib installed. Each script writes to `out/`. Workflow PNGs also require Pillow and Chrome or Chromium. For editable SVGs alone, add `--svg-only` to the second Python command.
 
 ```sh
 for case_id in pulse paired forest calibration; do
@@ -84,119 +86,119 @@ for case_id in pulse paired forest calibration; do
 done
 ```
 
-修改模拟条件时，编辑相应组图脚本里的 `simulate()`，再一起重绘该组的结果图和流程图。科研组图按 183 mm 宽度设计，每组包含四幅常规图和一幅按问题定制的图。
+To change a simulation, edit `simulate()` in the corresponding panel script and regenerate both graphics. Each 183 mm wide figure combines four standard plots with one panel designed for the specific comparison.
 
-## 十面板稿件示例
+## Ten-panel manuscript figures
 
-九张组图均使用可复现的模拟数据。每张图含 **8 幅常规图和 2 幅定制图**。可从下表跳到对应图版，点击图下的矢量 PDF 放大查看。版面计划记录参考图号、各面板位置和定制图的读法。
+Each of these nine figures uses reproducible simulated data and combines **8 standard plots with 2 custom plots**. Use the table to jump to a figure and open the vector PDF below it to zoom in. Each layout plan gives the reference figure numbers and panel positions and explains how to read the custom plots.
 
-| 配对与随访 | 模型与误差 | 时空变化 |
+| Paired measurements and follow-up | Models and errors | Space and time |
 | --- | --- | --- |
-| [片段长度](#短片段占比的变化集中在哪个长度区间) | [模糊分类](#图像变模糊时哪些数字最先混淆) | [夜间热岛](#夜里哪些街区仍比郊区热) |
-| [随访缺失](#漏访怎样改变两个中心的比较) | [误差来源](#哪些样本贡献了最多的误差) | [潮流轨迹](#高潮过后水还会向陆地移动多远) |
-| [仪器漂移](#多台仪器重复测量怎样分清日内波动和跨日漂移) | [相机能耗](#在给定能耗下能达到多高的定位精度) | [瞬态光谱](#两个波段在什么时候交叉) |
+| [Fragment length](#which-length-range-accounts-for-most-of-the-increase-in-short-fragments) | [Digit recognition](#which-digits-get-confused-first-as-blur-increases) | [Urban heat](#which-neighborhoods-stay-warmer-than-the-countryside-at-night) |
+| [Missed visits](#how-do-missed-visits-change-the-comparison-between-sites) | [Sources of error](#which-samples-contribute-most-to-the-error) | [Tidal currents](#how-far-does-water-travel-landward-after-high-tide) |
+| [Instrument drift](#how-can-we-separate-drift-across-days-from-variation-within-a-day) | [Camera energy use](#what-localization-accuracy-can-cameras-achieve-on-a-given-energy-budget) | [Transient spectra](#when-do-the-two-spectral-bands-cross) |
 
-### 短片段占比的变化集中在哪个长度区间
+### Which length range accounts for most of the increase in short fragments?
 
-![48 对模拟文库的片段长度分布、逐对差值、测量深度和分段贡献](figures/fragments-panel.png)
+![Fragment length distributions, paired differences, sequencing depth and contributions by length range for 48 simulated library pairs](figures/fragments-panel.png)
 
-48 对模拟文库按 2 bp 分箱，先在各自文库内换算成百分比，再对每一对等权汇总。复测时有 43 对的短片段（<150 bp）占比升高。平均占比从 26.07% 增至 34.70%，**增加的 8.63 个百分点中，6.47 个百分点来自 120–149 bp**。
+The simulation groups fragment lengths into 2 bp bins for 48 pairs of libraries. It converts counts to percentages within each library, then gives each pair equal weight. The fraction of short fragments (<150 bp) rose on repeat measurement in 43 pairs. The mean rose from 26.07% to 34.70%. **Of the 8.63 percentage points gained, 6.47 came from fragments 120–149 bp long.**
 
-D–F 按短片段占比的变化量逐行对齐。E 的两段色条表示两个长度区间的贡献，黑色短线标出净变化。J 将四个互不重叠的区间依次累加，最后一段为 180–229 bp，总和回到零。A 的色带和 G 的误差线为均值上下一个样本标准差，B 的横线为中位数，H 的色带为四分位距。差值均为复测减初测，pp 表示百分点。
+Panels D–F align pairs by the change in the short fraction. In E, the two colored bars show how much each length range contributed, and a black tick marks the net change. J adds the changes across four nonoverlapping ranges. The final range, 180–229 bp, brings the sum back to zero. The bands in A and error bars in G show the mean ± one sample standard deviation. Horizontal lines in B mark medians, and the band in H spans the interquartile range. All differences are the repeat measurement minus the initial measurement. The unit pp denotes percentage points.
 
-[矢量 PDF](figures/fragments-panel.pdf) · [版面计划](assets/plans/fragments.json) · [模拟与绘图脚本](examples/fragments_panel.py)
+[Vector PDF](figures/fragments-panel.pdf) · [Layout plan](assets/plans/fragments.json) · [Simulation and plotting script](examples/fragments_panel.py)
 
-### 漏访怎样改变两个中心的比较
+### How do missed visits change the comparison between sites?
 
-![两个模拟中心的访视矩阵、个人变化、可用记录与完整轨迹的对照及差值分解](figures/visits-panel.png)
+![Visit histories, individual changes, observed and complete trajectories, and a breakdown of the difference between two simulated sites](figures/visits-panel.png)
 
-模拟东、西两个中心各 48 人，每两周记录一次评分。先生成完整轨迹，再让两地的末次到访时间以相反方式关联个人变化趋势。第 16 周东、西两个中心分别有 35 人和 31 人到访。**按西部减东部计算平均变化量之差，完整模拟为 −1.21 分，只看当周到访者为 +6.84 分**。
+The simulation records scores every two weeks for 48 participants at each of two sites, East and West. It first generates complete trajectories, then links the timing of each participant’s last visit to their score trend in opposite ways at the two sites. At week 16, East saw 35 participants and West saw 31. **The difference in mean change (West minus East) was −1.21 points for all participants and +6.84 points for those who attended that week.**
 
-A 每列一人，黄色表示漏访后又返回，灰色表示此后均无记录。C 沿用同一列顺序，空心点显示第 16 周缺席者在完整模拟中的变化量。E–G 均按个人相对基线的变化计算。J 先把西部均值换成到访者均值，再换东部，两步分别使差值增加 4.67 和 3.38 分。
+Each column in A represents one participant. Yellow marks a missed visit followed by a return, and gray marks missing visits after the participant’s last visit. Panel C keeps the same order. Open circles show the changes in the full simulation for participants absent at week 16. Panels E–G use each participant’s change from baseline. Panel J substitutes the attendees’ mean for the full group mean, first at West and then at East. The two steps increase the difference by 4.67 and 3.38 points, respectively.
 
-[矢量 PDF](figures/visits-panel.pdf) · [版面计划](assets/plans/visits.json) · [模拟与绘图脚本](examples/visits_panel.py)
+[Vector PDF](figures/visits-panel.pdf) · [Layout plan](assets/plans/visits.json) · [Simulation and plotting script](examples/visits_panel.py)
 
-### 多台仪器重复测量，怎样分清日内波动和跨日漂移
+### How can we separate drift across days from variation within a day?
 
-![四台模拟天平的逐日读数、线性漂移、误差分解和校正结果](figures/drift-panel.png)
+![Daily readings, linear drift, error components and correction results for four simulated balances](figures/drift-panel.png)
 
-四台模拟天平连续 24 天称量同一枚 100 g 砝码，每天各测 6 次。A 每行以灰线为零误差，彩线连接当天读数，黑线连接每日均值。C–F 每点代表一天，横线和色块分别表示中位数和四分位距。B 的线性斜率与 G 的日内平均偏差均标出 ±2 个标准误。
+Four simulated balances each weigh the same 100 g mass six times a day for 24 consecutive days. In each row of A, a gray line marks zero error, colored lines connect readings within each day and a black line connects daily means. In C–F, each point represents one day. Horizontal lines mark medians and shaded boxes span the interquartile range. Error bars show ±2 standard errors for the linear slopes in B and the average deviation from each day’s mean at each reading number in G.
 
-I 将均方误差拆成平均偏差的平方、线性漂移、其余日间变化和日内波动。括号合并中间两项，**跨日变化占 S1 均方误差的 99.0%，占 S2 的 19.4%**。J 用第 2–24 天每天后五次读数检验校正效果。减去当天首次测得的误差后，S1 的均方根误差从 1.27 降至 0.21 mg，S2 从 0.95 升至 1.30 mg。
+Panel I breaks mean squared error into squared bias, linear drift, residual variation between days and variation within days. The bracket groups the middle two terms. **Variation between days accounts for 99.0% of mean squared error for S1 and 19.4% for S2.** Panel J tests the correction using each day’s last five readings on days 2–24. Subtracting the error in each day’s first reading reduced root mean squared error from 1.27 to 0.21 mg for S1 and raised it from 0.95 to 1.30 mg for S2.
 
-[矢量 PDF](figures/drift-panel.pdf) · [版面计划](assets/plans/drift.json) · [模拟与绘图脚本](examples/drift_panel.py)
+[Vector PDF](figures/drift-panel.pdf) · [Layout plan](assets/plans/drift.json) · [Simulation and plotting script](examples/drift_panel.py)
 
-### 图像变模糊时，哪些数字最先混淆
+### Which digits get confused first as blur increases?
 
-![模拟七段显示器的数字图像、首次误判、预测去向和模板对照](figures/blur-panel.png)
+![Simulated digits on a seven-segment display, first misclassifications, changes in predicted digits and a comparison of templates](figures/blur-panel.png)
 
-六种数字各模拟 120 张图，对同一张图施加 13 档高斯模糊（σ 从 0 到 3 像素，步长 0.25），按余弦相似度匹配清晰模板。D 每行只跟踪清晰时判对的图。阶梯线表示一直判对的比例，向下的柱表示在该档首次判错的比例，菱形标出累计至少一半判错的第一档。**0 最先达到这一点，σ = 2 像素时有 117/120 张被判成 8。**
+The simulation generates 120 images of each of six digits and applies 13 levels of Gaussian blur to each image (σ from 0 to 3 pixels in steps of 0.25). The classifier matches images to sharp templates by cosine similarity. Each row of D tracks only images classified correctly at zero blur. The step curve shows the fraction classified correctly at every level so far. Downward bars show the fraction misclassified for the first time at each level. A diamond marks the first level by which the classifier has misclassified at least half the images. **The digit 0 reached this threshold first. At σ = 2 pixels, the classifier read 117/120 zeros as 8.**
 
-F 追踪同一批 120 张 5。带宽表示相邻两档间转移的图像数，颜色取左端的预测数字。σ = 3 时，118 张被判为 8。回看 C 的混淆矩阵，σ = 2 时有 24 张被判为 6，25 张被判为 9。H 显示中央横段的亮度中位数和四分位距。I、J 用已知的 σ 同步模糊模板，σ = 2 时总体判对数从 515/720 升至 712/720。
+Panel F follows the same 120 images of the digit 5 across blur levels. Each ribbon’s width gives the number of images moving between predictions at adjacent levels. Its color identifies the predicted digit on the left. At σ = 3, the classifier read 118 fives as 8. The confusion matrix in C shows that at σ = 2, it read 24 fives as 6 and 25 as 9. Panel H summarizes the brightness of the middle horizontal segment with its median and interquartile range. In panels I and J, blurring the templates with the known σ raised the number of correct predictions at σ = 2 from 515/720 to 712/720.
 
-[矢量 PDF](figures/blur-panel.pdf) · [版面计划](assets/plans/blur.json) · [模拟与绘图脚本](examples/blur_panel.py)
+[Vector PDF](figures/blur-panel.pdf) · [Layout plan](assets/plans/blur.json) · [Simulation and plotting script](examples/blur_panel.py)
 
-### 哪些样本贡献了最多的误差
+### Which samples contribute most to the error?
 
-![两个模拟队列的校准、残差、误差来源和个体贡献](figures/sensor-panel.png)
+![Calibration, residuals, sources of error and individual sample contributions in two simulated cohorts](figures/sensor-panel.png)
 
-内部和外部模拟队列分别有 420 和 300 个独立样本，均方根误差为 2.38 和 4.43 mg/L。外部队列在低浓度段高估，在高浓度段低估。I 将每个浓度段的样本占比连接到平方误差占比。外部队列中参考浓度 ≥60 mg/L 的 **83 个样本占 27.7%，贡献 58.3% 的平方误差**。J 逐一列出绝对误差最大的十个外部样本。
+The internal and external cohorts contain 420 and 300 independent samples, respectively, with root mean squared errors of 2.38 and 4.43 mg/L. In the external cohort, the sensor overestimated low concentrations and underestimated high ones. Panel I links each concentration range’s share of samples to its share of total squared error. **The 83 external samples with reference concentrations ≥60 mg/L made up 27.7% of the cohort and accounted for 58.3% of its squared error.** Panel J lists the ten external samples with the largest absolute errors.
 
-误差为估计值减参考值。局部均值的逐点区间和两队列差值区间由队列内重抽 5,000 次得到，覆盖水平为 95%。比例采用 Wilson 95% 区间。5 mg/L 是演示用误差界值。
+Error is the estimate minus the reference value. The script uses 5,000 bootstrap resamples within each cohort to estimate 95% confidence intervals for local mean error (pointwise) and for differences between cohorts. Proportions use 95% Wilson intervals. The 5 mg/L error threshold is illustrative.
 
-[矢量 PDF](figures/sensor-panel.pdf) · [版面计划](assets/plans/sensor.json) · [模拟输入](examples/data/sensor.csv) · [绘图脚本](examples/sensor_panel.py)
+[Vector PDF](figures/sensor-panel.pdf) · [Layout plan](assets/plans/sensor.json) · [Simulated input](examples/data/sensor.csv) · [Plotting script](examples/sensor_panel.py)
 
-### 在给定能耗下能达到多高的定位精度
+### What localization accuracy can cameras achieve on a given energy budget?
 
-![丢帧矩阵、逐台精度和能耗变化、可同时达到的误差与能耗上限](figures/reference-panel.png)
+![Dropped frames, changes in accuracy and energy use by camera, and combinations of error and energy limits that cameras can meet](figures/reference-panel.png)
 
-16 台模拟相机各测四种模式，每次记录有 80–120 帧。总体丢帧率按丢帧总数除以总帧数计算。C–E 的线连接同一相机，深灰点和端帽表示均值和样本标准差。F 按编号向左读误差降幅，向右读每次记录的额外能耗。与 Raw 相比，Adaptive 的平均误差减少 1.56 μm，平均能耗增加 2.55 mJ。
+The simulation tests 16 cameras in four modes each, with 80–120 frames per recording. The overall frame loss rate is the total number of dropped frames divided by the total number of frames. In C–E, lines connect measurements from the same camera. Dark gray dots mark means and caps show ± one sample standard deviation. In F, read left from each camera ID for the reduction in root mean squared error (RMSE) and right for the extra energy per recording. Switching from Raw to Adaptive reduced mean RMSE by 1.56 μm and increased mean energy use by 2.55 mJ.
 
-H 另按保留帧折算能耗，箱体为四分位距，中线为中位数，须线延伸到极值。J 允许每台相机任选一种模式，同时满足两个上限才计入，每台只计一次。**2.5 μm 和 5 mJ 下有 8 台达标**。黑线以上的格子至少有 8 台达标。1.5 μm 这一列在所示预算内最多有 4 台达标。
+Panel H shows energy per retained frame. Boxes span the interquartile range, center lines mark medians and whiskers extend to the minimum and maximum. Panel J counts a camera once if any one of its modes meets both limits. **At 2.5 μm and 5 mJ, 8 cameras qualified.** Each cell above the black line represents at least 8 qualifying cameras. In the 1.5 μm column, at most 4 cameras qualified at any energy budget shown.
 
-[矢量 PDF](figures/reference-panel.pdf) · [版面计划](assets/panel-plan.json) · [模拟输入](examples/data/camera.csv) · [绘图脚本](examples/reference_panel.py)
+[Vector PDF](figures/reference-panel.pdf) · [Layout plan](assets/panel-plan.json) · [Simulated input](examples/data/camera.csv) · [Plotting script](examples/reference_panel.py)
 
-### 夜里哪些街区仍比郊区热
+### Which neighborhoods stay warmer than the countryside at night?
 
-![模拟城市午夜温差、东西剖面及不同方位的热区收缩](figures/urban-panel.png)
+![Midnight temperature differences, a west-to-east transect and the shrinking hot area by direction in a simulated city](figures/urban-panel.png)
 
-在 81 × 49 个边长 200 m 的网格上模拟 12 个夜晚。每晚从 19 时到次日 5 时，逐小时计算各格气温与同一时刻郊区气温之差。先对 12 夜取平均，再统计温差 ≥2 °C 的面积。热区从 20 时的 **30.20 km²** 缩至午夜的 **14.64 km²**，到次日 4 时只剩 **3.96 km²**。
+The simulation covers 12 nights on an 81 × 49 grid of square cells, each 200 m on a side. Every hour from 7 pm to 5 am, it subtracts the rural air temperature from each cell’s temperature at the same hour. It averages the differences over all 12 nights before calculating the area at least 2 °C warmer than the rural site. This area shrank from **30.20 km²** at 8 pm to **14.64 km²** at midnight and **3.96 km²** at 4 am.
 
-A 的黑色实线标出午夜热区边界。D 沿虚线剖面从西向东读，短横标出各格最后一次温差 ≥2 °C 的整点，空圈表示观测结束时仍在热区内。东区站点最后一次达到阈值是在凌晨 2 时，市中心到 5 时仍比郊区高 2.03 °C。E 将全城分成 16 个等角扇区，从圆心读到各色外缘，扇形面积表示该方向在对应时刻的热区面积。
+The solid black line in A outlines the hot area at midnight. Panel D follows the dashed transect from west to east. A short tick marks the last hour each cell was at least 2 °C warmer than the rural site. Open circles mark cells still at or above the threshold when observations ended. East last met the threshold at 2 am. At 5 am, Core was still 2.03 °C warmer than the rural site. Panel E divides the city into 16 sectors of equal angular width. The area from the center to each colored edge shows how much land in that direction met the threshold at that hour.
 
-C 中每条线连接同一晚各站的实际降温幅度。F 与 J 共用时刻图例，实线、虚线和点线分别表示 20 时、午夜和次日 4 时。G 按树冠覆盖率每 10 个百分点分组，黑点表示各组午夜温差的中位数。H 的细线表示各夜的热区面积，粗线按平均温差图计算。I 对每晚的热区面积做时间积分。
+Each line in C connects the actual temperature drops at the stations on one night. F and J share a legend. Solid, dashed and dotted lines represent 8 pm, midnight and 4 am, respectively. G groups cells by canopy cover in bins of 10 percentage points. Black dots mark the median midnight temperature difference in each bin. In H, thin lines show the hot area each night. The thick line uses the map of mean temperature differences. Panel I integrates each night’s hot area over time.
 
-[矢量 PDF](figures/urban-panel.pdf) · [版面计划](assets/plans/urban.json) · [模拟与绘图脚本](examples/urban_panel.py)
+[Vector PDF](figures/urban-panel.pdf) · [Layout plan](assets/plans/urban.json) · [Simulation and plotting script](examples/urban_panel.py)
 
-### 高潮过后，水还会向陆地移动多远
+### How far does water travel landward after high tide?
 
-![三个模拟海岸站位的潮流矢量、转流延迟和水体运动轨迹](figures/tide-panel.png)
+![Current vectors, time to flow reversal and water parcel paths at three simulated coastal stations](figures/tide-panel.png)
 
-模拟 18 个潮周期，每个周期 12 小时，每 5 分钟记录一次水位和二维流速。低潮后第 6 小时为高潮。对各站同一时刻的流速取平均，再用相邻读数线性插值。河口、浅滩和湾内三站的平均向陆流速分别在高潮后 **28、56 和 89 分钟** 由正转负。
+The simulation records water level and both components of current velocity every 5 minutes for 18 tidal cycles of 12 hours each. High tide occurs 6 hours after low tide. For each station, the script averages velocities across cycles at each time point, then interpolates linearly between adjacent readings. The mean landward velocity changed from positive to negative **28, 56 and 89 minutes** after high tide at Mouth, Shoal and Inlet, respectively.
 
-A 每半小时画一个平均流速矢量，向右表示向陆，向上表示横穿水道。浅金色区间从高潮延伸到转流。E 假设各站附近流场均匀，对平均流速积分得到水体轨迹。沿金色弧线从高潮时的方块读到转流时的菱形，两点的水平距离分别为 **172、513 和 913 m**。
+Panel A shows a mean velocity vector every half hour. Right indicates landward flow and up indicates flow across the channel. Pale gold shading spans the interval from high tide to flow reversal. Panel E traces a water parcel’s path by integrating mean velocity, assuming uniform flow near each station. Follow each gold arc from the square at high tide to the diamond at flow reversal. The horizontal distances are **172, 513 and 913 m** at Mouth, Shoal and Inlet, respectively.
 
-F 每站每行代表一个潮周期，按潮差从小到大排列。G 的细线表示各周期相对高潮时位置的向陆位移，粗线表示平均值。H 中每条线连接同一周期的三个站位。
+In F, each row at a station represents one tidal cycle. Rows run from the smallest to the largest tidal range. In G, thin lines show landward displacement from the position at high tide for each cycle, and the thick line shows the mean. Each line in H connects the three stations in the same cycle.
 
-[矢量 PDF](figures/tide-panel.pdf) · [版面计划](assets/plans/tide.json) · [模拟与绘图脚本](examples/tide_panel.py)
+[Vector PDF](figures/tide-panel.pdf) · [Layout plan](assets/plans/tide.json) · [Simulation and plotting script](examples/tide_panel.py)
 
-### 两个波段在什么时候交叉
+### When do the two spectral bands cross?
 
-![模拟瞬态吸收光谱、半幅时间、波段交叉与双波段轨迹](figures/spectrum-panel.png)
+![Simulated transient absorption spectra, time to half amplitude, the band crossing and the trajectory of the two band signals](figures/spectrum-panel.png)
 
-热图按 131 个延迟时间和 66 个波长的实际间距铺色。右侧三个光谱与热图共用波长轴。D 从绝对峰值追到首次回落至半幅或以下的采样点。每个波段取中心 ±8 nm 内五个波长的均值。F 显示 632 nm 波段在 **1.900–1.975 ps** 间超过 572 nm 波段。G 将同一时刻的两条读数配成点，用箭头表示时间方向。
+The heatmap preserves the actual spacing of 131 time delays and 66 wavelengths. The three spectra on the right share its wavelength axis. Panel D tracks each signal from its peak absolute amplitude to the first sample at or below half that amplitude. Each band signal is the mean of the readings at five wavelengths within ±8 nm of the band center. In F, the 632 nm signal overtakes the 572 nm signal in the interval **1.900–1.975 ps**. In G, each point pairs the two readings at the same time. Arrows show the direction of time.
 
-[矢量 PDF](figures/spectrum-panel.pdf) · [版面计划](assets/plans/spectrum.json) · [模拟输入](examples/data/spectrum.csv) · [绘图脚本](examples/spectrum_panel.py)
+[Vector PDF](figures/spectrum-panel.pdf) · [Layout plan](assets/plans/spectrum.json) · [Simulated input](examples/data/spectrum.csv) · [Plotting script](examples/spectrum_panel.py)
 
-### 离线检索与复现
+### Search references offline and reproduce the figures
 
-从仓库根目录运行。使用 Python 3.10+、Pillow 9.1+、NumPy、Matplotlib 和 PyMuPDF。片段、随访、天平、分类、热岛与潮流示例均使用固定随机种子。运行脚本会在 out/ 生成模拟 CSV、可编辑 PDF 和 350 dpi PNG。片段与随访图共用[版面工具](examples/manuscript_plate.py)。光谱、传感器与相机图默认读取仓库自带的 CSV，也可用[模拟脚本](examples/simulate_instruments.py)重建输入。[增补参考图](references/visual-presets.md#增补参考图)后即可按标签检索。
+Run these commands from the repository root with Python 3.10+, Pillow 9.1+, NumPy, Matplotlib and PyMuPDF. The fragment, visit, balance, digit, urban heat and tide examples use fixed random seeds. Their scripts write simulated CSV files, editable PDFs and 350 dpi PNGs to `out/`. The fragment and visit examples share a [layout helper](examples/manuscript_plate.py). The spectrum, sensor and camera examples read the bundled CSV files by default. You can regenerate them with the [simulation script](examples/simulate_instruments.py). Once you [add reference figures](references/visual-presets.md#增补参考图), you can search for them by tag.
 
 ```sh
 python3 scripts/reference_set.py show J9-F3b J9-F4 J9-F5
 python3 scripts/reference_set.py select plot raincloud
 python3 scripts/reference_set.py select panel dense asymmetric --sheet out/refs.png
-python3 scripts/reference_set.py select schematic parallel --lang zh
+python3 scripts/reference_set.py select schematic parallel --lang en
 python3 scripts/reference_set.py check
 python3 scripts/panel_plan.py --check assets/panel-plan.json
 for case in fragments visits drift blur urban tide; do
@@ -211,78 +213,78 @@ python3 scripts/check_figure_pdf.py out/spectrum-panel.pdf --width-mm 183 --proo
 python3 -m unittest discover -s tests
 ```
 
-[稿件组图方法](references/paper-plates.md) · [PDF 检查](scripts/check_figure_pdf.py) · [早期简版相机图](figures/camera-panel.pdf) · [简版脚本](examples/camera_panel.py)
+[Manuscript figure guide](references/paper-plates.md) · [PDF checker](scripts/check_figure_pdf.py) · [Earlier, simpler camera figure](figures/camera-panel.pdf) · [Script for the earlier figure](examples/camera_panel.py)
 
-## 流程图与示意图示例 · SVG
+## Workflows and schematics
 
-以下流程图与机制示意图均输出保留 `<text>` 节点的可编辑矢量 SVG，支持通过 `scripts/scifig_kit.py qa` 自动检查文本碰撞、字号、出界与敏感词。
+These editable SVGs keep labels as `<text>` elements. Run `scripts/scifig_kit.py qa` to check for overlapping labels, small type, elements outside the canvas and sensitive strings.
 
-### 两路气象记录如何合并
+### How do you combine two weather records?
 
-![同步气温和降水量的时间戳，分别质控，按站点和小时合并，再输出两种粒度的记录](figures/weather-workflow.zh-CN.png)
+![Temperature and rainfall records pass separate time and quality checks before merging by station and hour](figures/weather-workflow.en.png)
 
-示意图、流程图和架构图每次都先看[双语流程图册](assets/reference-set/workflow/index.md)里的同类图。这幅模拟流程把两路输入的检查步骤逐列对齐，箭头指向汇总表。气温和降水量各自检查，再合并到同一张表。表中 NA 表示缺测。
+Start with the [bilingual workflow examples](assets/reference-set/workflow/index.md). Here, time checks and quality checks line up across the two inputs. Arrows converge on a table keyed by station and hour. NA marks a missing observation.
 
-[可编辑 SVG](figures/weather-workflow.zh-CN.svg) · [复现脚本](examples/draw_weather.py)。用 `python3 examples/draw_weather.py --svg-only` 生成 SVG。另存 PNG 时去掉该选项，需安装 Chrome 或 Chromium 和中文字体。
+[Editable SVG](figures/weather-workflow.en.svg) · [Chinese SVG](figures/weather-workflow.zh-CN.svg) · [Chinese PNG](figures/weather-workflow.zh-CN.png) · [Script](examples/draw_weather.py). Run `python3 examples/draw_weather.py --lang en --svg-only` to generate the English SVG. Omit `--svg-only` to render a PNG with Chrome or Chromium. Chinese output also requires a Chinese font.
 
-### 数据流与样本匹配流程 · 按样本 ID 对齐仪器读数
+### Matching instrument readings by sample ID
 
-![两台仪器的无序读数按样本 ID 对齐，配对样本计算 B 减 A，单边读数保留来源](figures/demo-screen.png)
+![Unsorted readings from two instruments matched by sample ID with unmatched observations retained](figures/demo-screen.png)
 
-同一个样本沿用相同的文字 ID、形状标记与流向连线。中间槽位分别接收仪器 A 与 B 的模拟读数，两台均有记录时输出差值 `B − A`，单边记录则保留来源与读数。[复现脚本](examples/schematic_demo.py) · [示意图规范](references/schematics.md) · [SVG 图元规范](references/style-spec.md)
+Each sample keeps its ID, symbol and connecting line. A matched pair yields the difference `B − A`. An unmatched reading keeps its original value and instrument label. [Script](examples/schematic_demo.py) · [Diagram guide](references/schematics.md) · [SVG elements](references/style-spec.md)
 
-### 物理光路示意 · 迈克耳孙干涉仪（三区联动）
+### Optics · Michelson interferometer
 
-![三区迈克耳孙干涉仪矢量示意图：光学平台光路、波前叠加放大窗与干涉条纹读出](figures/physics-schematic.png)
+![Light paths through a Michelson interferometer, wavefront superposition and the resulting interference fringes](figures/physics-schematic.png)
 
-`a` 光学平台以多层半透明矢量呈现 50:50 分束立方体、补偿板、压电扫描镜（$M_x$）和双层光晕光束，并用实心/空心箭头区分去程与回程；`b` 局部放大相长（$\Delta\varphi=0$）与相消（$\Delta\varphi=\pi$）波前叠加；`c` 并列 48 阶连续干涉条纹带与余弦平方探测曲线。[SVG](figures/physics-schematic.svg) · [复现脚本](examples/physics_schematic.py) · [光路原理](https://openstax.org/books/university-physics-volume-3/pages/3-5-the-michelson-interferometer)
+**a** shows the 50:50 beam splitter, compensator plate and piezo-driven mirror ($M_x$). Filled and open arrowheads distinguish outgoing and returning beams. **b** shows constructive ($\Delta\varphi=0$) and destructive ($\Delta\varphi=\pi$) interference. **c** pairs the fringe pattern, drawn as 48 adjacent strips, with the cosine-squared detector response. [SVG](figures/physics-schematic.svg) · [Script](examples/physics_schematic.py) · [Optical principles](https://openstax.org/books/university-physics-volume-3/pages/3-5-the-michelson-interferometer)
 
-### 化学实验与机制示意 · 混合溶剂微流控与溶剂致变色 UV–Vis 测量（三区联动）
+### Chemistry · Solvent mixing and UV–Vis absorption
 
-![三区化学矢量示意图：三元溶剂玻璃瓶与微流控蛇形混合芯片、溶剂化壳层放大机制与双光束石英比色皿 UV–Vis 读出](figures/chemistry-schematic.png)
+![Three solvents enter a serpentine mixer, followed by a close-up of the solvation shell and a dual-beam UV–Vis measurement](figures/chemistry-schematic.png)
 
-`a` 三种溶剂瓶经弯月面液位汇入微流控蛇形混合芯片（25 组三元配方，$f_{\mathrm{W}}+f_{\mathrm{E}}+f_{\mathrm{G}}=1$）；`b` 局部放大发色团 D–π–A 电荷转移与极性溶剂化壳层；`c` 展示匹配空白与含染料双光束石英比色皿、40 阶可见光谱条与经空白校正的吸收曲线。[SVG](figures/chemistry-schematic.svg) · [复现脚本](examples/chemistry_examples.py)
+**a** shows three solvents feeding a serpentine microfluidic mixer. The 25 formulations satisfy $f_{\mathrm{W}}+f_{\mathrm{E}}+f_{\mathrm{G}}=1$. **b** magnifies the polar solvation shell and charge transfer in the donor–π–acceptor chromophore. **c** pairs the blank and dye samples in quartz cuvettes with a 40-step visible spectrum and the blank-corrected absorption curve. [SVG](figures/chemistry-schematic.svg) · [Script](examples/chemistry_examples.py)
 
-### 生物追踪与质控流程 · 同视野活细胞身份追踪与状态切换（三区联动）
+### Biology · Tracking cells and changes in cell state
 
-![三区生物矢量示意图：双时间点配准视野中的活细胞身份轨迹、胞内转录因子转位放大机制与轨迹质控漏斗](figures/biology-schematic.png)
+![Matched cells in the same field at two time points, a close-up of nuclear translocation and a summary of tracking quality](figures/biology-schematic.png)
 
-`a` 保持同视野网格与基准角标，用有机贝塞尔细胞轮廓与曲线轨迹区分状态切换（Quiet → Active）、稳态、歧义分裂和丢失轨迹；`b` 局部放大受体信号触发的胞内 TF 入核与骨架重塑；`c` 给出从分割对象到 483 个高置信匹配轨迹的质控漏斗。[SVG](figures/biology-schematic.svg) · [复现脚本](examples/biology_examples.py) · [时序细胞追踪实例](https://pmc.ncbi.nlm.nih.gov/articles/PMC5142829/)
+**a** uses the same grid and corner markers at both time points. Curved tracks distinguish cells that switch from quiet to active, cells that stay in the same state, ambiguous divisions and lost tracks. **b** illustrates transcription factor entry into the nucleus and cytoskeletal remodeling after receptor signaling. **c** follows the quality checks from segmented objects to 483 high-confidence matches. [SVG](figures/biology-schematic.svg) · [Script](examples/biology_examples.py) · [Time-lapse cell tracking](https://pmc.ncbi.nlm.nih.gov/articles/PMC5142829/)
 
-## 跨学科十面板组图
+## Ten-panel figures across disciplines
 
 <details>
-<summary>查看热扩散、混合溶剂光谱和细胞状态三张图，每张 183 × 168 mm</summary>
+<summary>Explore heat diffusion, absorption spectra and cell state transitions. Each figure measures 183 × 168 mm.</summary>
 
-### 热脉冲的影响扩散到哪里
+### How far does a heat pulse spread?
 
-![模拟温差图、半峰轮廓、面积、分区曲线与逐板终点](figures/demo-spatial.png)
+![Simulated temperature differences, half-maximum contours, affected area, regional profiles and final values for individual plates](figures/demo-spatial.png)
 
-b 把 20、60、120 分钟的半峰等值线与中心剖面相交。h 将每块板的时间序列和末次读数逐行对齐。每组 10 块模拟板，120 分钟时中心温差为 +0.73 °C，按板重抽的 95% 区间为 0.67–0.80 °C。
+Panel **b** shows where the half-maximum contours at 20, 60 and 120 minutes intersect the central profile. Panel **h** aligns each plate’s time series with its final reading. With ten simulated plates per group, the temperature difference at the center after 120 minutes was **+0.73 °C**. Resampling plates gave a 95% interval of 0.67–0.80 °C.
 
-[矢量 PDF](figures/physics-panel.pdf) · [版面计划](assets/plans/physics.json) · [模拟输入](examples/data/thermal-pulse.npz) · [绘图脚本](examples/spatial_demo.py)
+[Vector PDF](figures/physics-panel.pdf) · [Layout plan](assets/plans/physics.json) · [Simulated data](examples/data/thermal-pulse.npz) · [Plotting script](examples/spatial_demo.py)
 
-### 溶剂组成怎样改变吸收峰
+### How does solvent composition shift the absorption peak?
 
-![三元溶剂配比、逐行光谱、半高宽、拟合与残差](figures/chemistry-panel.png)
+![Ternary solvent compositions aligned with spectra, peak widths, fitted values and residuals](figures/chemistry-panel.png)
 
-25 种模拟配方各有 6 条光谱。a 在三元坐标中标出固定甘油比例的比较路径。c 将体积分数、光谱和峰位按配方逐行对齐。甘油体积分数为 0.20 时，乙醇体积分数每增加 0.10，拟合峰位移动约 +6.37 nm。
+Each of the 25 simulated formulations has six spectra. Panel **a** traces a path of constant glycerol fraction on a ternary diagram. Panel **c** aligns volume fractions, spectra and peak positions by formulation. At a glycerol volume fraction of 0.20, each 0.10 increase in ethanol volume fraction shifted the fitted peak by about **+6.37 nm**.
 
-[矢量 PDF](figures/chemistry-panel.pdf) · [版面计划](assets/plans/chemistry.json) · [模拟输入](examples/data/uv-visible-simulated.npz) · [绘图脚本](examples/chemistry_examples.py)
+[Vector PDF](figures/chemistry-panel.pdf) · [Layout plan](assets/plans/chemistry.json) · [Simulated data](examples/data/uv-visible-simulated.npz) · [Plotting script](examples/chemistry_examples.py)
 
-### 净变化背后有多少双向转换
+### How many cells switch states in each direction?
 
-![按细胞数量显示双向流动、逐孔净值与重抽样分布](figures/biology-panel.png)
+![Cell counts moving between states in both directions, net changes by well and a resampling distribution](figures/biology-panel.png)
 
-a 按 483 个匹配细胞的去向连接起末状态。c 每个点代表一个转换细胞，每行对应一个培养孔，左右两侧分别显示两个方向。统计单位是 8 个模拟培养孔，活跃比例平均增加 10.2 个百分点，按孔重抽的 95% 区间为 4.1–16.4 个百分点。
+Panel **a** connects the initial and final states of 483 matched cells. In **c**, each dot represents one cell that changed state. Rows identify wells and the two sides show opposite transitions. Across eight simulated wells, the active fraction increased by **10.2 percentage points** on average. Resampling wells gave a 95% interval of 4.1–16.4 percentage points.
 
-[矢量 PDF](figures/biology-panel.pdf) · [版面计划](assets/plans/biology.json) · [模拟输入](examples/data/cell-transitions-simulated.csv) · [绘图脚本](examples/biology_examples.py)
+[Vector PDF](figures/biology-panel.pdf) · [Layout plan](assets/plans/biology.json) · [Simulated data](examples/data/cell-transitions-simulated.csv) · [Plotting script](examples/biology_examples.py)
 
 </details>
 
-## 使用
+## Installation
 
-把仓库 clone 到希望保存的位置。首次安装时，在 Codex 的个人 skills 目录创建指向仓库的符号链接。更新已有安装前，核对目录与其中的本地改动。
+Clone the repository and link it to your personal Codex skills directory. The following commands leave an existing installation in place. Check for local changes before updating it.
 
 ```sh
 git clone https://github.com/Wubeizhongxinghua/scifig.git
@@ -291,32 +293,33 @@ if [ ! -e "$HOME/.codex/skills/scifig" ] && [ ! -L "$HOME/.codex/skills/scifig" 
   ln -s "$(pwd)/scifig" "$HOME/.codex/skills/scifig"
 fi
 ```
+Start a new conversation and type `$scifig`. Include your data, the intended audience and the question the figure should answer.
 
-### 可以直接这样请求
+### Example requests
 
-- 用 scifig 为这份配对数据画 Nature 单栏图。保留每个样本的配对线，另画变化量和区间。
-- 把这份随访数据做成一张组图。主图沿实测时间显示个体轨迹和组均值，下方对齐组间差，并注明各时间点的样本数。
-- 画连续预测值的诊断图。把观测值与预测值的散点和残差沿观测值轴对齐，标出训练集与测试集。
-- 用 SHAP 排名和 beeswarm 交代全局归因，再放两张重点特征的依赖图。写清模型输出尺度、颜色变量和观测支持。
-- 把三组测序信号画成共享基因组坐标的轨迹。标出参考基因组版本和局部放大区间。
-- 根据这段实验结果画三个状态的机制示意图。保持对象朝向，标出实测、文献支持和待验证的关系。
-- 画这四个命令的计算流程示意图，标出输入、合并和分流，并保留原始命令和字段名。
-- 审查这份论文组图 PDF。在目标栏宽下检查字号、图例、误差棒定义、字体嵌入和标注的可编辑性。
+- Use scifig to make a single-column Nature figure from these paired data. Connect observations from the same sample and show the changes with intervals in a separate panel.
+- Plot individual trajectories and group means at the actual visit times. Align the group differences below and report the sample size at each visit.
+- Align an observed-versus-predicted scatterplot and a residual plot along the observed-value axis. Distinguish training and test data.
+- Show global SHAP rankings and a beeswarm plot, followed by dependence plots for two key features. Label the model output scale, the color variable and where observations are available.
+- Plot three sequencing tracks on shared genomic coordinates. Label the genome assembly and the region shown in the inset.
+- Draw a three-state mechanism from these results. Keep the orientation consistent and distinguish measured relationships, published evidence and hypotheses.
+- Diagram these four commands. Label the inputs, joins and branches, and preserve the original commands and field names.
+- Review this figure PDF at the target column width. Check type size, legends, error bar definitions, font embedding and whether the labels remain editable.
 
-## 绘图预设
+## Style presets
 
-| 场景 | 文件 | 选择 |
+| Use case | File | Starting point |
 |---|---|---|
-| 稿件组图和组会结果图 | [scifig-paper.mplstyle](assets/scifig-paper.mplstyle) | 184 mm 双栏起步，7 pt 轴题、0.5 pt 细轴，高度按图设置 |
-| 屏幕数据图 | `assets/scifig.mplstyle` | 按投影、教程或网页阅读尺寸调整画布和字号 |
-| Nature 主图 | `assets/scifig-print.mplstyle` | 89 或 183 mm 宽，正文 5–7 pt，面板字母 8 pt 粗体，按目标宽高导出 |
-| 屏幕示意图 | `scripts/scifig_kit.py`、`assets/palette.json` | 可选的屏幕栅格、角色色与可组合的 SVG 图元 |
+| Manuscripts and lab meetings | [scifig-paper.mplstyle](assets/scifig-paper.mplstyle) | 184 mm for two columns, 7 pt axis titles and 0.5 pt axes. Adjust the height to suit the figure. |
+| On-screen plots | `assets/scifig.mplstyle` | Match the canvas and type size to the projection, tutorial or web page. |
+| Nature main figures | `assets/scifig-print.mplstyle` | 89 or 183 mm wide, 5–7 pt text and 8 pt bold panel letters. Export at final size. |
+| On-screen diagrams | `scripts/scifig_kit.py` and `assets/palette.json` | Optional layout grid, colors by role and reusable SVG elements. |
 
-默认科研图交付文字可编辑的 PDF，流程图与示意图交付保留文本节点的 SVG。先查目标期刊和图种要求。原始像素证据可以与可编辑标注一起排版。[可编辑导出规范](references/appearance-and-export.md) · [Nature 图件规格](https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/)
+Check the target journal’s requirements for each figure type. The default exports are PDFs with editable text for plots and SVGs with text nodes for diagrams. Raster images can retain their original pixels under editable annotations. [Export guide](references/appearance-and-export.md) · [Nature specifications](https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/)
 
-## 复现跨领域示例
+## Reproduce the cross-disciplinary examples
 
-在仓库根目录运行。数据图需要 Matplotlib 和 NumPy，三张纯矢量 SVG 示意图用 PyMuPDF 导出 PNG 预览。加 `--figures` 参数会同步更新 `figures/` 目录；化学和生物脚本的 `--data` 选项可指定同一结构的输入。
+Run the following from the repository root. Plots require Matplotlib and NumPy. The three vector schematics use PyMuPDF for PNG previews. Add `--png` to `schematic_demo.py` for a PNG preview. The other four example scripts accept `--figures` to update `figures/`. The chemistry and biology scripts accept `--data` for inputs with the same structure.
 
 ```sh
 python3 examples/schematic_demo.py --output-dir out
@@ -327,24 +330,24 @@ python3 examples/biology_examples.py --output-dir out
 python3 scripts/scifig_kit.py qa figures/physics-schematic.svg
 ```
 
-另有[纵向实验组图](figures/demo-panel.png)、[预测诊断图](figures/demo-diagnostics.png)和 [89 mm 单栏图](figures/demo-print.png)。
+More examples include a [longitudinal study](figures/demo-panel.png), [prediction diagnostics](figures/demo-diagnostics.png) and an [89 mm single-column plot](figures/demo-print.png).
 
-## 从参考图开始作图
+## Reference library
 
-[查图、选图和添加参考](references/visual-presets.md) · [期刊组图](assets/reference-set/journal/index.md) · [方法文献](assets/reference-set/methods/index.md) · [小红书 11 图](assets/reference-set/xhs/index.md) · [双语流程图](assets/reference-set/workflow/index.md)
+[Find and add references](references/visual-presets.md) · [Journal figures](assets/reference-set/journal/index.md) · [Methods papers](assets/reference-set/methods/index.md) · [Xiaohongshu](assets/reference-set/xhs/index.md) · [Bilingual workflows](assets/reference-set/workflow/index.md)
 
-[离线参考库](assets/reference-set/gallery.html)包含 97 条记录。42 条期刊图版、42 条方法文献和 11 条小红书记录给出原始出处、读图要点和相关的本地自绘示例。另有两张可编辑的中英文流程图。下载后可以离线检索，查看文献或帖子的原图需打开各自的来源链接。引用研究结果时以原文及其更正为准。
+The [offline gallery](assets/reference-set/gallery.html) contains 97 entries. The 42 journal figures, 42 methods examples and 11 images from Xiaohongshu each have a source link, reading notes and a related illustration made with simulated data. Two editable workflows show the same process in English and Chinese. Open the downloaded HTML file locally to search offline. Follow the source links to inspect the originals and check published corrections before citing a result.
 
-更新本地安装时，在仓库目录运行 `git pull --ff-only`。新增示例请使用可分享的模拟数据，附脚本、版面计划及验证结果。更新参考库前核对图片的公开分发权限。
+To update your installation, run `git pull --ff-only` in the repository. For new examples, include shareable simulated data, scripts, a layout plan and validation results. Update both README files together. Check redistribution rights before adding images.
 
-## 参考资料
+## Sources
 
-- **示意图与架构图。** Transformer Fig. 1 提供重复边界、残差旁路和真实运算节点的示例。MAE Fig. 1 提供跨栅格、序列和重建视图追踪对象的示例。屏幕示意图预设还参考了 24 张早期 SVG 的画布、角色色和图元。[Transformer](https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf#page=3) · [MAE](https://openaccess.thecvf.com/content/CVPR2022/papers/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper.pdf#page=1) · [制作沿革](references/sources.md)
-- **科研制图与统计。** Rougier 等讨论如何让图服务读者任务。Crameri 等说明不同数据类型的颜色映射与色觉可达性。Weissgerber 等展示原始点和配对信息。Greenland 等支撑效应估计、区间与统计量的明确报告。[Rougier 等](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833) · [Crameri 等](https://www.nature.com/articles/s41467-020-19160-7) · [Weissgerber 等](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128) · [Greenland 等](https://link.springer.com/article/10.1007/s10654-016-0149-3)
-- **期刊组版与输出。** 从 Nature、Nature Methods、Nature Communications、Nature Biomedical Engineering 和 Science 的九篇论文图件观察跨栏总览、局部放大、细轴线、面板字母和紧凑图例。Nature 预设的栏宽、字号和输出格式来自官方指南。[论文原图与逐图观察](references/journal-merge.md) · [Nature 组版指南](https://research-figure-guide.nature.com/figures/building-and-exporting-figure-panels/) · [Nature 文件规范](https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/)
-- **机制示意与图像。** Bang Wong 的总览和箭头文章提供构图原则。正式生物过程图可按 SBGN 选择符号。图像拼接、标注和比例尺参考 Nature 图像完整性指南。[示意图指南与出处](references/schematics.md)
-- **模型解释与版式。** Lundberg 等的 TreeSHAP 论文，以及 SHAP 和 scikit-learn 文档，提供归因和 PDP／ICE 的定义。Accept 的小红书笔记提供预测诊断、交互总览和对齐轨道等 11 个视觉例子。[定量图与方法出处](references/quantitative.md) · [逐图观察](references/model-explanation-layouts.md) · [小红书原帖](https://www.xiaohongshu.com/explore/6b02cc1b000000002b0002ff)
+- **Diagrams and model architectures.** Figure 1 of the Transformer paper shows repeated blocks and residual connections. Figure 1 of the MAE paper tracks patches across grid, sequence and reconstruction views. Measurements from 24 earlier SVGs informed the screen presets. [Transformer](https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf#page=3) · [MAE](https://openaccess.thecvf.com/content/CVPR2022/papers/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper.pdf#page=1) · [Design history](references/sources.md)
+- **Data visualization and statistics.** Rougier and colleagues discuss designing around a reader’s task. Crameri and colleagues cover color scales and accessibility. Weissgerber and colleagues illustrate individual observations and pairing. Greenland and colleagues discuss effect estimates, intervals and statistical interpretation. [Rougier et al.](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833) · [Crameri et al.](https://www.nature.com/articles/s41467-020-19160-7) · [Weissgerber et al.](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002128) · [Greenland et al.](https://link.springer.com/article/10.1007/s10654-016-0149-3)
+- **Journal layouts.** Nine papers in Nature, Nature Methods, Nature Communications, Nature Biomedical Engineering and Science illustrate full-width overviews, insets, fine axes, panel lettering and compact legends. The Nature preset follows the publisher’s guidance on column widths, type sizes and file formats. [Figure notes](references/journal-merge.md) · [Nature layout guide](https://research-figure-guide.nature.com/figures/building-and-exporting-figure-panels/) · [Nature file specifications](https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/)
+- **Mechanisms and images.** Bang Wong’s articles on overviews and arrows inform the composition guidelines. SBGN provides symbols for biological processes. Nature’s image integrity guidance covers splicing, annotations and scale bars. [Diagram guide and sources](references/schematics.md)
+- **Model interpretation.** The TreeSHAP paper by Lundberg and colleagues and the SHAP and scikit-learn documentation inform the guidance on feature attribution, partial dependence and individual conditional expectation. A Xiaohongshu post by Accept illustrates 11 layouts for diagnostics, interactions and aligned tracks. [Quantitative methods](references/quantitative.md) · [Layout notes](references/model-explanation-layouts.md) · [Original post](https://www.xiaohongshu.com/explore/6b02cc1b000000002b0002ff)
 
-技能的入口和成品检查见 [SKILL.md](SKILL.md)。组图可按实际阅读任务选用[构图规范](references/composition.md)，屏幕 SVG 图元见[示意图预设](references/style-spec.md)和[示意图示例](references/recipes.md)。
+See [SKILL.md](SKILL.md) for the figure review checklist. The [composition guide](references/composition.md), [SVG style guide](references/style-spec.md) and [diagram examples](references/recipes.md) cover layout and drawing conventions. These detailed guides are in Chinese.
 
-项目代码采用 [MIT License](LICENSE)。文献和第三方图件遵循各自的署名及使用许可。
+The code is available under the [MIT License](LICENSE). Third-party materials retain their own attribution and licensing terms.

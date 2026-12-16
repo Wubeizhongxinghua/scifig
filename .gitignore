@@ -18,6 +18,7 @@ dist/
 # Keep gallery assets
 !figures/*.png
 !figures/*.svg
+!assets/language/*.svg
 !figures/*-panel.pdf
 
 # OS / editor
