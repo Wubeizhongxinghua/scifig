@@ -225,7 +225,7 @@ python3 -m unittest discover -s tests
 
 示意图、流程图和架构图每次都先看[双语流程图册](assets/reference-set/workflow/index.md)里的同类图。这幅模拟流程把两路输入的检查步骤逐列对齐，箭头指向汇总表。气温和降水量各自检查，再合并到同一张表。表中 NA 表示缺测。
 
-[中文 SVG](figures/weather-workflow.zh-CN.svg) · [English SVG](figures/weather-workflow.en.svg) · [English PNG](figures/weather-workflow.en.png) · [复现脚本](examples/draw_weather.py)。用 `python3 examples/draw_weather.py --svg-only` 生成中文 SVG。加 `--lang en` 生成英文版。同时输出 PNG 时去掉 `--svg-only`，需安装 Chrome 或 Chromium。中文版还需要中文字体。
+[中文 SVG](figures/weather-workflow.zh-CN.svg) · [English SVG](figures/weather-workflow.en.svg) · [English PNG](figures/weather-workflow.en.png) · [复现脚本](examples/draw_weather.py)。用 `python3 examples/draw_weather.py --svg-only` 生成中文 SVG。加 `--lang en` 生成英文版。同时输出 PNG 时去掉 `--svg-only`，需安装 Pillow 和 Chrome 或 Chromium 浏览器。中文版还需要中文字体。
 
 ### 数据流与样本匹配流程 · 按样本 ID 对齐仪器读数
 

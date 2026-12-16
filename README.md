@@ -225,7 +225,7 @@ These editable SVGs keep labels as `<text>` elements. Run `scripts/scifig_kit.py
 
 Start with the [bilingual workflow examples](assets/reference-set/workflow/index.md). Here, time checks and quality checks line up across the two inputs. Arrows converge on a table keyed by station and hour. NA marks a missing observation.
 
-[Editable SVG](figures/weather-workflow.en.svg) · [Chinese SVG](figures/weather-workflow.zh-CN.svg) · [Chinese PNG](figures/weather-workflow.zh-CN.png) · [Script](examples/draw_weather.py). Run `python3 examples/draw_weather.py --lang en --svg-only` to generate the English SVG. Omit `--svg-only` to render a PNG with Chrome or Chromium. Chinese output also requires a Chinese font.
+[Editable SVG](figures/weather-workflow.en.svg) · [Chinese SVG](figures/weather-workflow.zh-CN.svg) · [Chinese PNG](figures/weather-workflow.zh-CN.png) · [Script](examples/draw_weather.py). Run `python3 examples/draw_weather.py --lang en --svg-only` to generate the English SVG. Omit `--svg-only` to render a PNG with Pillow and either Chrome or Chromium. Chinese output also requires a Chinese font.
 
 ### Matching instrument readings by sample ID
 
