@@ -1,0 +1,29 @@
+{
+  "canvas": {"width": 1000, "margin": 24, "gutter": 24, "title_baseline": 32,
+             "rule_y": 45, "content_top": 68},
+  "type": {"title": 21, "label": 17, "sub": 15, "note": 14, "value": 13,
+           "footnote": 12, "panel_letter": 18,
+           "weights": {"title": 650, "label": 550, "accent": 600, "body": 400}},
+  "stroke": {"wire": 1.8, "outline": 1.0, "hairline": 0.85, "emphasis": 2.0,
+             "data_bar": 5, "arrow_len": 7, "arrow_spread": 4},
+  "dash": {"unused": "3 3", "optional": "4 4", "secondary": "3 5"},
+  "colors": {
+    "ink": "#203245", "ink2": "#536477", "wire": "#586c7c",
+    "rule": "#c6d0d5", "paper": "#ffffff", "panel": "#f5f8fa", "ghost": "#f7f9fa",
+    "blue": {"main": "#527ba0", "face": "#d4e4ef", "light": "#e8f1f7", "side": "#a5c2d7"},
+    "green": {"main": "#2f796e", "face": "#d4e8df", "light": "#9bc4b0"},
+    "rust": {"main": "#a95340", "face": "#edc6b8", "light": "#fbefe9", "side": "#bd7a68"},
+    "amber": {"main": "#9a702f", "face": "#e2c385", "light": "#f8edd5"},
+    "lilac": {"main": "#84698f", "face": "#decedf", "light": "#f2ecf4"}
+  },
+  "semantics": {
+    "blue": "reference / control / input features",
+    "green": "case / predicted class / selected path",
+    "rust": "classifier / fitted coefficients",
+    "amber": "highlighted interval / threshold",
+    "lilac": "rare fourth category only",
+    "grey": "absent, unused, or optional element (paired with dashed stroke)"
+  },
+  "qa": {"min_footnote": 12, "min_body": 14, "overlap_tolerance": 0.5,
+         "forbidden_substrings": ["/home/", "/scratch/", "/mnt/", "C:\\Users\\", "hf_", "ghp_", "AKIA"]}
+}

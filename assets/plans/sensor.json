@@ -1,0 +1,138 @@
+{
+  "page_mm": [
+    183,
+    170
+  ],
+  "references": [
+    "XHS-01",
+    "J1-F2",
+    "J2-F5"
+  ],
+  "design": [
+    "XHS-01 aligns marginal histograms and residuals to equal-scale agreement plots. J1-F2 keeps conditions in columns. J2-F5 places a separate summary column at right. Replace the pooled fit with a local bias curve and pointwise intervals."
+  ],
+  "shared_key_mm": [
+    0,
+    86,
+    183,
+    7
+  ],
+  "panels": [
+    {
+      "id": "A",
+      "role": "standard",
+      "chart": "Internal agreement, marginal distributions and aligned signed errors",
+      "box_mm": [
+        0,
+        0,
+        61,
+        86
+      ]
+    },
+    {
+      "id": "B",
+      "role": "standard",
+      "chart": "External agreement, marginal distributions and aligned signed errors",
+      "box_mm": [
+        61,
+        0,
+        61,
+        86
+      ]
+    },
+    {
+      "id": "C",
+      "role": "standard",
+      "chart": "Within-cohort signed error histograms",
+      "box_mm": [
+        122,
+        0,
+        61,
+        29
+      ]
+    },
+    {
+      "id": "D",
+      "role": "standard",
+      "chart": "Cumulative percentage within each absolute error limit",
+      "box_mm": [
+        122,
+        29,
+        61,
+        29
+      ]
+    },
+    {
+      "id": "E",
+      "role": "standard",
+      "chart": "External minus internal error metrics and bootstrap intervals",
+      "box_mm": [
+        122,
+        58,
+        61,
+        28
+      ]
+    },
+    {
+      "id": "F",
+      "role": "standard",
+      "chart": "Underestimation rates and Wilson intervals by reference concentration",
+      "box_mm": [
+        0,
+        93,
+        61,
+        35
+      ]
+    },
+    {
+      "id": "G",
+      "role": "standard",
+      "chart": "Rates above an illustrative absolute error of 5 mg/L and Wilson intervals",
+      "box_mm": [
+        61,
+        93,
+        61,
+        35
+      ]
+    },
+    {
+      "id": "H",
+      "role": "standard",
+      "chart": "Mean squared error partitioned into variance and squared bias",
+      "box_mm": [
+        122,
+        93,
+        61,
+        35
+      ]
+    },
+    {
+      "id": "I",
+      "role": "custom",
+      "chart": "Reference ranges linked across two denominators",
+      "box_mm": [
+        0,
+        128,
+        96,
+        42
+      ],
+      "question": "Which ranges contribute more squared error than their sample share suggests?",
+      "encoding": "Within each cohort, connect the same five reference bins across the sample and squared error strips. Width is the fraction of the respective total. Read the combined shares at or above 60 mg/L at right.",
+      "alternatives": "Paired fraction bars by bin or connected strips. Strips preserve both totals and expose redistribution across the 60 mg/L boundary."
+    },
+    {
+      "id": "J",
+      "role": "custom",
+      "chart": "External sample pairs and their individual contributions to squared error",
+      "box_mm": [
+        96,
+        128,
+        87,
+        42
+      ],
+      "question": "Which external measurements contribute the most squared error and in which direction?",
+      "encoding": "Select the ten largest absolute errors and order them by reference concentration. Each sample column links the two original measurements to a bar for its share of all external squared error.",
+      "alternatives": "Sorted signed error bars or matched endpoints with individual contributions. The latter retains the concentration, sign and contribution for each sample."
+    }
+  ]
+}

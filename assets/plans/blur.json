@@ -1,0 +1,134 @@
+{
+  "page_mm": [
+    183,
+    168
+  ],
+  "references": [
+    "J6-F3",
+    "J8-F3",
+    "XHS-11"
+  ],
+  "adaptation": [
+    "Retain the same digit order in the input montage, confusion matrix, individual failure tracks and recovery summary, following the group order in J6-F3.",
+    "Repeat the split between a wide view of paired observations and a summary in two rows, following J8-F3.",
+    "Adapt the marginal totals of XHS-11 to show the denominator and the first blur level with at least half of the initial hits lost. Use the measured blur grid instead of a ranked feature axis."
+  ],
+  "panels": [
+    {
+      "id": "A",
+      "role": "standard",
+      "chart": "One simulated display image per digit at four blur levels",
+      "box_mm": [
+        0,
+        0,
+        56,
+        47
+      ]
+    },
+    {
+      "id": "B",
+      "role": "standard",
+      "chart": "Overall top-one and top-two accuracy",
+      "box_mm": [
+        56,
+        0,
+        63,
+        47
+      ]
+    },
+    {
+      "id": "C",
+      "role": "standard",
+      "chart": "Confusion counts at a blur of 2 pixels",
+      "box_mm": [
+        119,
+        0,
+        64,
+        47
+      ]
+    },
+    {
+      "id": "D",
+      "role": "custom",
+      "chart": "Failure tracks for initially correct images",
+      "box_mm": [
+        0,
+        47,
+        102,
+        42
+      ],
+      "question": "At what sampled blur does each digit first lose half of its clean hits?",
+      "encoding": "Each row starts with all clean hits. The upper staircase retains images never missed so far. Vertical columns below the baseline count first misses as a fraction of the same starting group. A diamond marks the first step at or below half and the right margin lists the original group size.",
+      "alternative": "Separate recall curves would count an image again after a later recovery and could obscure the first missed prediction."
+    },
+    {
+      "id": "E",
+      "role": "standard",
+      "chart": "Source digits of calls assigned to eight",
+      "box_mm": [
+        102,
+        47,
+        81,
+        42
+      ]
+    },
+    {
+      "id": "F",
+      "role": "custom",
+      "chart": "Predicted labels of the same 120 fives",
+      "box_mm": [
+        0,
+        89,
+        102,
+        38
+      ],
+      "question": "Do fives called six or nine at two pixels keep those labels under stronger blur?",
+      "encoding": "At each sampled blur the block heights count calls to each digit. Band thickness tracks the same image IDs between adjacent columns. Colour follows the label at the left end of each band.",
+      "alternative": "A stacked bar chart would retain label counts but lose the identity of images changing labels."
+    },
+    {
+      "id": "G",
+      "role": "standard",
+      "chart": "Individual cosine score differences relative to five at two pixels",
+      "box_mm": [
+        102,
+        89,
+        81,
+        38
+      ]
+    },
+    {
+      "id": "H",
+      "role": "standard",
+      "chart": "Middle segment intensity of zeros and eights",
+      "box_mm": [
+        0,
+        127,
+        61,
+        41
+      ]
+    },
+    {
+      "id": "I",
+      "role": "standard",
+      "chart": "Top-one accuracy after matching the template blur",
+      "box_mm": [
+        61,
+        127,
+        61,
+        41
+      ]
+    },
+    {
+      "id": "J",
+      "role": "standard",
+      "chart": "Recall by digit with clean and matched templates at two pixels",
+      "box_mm": [
+        122,
+        127,
+        61,
+        41
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "page_mm": [
+    183,
+    116
+  ],
+  "references": [
+    "XHS-11",
+    "J1-F4"
+  ],
+  "design": [
+    "The marginal summaries of XHS-11 share the matrix coordinates. Here both means use the exact time grid of the trials above them.",
+    "J1-F4 uses a common ordering across several views. Here the row order is frozen before alignment, and six ranks are marked for the linked readout."
+  ],
+  "panels": [
+    {
+      "id": "A",
+      "role": "standard",
+      "chart": "Clock-referenced trial heatmap",
+      "box_mm": [
+        0,
+        0,
+        69,
+        69
+      ]
+    },
+    {
+      "id": "B",
+      "role": "standard",
+      "chart": "Event-referenced trial heatmap",
+      "box_mm": [
+        69,
+        0,
+        69,
+        69
+      ]
+    },
+    {
+      "id": "C",
+      "role": "standard",
+      "chart": "Clock-referenced mean and pointwise intervals",
+      "box_mm": [
+        0,
+        69,
+        69,
+        47
+      ]
+    },
+    {
+      "id": "D",
+      "role": "standard",
+      "chart": "Event-referenced mean and pointwise intervals",
+      "box_mm": [
+        69,
+        69,
+        69,
+        47
+      ]
+    },
+    {
+      "id": "E",
+      "role": "custom",
+      "chart": "Trigger displacement and matched waveforms",
+      "box_mm": [
+        138,
+        0,
+        45,
+        116
+      ],
+      "question": "Which samples move, and by how much?",
+      "encoding": "Each pair is one heatmap row marked at the right edge. An arrow spans the displacement from the recorded trigger to zero. Signed labels give the time shift in milliseconds. The paired waveforms have the same vertical gain."
+    }
+  ]
+}

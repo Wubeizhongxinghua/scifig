@@ -1,0 +1,129 @@
+{
+  "page_mm": [
+    183,
+    168
+  ],
+  "references": [
+    "J8-F4",
+    "J8-F3"
+  ],
+  "adaptation": "Use a long overview with a short comparator and align the bottom four axes. Retain real plate coordinates, with a separate scale for endpoint dots.",
+  "panels": [
+    {
+      "id": "a",
+      "chart": "Three snapshots on one temperature scale",
+      "role": "standard",
+      "box_mm": [
+        2,
+        1,
+        135,
+        56
+      ]
+    },
+    {
+      "id": "b",
+      "chart": "Half-height contours",
+      "role": "custom",
+      "box_mm": [
+        137,
+        1,
+        45,
+        56
+      ],
+      "question": "Does the half-height footprint change in both dimensions?",
+      "encoding": "Trace 50% of each map maximum on one equal-aspect xy plane, marking where each footprint meets the central cut. Use the three snapshot styles.",
+      "alternative": "A single width conceals differences between the horizontal and vertical extent."
+    },
+    {
+      "id": "c",
+      "chart": "Centerline contrast",
+      "role": "standard",
+      "box_mm": [
+        2,
+        58,
+        45,
+        51
+      ]
+    },
+    {
+      "id": "d",
+      "chart": "Fraction of peak",
+      "role": "standard",
+      "box_mm": [
+        47,
+        58,
+        45,
+        51
+      ]
+    },
+    {
+      "id": "e",
+      "chart": "Half-height width and CI",
+      "role": "standard",
+      "box_mm": [
+        92,
+        58,
+        45,
+        51
+      ]
+    },
+    {
+      "id": "f",
+      "chart": "Area above each fixed threshold",
+      "role": "standard",
+      "box_mm": [
+        137,
+        58,
+        45,
+        51
+      ]
+    },
+    {
+      "id": "g",
+      "chart": "Regions over time",
+      "role": "standard",
+      "box_mm": [
+        2,
+        110,
+        45,
+        52
+      ]
+    },
+    {
+      "id": "h",
+      "chart": "Plate trajectories and endpoint",
+      "role": "custom",
+      "box_mm": [
+        47,
+        110,
+        45,
+        52
+      ],
+      "question": "How does the endpoint compare between plates with similar initial warming?",
+      "encoding": "Sort the two blocks by the center value at 20 min. Read the six timed measurements and the aligned endpoint symbol row by row using separate scales.",
+      "alternative": "Twenty overlaid curves obscure individual plate order."
+    },
+    {
+      "id": "i",
+      "chart": "Acute versus retained warming",
+      "role": "standard",
+      "box_mm": [
+        92,
+        110,
+        45,
+        52
+      ]
+    },
+    {
+      "id": "j",
+      "chart": "Endpoint values and contrast",
+      "role": "standard",
+      "box_mm": [
+        137,
+        110,
+        45,
+        52
+      ]
+    }
+  ]
+}

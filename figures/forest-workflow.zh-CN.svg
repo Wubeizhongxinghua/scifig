@@ -1,0 +1,348 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="354" viewBox="0 0 1160 354" lang="zh-CN" role="img" aria-labelledby="title desc">
+  <title id="title">汇总图像分类错误率的变化</title>
+  <desc id="desc">各模拟中心用等量、独立的两组图像比较分类器。色带两端宽度表示按图像数加权和各中心等权时的权重。菱形两端为固定这些中心时按正态近似计算的 95% 置信区间，竖线表示汇总差值。</desc>
+  <rect x="0" y="0" width="1160" height="354" fill="#fff" />
+  <text x="24" y="32" fill="#203245" font-size="21" font-weight="700" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">图像分类</text>
+  <path d="M24 45 H319" stroke="#c6d0d5" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="368" y="32" fill="#203245" font-size="21" font-weight="700" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">各中心错误率差值</text>
+  <path d="M368 45 H568" stroke="#c6d0d5" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="627" y="32" fill="#203245" font-size="21" font-weight="700" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">各中心权重</text>
+  <path d="M627 45 H876" stroke="#c6d0d5" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="925" y="32" fill="#203245" font-size="21" font-weight="700" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">汇总差值（95% CI）</text>
+  <path d="M925 45 H1136" stroke="#c6d0d5" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <g id="independent-image-sets">
+    <text x="24" y="71" fill="#203245" font-size="17" font-weight="650" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">中心 01</text>
+    <text x="319" y="71" fill="#536477" font-size="16" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">错分数 / 图像数</text>
+    <path d="M24 191 H316" stroke="#c6d0d5" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" />
+    <g id="baseline">
+      <g transform="translate(24 96)">
+        <rect x="10" y="-10" width="69" height="52" rx="2" fill="#fff" stroke="#527ba0" stroke-width="1" />
+        <rect x="5" y="-5" width="69" height="52" rx="2" fill="#fff" stroke="#527ba0" stroke-width="1" />
+        <rect x="0" y="0" width="69" height="52" rx="2" fill="#fff" stroke="#527ba0" stroke-width="1" />
+        <rect x="3" y="3" width="63" height="46" fill="#e8f1f7" />
+        <circle cx="16" cy="14" r="6" fill="#e2b65b" stroke="none" stroke-width="1.2" />
+        <path d="M3 33 L17 20 L24 27 L41 9 L66 34 V49 H3 Z" stroke="none" stroke-width="0" fill="#527ba0" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M41 9 L32 19 L38 16 L42 20 L44 17 L51 19 Z" stroke="none" stroke-width="0" fill="#fff" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M3 30 Q17 32 31 37 Q46 28 66 26 V49 H3 Z" stroke="none" stroke-width="0" fill="#2f796e" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M32 37 Q56 38 39 42 Q26 45 53 49 H30 Q21 44 35 42 Q50 39 32 37" stroke="none" stroke-width="0" fill="#e8f1f7" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M12 41 v-5 m-4 1 l4 -14 4 14 Z" stroke="#203245" stroke-width="0.9" fill="#203245" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M20 41 v-5 m-4 1 l4 -9 4 9 Z" stroke="#203245" stroke-width="0.9" fill="#203245" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M57 41 v-5 m-4 1 l4 -15 4 15 Z" stroke="#203245" stroke-width="0.9" fill="#203245" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M50 41 v-5 m-4 1 l4 -10 4 10 Z" stroke="#203245" stroke-width="0.9" fill="#203245" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <path d="M111 119 H128 M121 115 l7 4 -7 4" stroke="#586c7c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <g transform="translate(163 119)">
+        <g transform="rotate(0)">
+          <path d="M-15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <g transform="rotate(90)">
+          <path d="M-15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <g transform="rotate(180)">
+          <path d="M-15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <g transform="rotate(270)">
+          <path d="M-15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <rect x="-22" y="-22" width="44" height="44" rx="5" stroke="#827E96" stroke-width="1.6" fill="#fff" />
+        <rect x="-19" y="-19" width="38" height="38" rx="3" fill="#827E96" opacity="0.12" />
+        <path d="M-12 -9 L0 -13" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 -9 L0 -4" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 -9 L0 4" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 -9 L0 13" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 0 L0 -13" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 0 L0 -4" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 0 L0 4" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 0 L0 13" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 9 L0 -13" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 9 L0 -4" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 9 L0 4" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 9 L0 13" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 -13 L12 -6" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 -13 L12 6" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 -4 L12 -6" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 -4 L12 6" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 4 L12 -6" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 4 L12 6" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 13 L12 -6" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 13 L12 6" stroke="#827E96" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <circle cx="-12" cy="-9" r="2.35" fill="#fff" stroke="#827E96" stroke-width="1.35" />
+        <circle cx="-12" cy="0" r="2.35" fill="#fff" stroke="#827E96" stroke-width="1.35" />
+        <circle cx="-12" cy="9" r="2.35" fill="#fff" stroke="#827E96" stroke-width="1.35" />
+        <circle cx="0" cy="-13" r="2.35" fill="#fff" stroke="#827E96" stroke-width="1.35" />
+        <circle cx="0" cy="-4" r="2.35" fill="#fff" stroke="#827E96" stroke-width="1.35" />
+        <circle cx="0" cy="4" r="2.35" fill="#fff" stroke="#827E96" stroke-width="1.35" />
+        <circle cx="0" cy="13" r="2.35" fill="#fff" stroke="#827E96" stroke-width="1.35" />
+        <circle cx="12" cy="-6" r="2.35" fill="#fff" stroke="#827E96" stroke-width="1.35" />
+        <circle cx="12" cy="6" r="2.35" fill="#fff" stroke="#827E96" stroke-width="1.35" />
+      </g>
+      <text x="163" y="171" fill="#203245" font-size="17" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">原版</text>
+      <path d="M197 119 H217 M210 115 l7 4 -7 4" stroke="#586c7c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="269" y="114" fill="#536477" font-size="16" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">736 / 5,400</text>
+      <text x="269" y="140" fill="#203245" font-size="21" font-weight="650" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">13.63%</text>
+    </g>
+    <g id="upgrade">
+      <g transform="translate(24 216)">
+        <rect x="10" y="-10" width="69" height="52" rx="2" fill="#fff" stroke="#527ba0" stroke-width="1" />
+        <rect x="5" y="-5" width="69" height="52" rx="2" fill="#fff" stroke="#527ba0" stroke-width="1" />
+        <rect x="0" y="0" width="69" height="52" rx="2" fill="#fff" stroke="#527ba0" stroke-width="1" />
+        <rect x="3" y="3" width="63" height="46" fill="#e8f1f7" />
+        <circle cx="47" cy="14" r="6" fill="#e2b65b" stroke="none" stroke-width="1.2" />
+        <path d="M3 28 Q11 20 22 26 T46 24 Q58 21 66 26 V48 H3 Z" stroke="none" stroke-width="0" fill="#527ba0" stroke-linecap="round" stroke-linejoin="round" opacity="0.45" />
+        <rect x="3" y="29" width="63" height="20" fill="#527ba0" />
+        <path d="M48 32 h12" stroke="#fff" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.72" />
+        <path d="M38 37 h18" stroke="#fff" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.72" />
+        <path d="M51 43 h11" stroke="#fff" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.72" />
+        <path d="M40 46 h5" stroke="#fff" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.72" />
+        <path d="M32 40 h12" stroke="#fff" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.72" />
+        <path d="M3 32 L21 29 L30 33 L33 42 L44 49 H3 Z" stroke="none" stroke-width="0" fill="#2f796e" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M14 30 L17 15 H23 L26 30 Z" stroke="#203245" stroke-width="0.8" fill="#fff" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M15 14 L20 10 L25 14 Z M17 16 H23 V19 H17 Z M19 30 V26 H21 V30" stroke="#203245" stroke-width="0.9" fill="#203245" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M16 22 H24" stroke="#AD5469" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <path d="M111 239 H128 M121 235 l7 4 -7 4" stroke="#586c7c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <g transform="translate(163 239)">
+        <g transform="rotate(0)">
+          <path d="M-15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <g transform="rotate(90)">
+          <path d="M-15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <g transform="rotate(180)">
+          <path d="M-15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <g transform="rotate(270)">
+          <path d="M-15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M-3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M3 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M9 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M15 -21 v-6" stroke="#586c7c" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+        <rect x="-22" y="-22" width="44" height="44" rx="5" stroke="#28847E" stroke-width="1.6" fill="#fff" />
+        <rect x="-19" y="-19" width="38" height="38" rx="3" fill="#28847E" opacity="0.12" />
+        <path d="M-12 -9 L0 -13" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 -9 L0 -4" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 -9 L0 4" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 -9 L0 13" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 0 L0 -13" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 0 L0 -4" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 0 L0 4" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 0 L0 13" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 9 L0 -13" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 9 L0 -4" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 9 L0 4" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M-12 9 L0 13" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 -13 L12 -6" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 -13 L12 6" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 -4 L12 -6" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 -4 L12 6" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 4 L12 -6" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 4 L12 6" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 13 L12 -6" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <path d="M0 13 L12 6" stroke="#28847E" stroke-width="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.76" />
+        <circle cx="-12" cy="-9" r="2.35" fill="#fff" stroke="#28847E" stroke-width="1.35" />
+        <circle cx="-12" cy="0" r="2.35" fill="#fff" stroke="#28847E" stroke-width="1.35" />
+        <circle cx="-12" cy="9" r="2.35" fill="#fff" stroke="#28847E" stroke-width="1.35" />
+        <circle cx="0" cy="-13" r="2.35" fill="#fff" stroke="#28847E" stroke-width="1.35" />
+        <circle cx="0" cy="-4" r="2.35" fill="#fff" stroke="#28847E" stroke-width="1.35" />
+        <circle cx="0" cy="4" r="2.35" fill="#fff" stroke="#28847E" stroke-width="1.35" />
+        <circle cx="0" cy="13" r="2.35" fill="#fff" stroke="#28847E" stroke-width="1.35" />
+        <circle cx="12" cy="-6" r="2.35" fill="#fff" stroke="#28847E" stroke-width="1.35" />
+        <circle cx="12" cy="6" r="2.35" fill="#fff" stroke="#28847E" stroke-width="1.35" />
+      </g>
+      <text x="163" y="291" fill="#203245" font-size="17" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">新版</text>
+      <path d="M197 239 H217 M210 235 l7 4 -7 4" stroke="#586c7c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="269" y="234" fill="#536477" font-size="16" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">417 / 5,400</text>
+      <text x="269" y="260" fill="#203245" font-size="21" font-weight="650" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">7.72%</text>
+    </g>
+    <path d="M320 239 H325 Q335 239 335 229 V129 Q335 119 325 119 H320" stroke="#586c7c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M326 119 Q335 119 335 110 Q335 98 345 98 H359 M352 94 l7 4 -7 4" stroke="#586c7c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="center-differences">
+    <text x="368" y="71" fill="#536477" font-size="16" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">新版 − 原版（百分点）</text>
+    <rect x="365" y="86" width="205" height="23" fill="#527ba0" opacity="0.1" />
+    <path d="M496 83 V273" stroke="#586c7c" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4" />
+    <text x="380" y="103" fill="#203245" font-size="15" font-weight="650" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">01</text>
+    <path d="M496 98 H407.39" stroke="#527ba0" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="407.39" cy="98" r="4" fill="#527ba0" stroke="#527ba0" stroke-width="1.7" />
+    <text x="380" y="121" fill="#536477" font-size="15" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">02</text>
+    <path d="M496 116 H430.58" stroke="#c6d0d5" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="430.58" cy="116" r="4" fill="#527ba0" stroke="#527ba0" stroke-width="1.7" />
+    <text x="380" y="139" fill="#536477" font-size="15" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">03</text>
+    <path d="M496 134 H469.12" stroke="#c6d0d5" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="469.12" cy="134" r="4" fill="#527ba0" stroke="#527ba0" stroke-width="1.7" />
+    <text x="380" y="157" fill="#536477" font-size="15" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">04</text>
+    <path d="M496 152 H471.83" stroke="#c6d0d5" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="471.83" cy="152" r="4" fill="#527ba0" stroke="#527ba0" stroke-width="1.7" />
+    <text x="380" y="175" fill="#536477" font-size="15" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">05</text>
+    <path d="M496 170 H473.2" stroke="#c6d0d5" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="473.2" cy="170" r="4" fill="#527ba0" stroke="#527ba0" stroke-width="1.7" />
+    <text x="380" y="193" fill="#536477" font-size="15" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">06</text>
+    <path d="M496 188 H492.88" stroke="#c6d0d5" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="492.88" cy="188" r="4" fill="#527ba0" stroke="#527ba0" stroke-width="1.7" />
+    <text x="380" y="211" fill="#536477" font-size="15" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">07</text>
+    <path d="M496 206 H514.75" stroke="#c6d0d5" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="514.75" cy="206" r="4" fill="#527ba0" stroke="#527ba0" stroke-width="1.7" />
+    <text x="380" y="229" fill="#536477" font-size="15" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">08</text>
+    <path d="M496 224 H516.77" stroke="#c6d0d5" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="516.77" cy="224" r="4" fill="#527ba0" stroke="#527ba0" stroke-width="1.7" />
+    <text x="380" y="247" fill="#536477" font-size="15" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">09</text>
+    <path d="M496 242 H529.33" stroke="#c6d0d5" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="529.33" cy="242" r="4" fill="#527ba0" stroke="#527ba0" stroke-width="1.7" />
+    <text x="380" y="265" fill="#536477" font-size="15" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">10</text>
+    <path d="M496 260 H553.95" stroke="#c6d0d5" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="553.95" cy="260" r="4" fill="#527ba0" stroke="#527ba0" stroke-width="1.7" />
+    <text x="532" y="103" fill="#203245" font-size="15" font-weight="650" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">−5.91</text>
+    <path d="M399 273 H567" stroke="#586c7c" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M406 273 v4" stroke="#586c7c" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="406" y="295" fill="#536477" font-size="15" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">−6</text>
+    <path d="M451 273 v4" stroke="#586c7c" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="451" y="295" fill="#536477" font-size="15" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">−3</text>
+    <path d="M496 273 v4" stroke="#586c7c" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="496" y="295" fill="#536477" font-size="15" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">0</text>
+    <path d="M541 273 v4" stroke="#586c7c" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="541" y="295" fill="#536477" font-size="15" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">3</text>
+    <path d="M575 172 H584 q11 0 11 -11 V113 q0 -11 11 -11 H616 M609 98 l7 4 -7 4" stroke="#586c7c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M575 172 H584 q11 0 11 11 V231 q0 11 11 11 H616 M609 238 l7 4 -7 4" stroke="#586c7c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="center-weight-comparison">
+    <g id="weight-01">
+      <title>中心 01，按图像数加权 30.3%，各中心等权 10.0%</title>
+      <path d="M627.0 111 H702.37 C702.37 165 651.9 165 651.9 209 V233 H627.0 V209 C627.0 165 627.0 165 627.0 111 Z" stroke="#fff" stroke-width="1.3" fill="#527ba0" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.46" />
+      <rect x="627.0" y="93" width="75.37" height="18" fill="#3E506E" stroke="#fff" stroke-width="1" fill-opacity="1" />
+      <rect x="627.0" y="233" width="24.9" height="18" fill="#AD5469" stroke="#fff" stroke-width="1" fill-opacity="1" />
+      <text x="639.45" y="226" fill="#203245" font-size="14" font-weight="650" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">01</text>
+    </g>
+    <g id="weight-02">
+      <title>中心 02，按图像数加权 20.2%，各中心等权 10.0%</title>
+      <path d="M702.37 111 H752.62 C752.62 165 676.8 165 676.8 209 V233 H651.9 V209 C651.9 165 702.37 165 702.37 111 Z" stroke="#fff" stroke-width="1.3" fill="#527ba0" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.22" />
+      <rect x="702.37" y="93" width="50.25" height="18" fill="#3E506E" stroke="#fff" stroke-width="1" fill-opacity="0.68" />
+      <rect x="651.9" y="233" width="24.9" height="18" fill="#AD5469" stroke="#fff" stroke-width="1" fill-opacity="0.68" />
+      <text x="664.3499999999999" y="226" fill="#203245" font-size="14" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">02</text>
+    </g>
+    <g id="weight-03">
+      <title>中心 03，按图像数加权 13.5%，各中心等权 10.0%</title>
+      <path d="M752.62 111 H786.11 C786.11 165 701.7 165 701.7 209 V233 H676.8 V209 C676.8 165 752.62 165 752.62 111 Z" stroke="#fff" stroke-width="1.3" fill="#527ba0" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.16" />
+      <rect x="752.62" y="93" width="33.49" height="18" fill="#3E506E" stroke="#fff" stroke-width="1" fill-opacity="0.52" />
+      <rect x="676.8" y="233" width="24.9" height="18" fill="#AD5469" stroke="#fff" stroke-width="1" fill-opacity="0.52" />
+      <text x="689.25" y="226" fill="#203245" font-size="14" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">03</text>
+    </g>
+    <g id="weight-04">
+      <title>中心 04，按图像数加权 10.1%，各中心等权 10.0%</title>
+      <path d="M786.11 111 H811.24 C811.24 165 726.6 165 726.6 209 V233 H701.7 V209 C701.7 165 786.11 165 786.11 111 Z" stroke="#fff" stroke-width="1.3" fill="#527ba0" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.22" />
+      <rect x="786.11" y="93" width="25.13" height="18" fill="#3E506E" stroke="#fff" stroke-width="1" fill-opacity="0.68" />
+      <rect x="701.7" y="233" width="24.9" height="18" fill="#AD5469" stroke="#fff" stroke-width="1" fill-opacity="0.68" />
+      <text x="714.1500000000001" y="226" fill="#203245" font-size="14" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">04</text>
+    </g>
+    <g id="weight-05">
+      <title>中心 05，按图像数加权 7.0%，各中心等权 10.0%</title>
+      <path d="M811.24 111 H828.68 C828.68 165 751.5 165 751.5 209 V233 H726.6 V209 C726.6 165 811.24 165 811.24 111 Z" stroke="#fff" stroke-width="1.3" fill="#527ba0" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.16" />
+      <rect x="811.24" y="93" width="17.44" height="18" fill="#3E506E" stroke="#fff" stroke-width="1" fill-opacity="0.52" />
+      <rect x="726.6" y="233" width="24.9" height="18" fill="#AD5469" stroke="#fff" stroke-width="1" fill-opacity="0.52" />
+      <text x="739.05" y="226" fill="#203245" font-size="14" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">05</text>
+    </g>
+    <g id="weight-06">
+      <title>中心 06，按图像数加权 5.4%，各中心等权 10.0%</title>
+      <path d="M828.68 111 H842.08 C842.08 165 776.4 165 776.4 209 V233 H751.5 V209 C751.5 165 828.68 165 828.68 111 Z" stroke="#fff" stroke-width="1.3" fill="#527ba0" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.22" />
+      <rect x="828.68" y="93" width="13.4" height="18" fill="#3E506E" stroke="#fff" stroke-width="1" fill-opacity="0.68" />
+      <rect x="751.5" y="233" width="24.9" height="18" fill="#AD5469" stroke="#fff" stroke-width="1" fill-opacity="0.68" />
+      <text x="763.95" y="226" fill="#203245" font-size="14" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">06</text>
+    </g>
+    <g id="weight-07">
+      <title>中心 07，按图像数加权 4.5%，各中心等权 10.0%</title>
+      <path d="M842.08 111 H853.25 C853.25 165 801.3 165 801.3 209 V233 H776.4 V209 C776.4 165 842.08 165 842.08 111 Z" stroke="#fff" stroke-width="1.3" fill="#527ba0" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.16" />
+      <rect x="842.08" y="93" width="11.17" height="18" fill="#3E506E" stroke="#fff" stroke-width="1" fill-opacity="0.52" />
+      <rect x="776.4" y="233" width="24.9" height="18" fill="#AD5469" stroke="#fff" stroke-width="1" fill-opacity="0.52" />
+      <text x="788.8499999999999" y="226" fill="#203245" font-size="14" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">07</text>
+    </g>
+    <g id="weight-08">
+      <title>中心 08，按图像数加权 3.6%，各中心等权 10.0%</title>
+      <path d="M853.25 111 H862.32 C862.32 165 826.2 165 826.2 209 V233 H801.3 V209 C801.3 165 853.25 165 853.25 111 Z" stroke="#fff" stroke-width="1.3" fill="#527ba0" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.22" />
+      <rect x="853.25" y="93" width="9.07" height="18" fill="#3E506E" stroke="#fff" stroke-width="1" fill-opacity="0.68" />
+      <rect x="801.3" y="233" width="24.9" height="18" fill="#AD5469" stroke="#fff" stroke-width="1" fill-opacity="0.68" />
+      <text x="813.75" y="226" fill="#203245" font-size="14" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">08</text>
+    </g>
+    <g id="weight-09">
+      <title>中心 09，按图像数加权 3.0%，各中心等权 10.0%</title>
+      <path d="M862.32 111 H869.86 C869.86 165 851.1 165 851.1 209 V233 H826.2 V209 C826.2 165 862.32 165 862.32 111 Z" stroke="#fff" stroke-width="1.3" fill="#527ba0" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.16" />
+      <rect x="862.32" y="93" width="7.54" height="18" fill="#3E506E" stroke="#fff" stroke-width="1" fill-opacity="0.52" />
+      <rect x="826.2" y="233" width="24.9" height="18" fill="#AD5469" stroke="#fff" stroke-width="1" fill-opacity="0.52" />
+      <text x="838.6500000000001" y="226" fill="#203245" font-size="14" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">09</text>
+    </g>
+    <g id="weight-10">
+      <title>中心 10，按图像数加权 2.5%，各中心等权 10.0%</title>
+      <path d="M869.86 111 H876.0 C876.0 165 876.0 165 876.0 209 V233 H851.1 V209 C851.1 165 869.86 165 869.86 111 Z" stroke="#fff" stroke-width="1.3" fill="#527ba0" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.22" />
+      <rect x="869.86" y="93" width="6.14" height="18" fill="#3E506E" stroke="#fff" stroke-width="1" fill-opacity="0.68" />
+      <rect x="851.1" y="233" width="24.9" height="18" fill="#AD5469" stroke="#fff" stroke-width="1" fill-opacity="0.68" />
+      <text x="863.55" y="226" fill="#203245" font-size="14" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">10</text>
+    </g>
+    <text x="627" y="71" fill="#203245" font-size="17" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">按图像数加权</text>
+    <text x="876" y="71" fill="#3E506E" font-size="16" font-weight="650" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">中心 01 · 30.3%</text>
+    <text x="627" y="286" fill="#203245" font-size="17" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">各中心等权</text>
+    <text x="876" y="286" fill="#AD5469" font-size="16" font-weight="650" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">中心 01 · 10.0%</text>
+    <path d="M884 102 H914 M907 98 l7 4 -7 4" stroke="#586c7c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M884 242 H914 M907 238 l7 4 -7 4" stroke="#586c7c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="pooled-estimates">
+    <path d="M1095 84 V158 M1095 191 V260" stroke="#586c7c" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4" />
+    <text x="1031" y="71" fill="#203245" font-size="18" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">−2.92  (−3.59, −2.25)</text>
+    <path d="M947.82 102 L975.26 92 L1002.7 102 L975.26 112 Z" stroke="#3E506E" stroke-width="2" fill="#3E506E" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M975.26 93 v18" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="1031" y="286" fill="#203245" font-size="18" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">−0.67  (−1.63, 0.29)</text>
+    <path d="M1028.36 242 L1067.62 232 L1106.87 242 L1067.62 252 Z" stroke="#AD5469" stroke-width="2" fill="#AD5469" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M1067.62 233 v18" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M931 158 H1136" stroke="#586c7c" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M931 158 v4" stroke="#586c7c" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="931" y="181" fill="#536477" font-size="15" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">−4</text>
+    <path d="M972 158 v4" stroke="#586c7c" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="972" y="181" fill="#536477" font-size="15" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">−3</text>
+    <path d="M1013 158 v4" stroke="#586c7c" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="1013" y="181" fill="#536477" font-size="15" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">−2</text>
+    <path d="M1054 158 v4" stroke="#586c7c" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="1054" y="181" fill="#536477" font-size="15" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">−1</text>
+    <path d="M1095 158 v4" stroke="#586c7c" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="1095" y="181" fill="#536477" font-size="15" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">0</text>
+    <path d="M1136 158 v4" stroke="#586c7c" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="1136" y="181" fill="#536477" font-size="15" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">1</text>
+  </g>
+  <path d="M24 311 H1136" stroke="#c6d0d5" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="24" y="337" fill="#536477" font-size="16" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">模拟数据 · 10 个中心 · 每个版本独立测试 17,840 张图像</text>
+  <text x="1136" y="337" fill="#536477" font-size="16" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">差值以百分点计，负值表示新版错误率更低。</text>
+</svg>

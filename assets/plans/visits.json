@@ -1,0 +1,133 @@
+{
+  "page_mm": [
+    183,
+    168
+  ],
+  "references": [
+    "J8-F4",
+    "J8-F3"
+  ],
+  "adaptation": [
+    "As in J8-F4, let a long central track establish a shared time scale and use smaller endpoint views below it. Keep the wide/narrow division between the first two rows from J8-F3.",
+    "Place the two sites side by side. Within sites sort participant columns by last observed week and then attendance count. Reuse those columns in the endpoint profile.",
+    "The complete simulated measurements are known by construction. All estimates from observed records are computed after masking missed visits."
+  ],
+  "panels": [
+    {
+      "id": "A",
+      "role": "custom",
+      "chart": "Visit history with temporary gaps and last-seen markers",
+      "box_mm": [
+        0,
+        0,
+        113,
+        55
+      ],
+      "question": "Which missed visits were followed by a return and which occurred after the final observation?",
+      "encoding": "Each narrow column is a participant. A colored tile marks attendance, an amber tile marks a bounded gap, a gray tile marks later missingness. A dark cap at each last attended week traces the edge of available follow-up.",
+      "alternative": "An overall attendance curve cannot separate temporary gaps from visits after the last observation."
+    },
+    {
+      "id": "B",
+      "role": "standard",
+      "chart": "Number of observed participants by visit in each site",
+      "box_mm": [
+        113,
+        0,
+        70,
+        55
+      ]
+    },
+    {
+      "id": "C",
+      "role": "standard",
+      "chart": "Endpoint changes for all simulated participants, including unobserved endpoints",
+      "box_mm": [
+        0,
+        55,
+        113,
+        33
+      ]
+    },
+    {
+      "id": "D",
+      "role": "standard",
+      "chart": "Distribution of the last observed week",
+      "box_mm": [
+        113,
+        55,
+        70,
+        33
+      ]
+    },
+    {
+      "id": "E",
+      "role": "standard",
+      "chart": "Mean trajectories with full simulated measurements",
+      "box_mm": [
+        0,
+        88,
+        61,
+        40
+      ]
+    },
+    {
+      "id": "F",
+      "role": "standard",
+      "chart": "Mean trajectories restricted to the observed records at each visit",
+      "box_mm": [
+        61,
+        88,
+        61,
+        40
+      ]
+    },
+    {
+      "id": "G",
+      "role": "standard",
+      "chart": "Difference between sites with and without missing visits",
+      "box_mm": [
+        122,
+        88,
+        61,
+        40
+      ]
+    },
+    {
+      "id": "H",
+      "role": "standard",
+      "chart": "Baseline score in participants seen or absent at the endpoint",
+      "box_mm": [
+        0,
+        128,
+        51,
+        40
+      ]
+    },
+    {
+      "id": "I",
+      "role": "standard",
+      "chart": "Observed and missing endpoint change distributions by site",
+      "box_mm": [
+        51,
+        128,
+        60,
+        40
+      ]
+    },
+    {
+      "id": "J",
+      "role": "custom",
+      "chart": "Contribution of each site to the shift in the contrast",
+      "box_mm": [
+        111,
+        128,
+        72,
+        40
+      ],
+      "question": "Which site drives the difference between the full and available-case endpoint contrasts?",
+      "encoding": "Relative to the full West minus East contrast, first replace the West mean, then replace the East mean. Each segment connects two consecutive estimates on a common signed axis. Mirrored signs follow the subtraction.",
+      "alternative": "Two endpoint bars alone hide the sign and size of the contributions from each site."
+    }
+  ]
+}

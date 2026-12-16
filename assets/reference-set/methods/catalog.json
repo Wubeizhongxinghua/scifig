@@ -1,0 +1,877 @@
+[
+  {
+    "id": "S1-F1",
+    "source": "https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf#page=3",
+    "title": "Vaswani et al. · Attention Is All You Need · Fig. 1",
+    "tags": [
+      "architecture",
+      "transformer",
+      "residual",
+      "repetition",
+      "schematic"
+    ],
+    "borrow": "把重复次数写在整层边界旁，沿外围弯折的旁路在求和节点接回主线。",
+    "kinds": [
+      "schematic"
+    ],
+    "example": "calibration-workflow.zh-CN.png",
+    "example_label": "校准集和测试集的分工"
+  },
+  {
+    "id": "S2-F1",
+    "source": "https://openaccess.thecvf.com/content/CVPR2022/papers/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper.pdf#page=1",
+    "title": "He et al. · Masked Autoencoders · Fig. 1",
+    "tags": [
+      "architecture",
+      "masking",
+      "tokens",
+      "alignment",
+      "workflow"
+    ],
+    "borrow": "让图块和标记保持位置对应，用灰色空位标出恢复顺序后补进的位置。",
+    "kinds": [
+      "schematic"
+    ],
+    "example": "demo-screen.png",
+    "example_label": "按编号配对仪器读数"
+  },
+  {
+    "id": "S3-F1",
+    "source": "https://doi.org/10.1371/journal.pcbi.1003833.g001",
+    "title": "Rougier et al. · Ten Simple Rules for Better Figures · Fig. 1",
+    "tags": [
+      "comparison",
+      "mirrored",
+      "bars",
+      "direct-labels"
+    ],
+    "borrow": "用居中的类别名串起左右镜像的条形，以深浅并列显示每组的两种读数。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "reference-panel.png",
+    "example_label": "相机设置与测量指标"
+  },
+  {
+    "id": "S3-F2",
+    "source": "https://doi.org/10.1371/journal.pcbi.1003833.g002",
+    "title": "Rougier et al. · Ten Simple Rules for Better Figures · Fig. 2",
+    "tags": [
+      "coordinates",
+      "transformation",
+      "grids",
+      "comparison"
+    ],
+    "borrow": "用相同的棋盘格和角度刻度连接两种坐标视图，让局部伸缩可以逐格追踪。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "tide-panel.png",
+    "example_label": "潮流轨迹与位移"
+  },
+  {
+    "id": "S3-F3",
+    "source": "https://doi.org/10.1371/journal.pcbi.1003833.g003",
+    "title": "Rougier et al. · Ten Simple Rules for Better Figures · Fig. 3",
+    "tags": [
+      "trajectories",
+      "transparency",
+      "overlap",
+      "inset"
+    ],
+    "borrow": "左图用半透明细线保留轨迹密度，右图放大框选区域以辨别单条路径。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "paired-panel.png",
+    "example_label": "配对测量和差值分布"
+  },
+  {
+    "id": "S3-F4",
+    "source": "https://doi.org/10.1371/journal.pcbi.1003833.g004",
+    "title": "Rougier et al. · Ten Simple Rules for Better Figures · Fig. 4",
+    "tags": [
+      "line",
+      "axes",
+      "annotation",
+      "reference"
+    ],
+    "borrow": "把关键点投影到横纵轴，并在曲线旁标明对应的函数和读数。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "spectrum-panel.png",
+    "example_label": "光谱随时间的变化"
+  },
+  {
+    "id": "S3-F5",
+    "source": "https://doi.org/10.1371/journal.pcbi.1003833.g005",
+    "title": "Rougier et al. · Ten Simple Rules for Better Figures · Fig. 5",
+    "tags": [
+      "colormap",
+      "heatmap",
+      "profile",
+      "comparison"
+    ],
+    "borrow": "同一矩阵并排应用三种色阶，在每幅图下放一条取自相同行的剖面曲线。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "demo-spatial.png",
+    "example_label": "热场分布和局部剖面"
+  },
+  {
+    "id": "S3-F6",
+    "source": "https://doi.org/10.1371/journal.pcbi.1003833.g006",
+    "title": "Rougier et al. · Ten Simple Rules for Better Figures · Fig. 6",
+    "tags": [
+      "area",
+      "radius",
+      "baseline",
+      "bars",
+      "comparison"
+    ],
+    "borrow": "把面积和半径两种编码上下对照，再用同一组柱形示范纵轴截断造成的视觉差异。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "sensor-panel.png",
+    "example_label": "分组误差和样本贡献"
+  },
+  {
+    "id": "S3-F7",
+    "source": "https://doi.org/10.1371/journal.pcbi.1003833.g007",
+    "title": "Rougier et al. · Ten Simple Rules for Better Figures · Fig. 7",
+    "tags": [
+      "trajectories",
+      "small-multiples",
+      "highlighting"
+    ],
+    "borrow": "逐行突出一条曲线，其余序列淡化为背景，沿共同时间轴比较各行的峰谷。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "pulse-panel.png",
+    "example_label": "按触发时刻对齐脉冲"
+  },
+  {
+    "id": "S3-F8",
+    "source": "https://doi.org/10.1371/journal.pcbi.1003833.g008",
+    "title": "Rougier et al. · Ten Simple Rules for Better Figures · Fig. 8",
+    "tags": [
+      "conceptual",
+      "curve",
+      "direct-labels"
+    ],
+    "borrow": "沿曲线直接标注例子，在拐点之间用细虚线划出需要单独解释的区间。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "chemistry-panel.png",
+    "example_label": "光谱与峰位变化"
+  },
+  {
+    "id": "S4-F1",
+    "source": "https://www.nature.com/articles/s41467-020-19160-7/figures/1",
+    "title": "Crameri et al. · The Misuse of Colour · Fig. 1",
+    "tags": [
+      "colormap",
+      "reference",
+      "perception",
+      "comparison"
+    ],
+    "borrow": "把灰度原图放在两组伪彩色结果之间，重复相同的物体轮廓来判断哪些细节发生偏移。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "demo-spatial.png",
+    "example_label": "热场分布和局部剖面"
+  },
+  {
+    "id": "S4-F2",
+    "source": "https://www.nature.com/articles/s41467-020-19160-7/figures/2",
+    "title": "Crameri et al. · The Misuse of Colour · Fig. 2",
+    "tags": [
+      "accessibility",
+      "colormap",
+      "grayscale",
+      "matrix"
+    ],
+    "borrow": "每行保留同一色带，按列展示不同色觉条件和灰度下的层次变化。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "urban-panel.png",
+    "example_label": "夜间温度的空间变化"
+  },
+  {
+    "id": "S4-F3",
+    "source": "https://www.nature.com/articles/s41467-020-19160-7/figures/3",
+    "title": "Crameri et al. · The Misuse of Colour · Fig. 3",
+    "tags": [
+      "colormap",
+      "diagnostics",
+      "comparison",
+      "alignment"
+    ],
+    "borrow": "按列固定色阶，逐行对齐局部色差、累计变化和视觉误差，方便追查偏差所在。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "spectrum-panel.png",
+    "example_label": "光谱随时间的变化"
+  },
+  {
+    "id": "S4-F4",
+    "source": "https://www.nature.com/articles/s41467-020-19160-7/figures/4",
+    "title": "Crameri et al. · The Misuse of Colour · Fig. 4",
+    "tags": [
+      "perception",
+      "color",
+      "contrast",
+      "ordering"
+    ],
+    "borrow": "把同一组色样分别按色相和明度排开，借圆点的相对次序检查读者能否恢复数值顺序。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "blur-panel.png",
+    "example_label": "图像模糊与分类变化"
+  },
+  {
+    "id": "S4-F5",
+    "source": "https://www.nature.com/articles/s41467-020-19160-7/figures/5",
+    "title": "Crameri et al. · The Misuse of Colour · Fig. 5",
+    "tags": [
+      "palette",
+      "sequential",
+      "diverging",
+      "cyclic",
+      "categorical"
+    ],
+    "borrow": "按行区分顺序、发散和循环色阶，按列对照连续色带、分段色块和类别色。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "biology-panel.png",
+    "example_label": "细胞状态转移和分类计数"
+  },
+  {
+    "id": "S4-F6",
+    "source": "https://www.nature.com/articles/s41467-020-19160-7/figures/6",
+    "title": "Crameri et al. · The Misuse of Colour · Fig. 6",
+    "tags": [
+      "colormap",
+      "decision-tree",
+      "flowchart"
+    ],
+    "borrow": "沿纵向依次询问数据次序、中心值和细节需求，用不同底色区分选择阶段。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "calibration-workflow.zh-CN.png",
+    "example_label": "校准集和测试集的分工"
+  },
+  {
+    "id": "S5-F1",
+    "source": "https://doi.org/10.1371/journal.pbio.1002128.g001",
+    "title": "Weissgerber et al. · Beyond Bar and Line Graphs · Fig. 1",
+    "tags": [
+      "distribution",
+      "scatter",
+      "bars",
+      "outlier",
+      "sample-size"
+    ],
+    "borrow": "在同一纵轴范围并置一幅均值柱图和四组原始点，让偏态、离群值和样本量差异可见。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "demo-print.png",
+    "example_label": "原始散点与组均值"
+  },
+  {
+    "id": "S5-F2",
+    "source": "https://doi.org/10.1371/journal.pbio.1002128.g002",
+    "title": "Weissgerber et al. · Beyond Bar and Line Graphs · Fig. 2",
+    "tags": [
+      "paired",
+      "slopegraph",
+      "differences",
+      "scatter",
+      "paired",
+      "difference"
+    ],
+    "borrow": "上排用线连接同一个体的两个读数，下排同列对齐个体差值和中位数。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "paired-panel.png",
+    "example_label": "配对测量和差值分布"
+  },
+  {
+    "id": "S5-F3",
+    "source": "https://doi.org/10.1371/journal.pbio.1002128.g003",
+    "title": "Weissgerber et al. · Beyond Bar and Line Graphs · Fig. 3",
+    "tags": [
+      "uncertainty",
+      "raw-data",
+      "sem",
+      "sd",
+      "median"
+    ],
+    "borrow": "将均值加标准误、均值加标准差和原始点加中位数并列，逐组对照汇总后隐藏的分布。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "demo-panel.png",
+    "example_label": "脉冲实验的分组与个体响应"
+  },
+  {
+    "id": "W1-F1",
+    "source": "https://www.nature.com/articles/nmeth0511-365/figures/1",
+    "title": "Wong · The Overview Figure · Fig. 1",
+    "tags": [
+      "workflow",
+      "overview",
+      "sequence",
+      "zoom"
+    ],
+    "borrow": "横排各状态并在上方就近标注动作，首帧借局部放大交代后续重复出现的符号。",
+    "kinds": [
+      "schematic"
+    ],
+    "example": "pulse-workflow.zh-CN.png",
+    "example_label": "从模拟波形到对齐结果"
+  },
+  {
+    "id": "W1-F2",
+    "source": "https://www.nature.com/articles/nmeth0511-365/figures/2",
+    "title": "Wong · The Overview Figure · Fig. 2",
+    "tags": [
+      "overview",
+      "branches",
+      "shared-labels",
+      "alignment"
+    ],
+    "borrow": "把两个条件放在左右两列，共用的步骤名只在中间写一次，末端再合流。",
+    "kinds": [
+      "schematic"
+    ],
+    "example": "weather-workflow.zh-CN.png",
+    "example_label": "气温和降水记录合并"
+  },
+  {
+    "id": "W2-F1",
+    "source": "https://www.nature.com/articles/nmeth.1676/figures/1",
+    "title": "Wong · Arrows · Fig. 1",
+    "tags": [
+      "arrows",
+      "notation",
+      "callouts",
+      "schematic"
+    ],
+    "borrow": "把路径箭头、引线和部件标签分开处理，注释线止于所指对象边缘。",
+    "kinds": [
+      "schematic"
+    ],
+    "example": "chemistry-schematic.png",
+    "example_label": "分光测量装置和光路"
+  },
+  {
+    "id": "W2-F2",
+    "source": "https://www.nature.com/articles/nmeth.1676/figures/2",
+    "title": "Wong · Arrows · Fig. 2",
+    "tags": [
+      "arrows",
+      "direction",
+      "line-weight",
+      "network"
+    ],
+    "borrow": "把不同箭头的线宽、端点与转折逐项并排比较，再检查密集连线中是否仍能追踪方向。",
+    "kinds": [
+      "schematic"
+    ],
+    "example": "paired-workflow.zh-CN.png",
+    "example_label": "成对测量的处理流程"
+  },
+  {
+    "id": "B1-F1",
+    "source": "https://www.nature.com/articles/nbt.1558/figures/1",
+    "title": "Le Novère et al. · The Systems Biology Graphical Notation · Fig. 1",
+    "tags": [
+      "notation",
+      "arrows",
+      "ambiguity",
+      "network"
+    ],
+    "borrow": "将同一符号的多种读法和同一关系的多种符号并列，检查图例能否消除歧义。",
+    "kinds": [
+      "schematic"
+    ],
+    "example": "biology-schematic.png",
+    "example_label": "细胞状态变化示意"
+  },
+  {
+    "id": "B1-F2",
+    "source": "https://www.nature.com/articles/nbt.1558/figures/2",
+    "title": "Le Novère et al. · The Systems Biology Graphical Notation · Fig. 2",
+    "tags": [
+      "notation",
+      "symbols",
+      "process",
+      "network"
+    ],
+    "borrow": "为同一组对象保留上下对应位置，用上下两排比较颜色与轮廓各自传达的信息。",
+    "kinds": [
+      "schematic"
+    ],
+    "example": "demo-screen.png",
+    "example_label": "按编号配对仪器读数"
+  },
+  {
+    "id": "B1-F3",
+    "source": "https://www.nature.com/articles/nbt.1558/figures/3",
+    "title": "Le Novère et al. · The Systems Biology Graphical Notation · Fig. 3",
+    "tags": [
+      "network",
+      "compartments",
+      "grouping",
+      "hierarchy"
+    ],
+    "borrow": "让浅色区域和外轮廓表达空间归属，组间连线以不同端点说明关系。",
+    "kinds": [
+      "schematic"
+    ],
+    "example": "physics-schematic.png",
+    "example_label": "迈克耳孙干涉仪的光路与读出"
+  },
+  {
+    "id": "Q1-F4",
+    "source": "https://www.nature.com/articles/s42256-019-0138-9/figures/4",
+    "title": "Lundberg et al. · From Local Explanations to Global Understanding · Fig. 4",
+    "tags": [
+      "shap",
+      "beeswarm",
+      "bar",
+      "dependence",
+      "interaction"
+    ],
+    "borrow": "上方条形图和蜂群图共用特征顺序，下方每幅散点图把颜色变量与自己的色条配对。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "sensor-panel.png",
+    "example_label": "分组误差和样本贡献"
+  },
+  {
+    "id": "E1-F1",
+    "source": "https://www.nature.com/articles/nmeth.2659/figures/1",
+    "title": "Krzywinski & Altman · Error Bars · Fig. 1",
+    "tags": [
+      "error-bars",
+      "sd",
+      "sem",
+      "ci",
+      "comparison"
+    ],
+    "borrow": "将三类区间共用一条横轴，行端直接写明统计量，便于比较区间宽度。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "forest-panel.png",
+    "example_label": "各中心的估计值和区间"
+  },
+  {
+    "id": "E1-F2",
+    "source": "https://www.nature.com/articles/nmeth.2659/figures/2",
+    "title": "Krzywinski & Altman · Error Bars · Fig. 2",
+    "tags": [
+      "confidence-intervals",
+      "sample-size",
+      "reference"
+    ],
+    "borrow": "以竖向参考线对齐多次抽样的均值和区间，右侧另列样本量与区间宽度的变化。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "drift-panel.png",
+    "example_label": "天平漂移与逐次测量"
+  },
+  {
+    "id": "E1-F3",
+    "source": "https://www.nature.com/articles/nmeth.2659/figures/3",
+    "title": "Krzywinski & Altman · Error Bars · Fig. 3",
+    "tags": [
+      "error-bars",
+      "p-values",
+      "comparison"
+    ],
+    "borrow": "把两类区间分列，逐行共享中间一列检验结果，让读者沿横向比较间距。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "paired-panel.png",
+    "example_label": "配对测量和差值分布"
+  },
+  {
+    "id": "E2-F2",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2064100/#fig2",
+    "title": "Cumming et al. · Error Bars in Experimental Biology · Fig. 2",
+    "tags": [
+      "confidence-intervals",
+      "coverage",
+      "reference"
+    ],
+    "borrow": "把各次重复的点估计和区间并排画在共同参考线上，用空心点标出未覆盖参照值的区间。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "forest-panel.png",
+    "example_label": "各中心的估计值和区间"
+  },
+  {
+    "id": "E2-F4",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2064100/#fig4",
+    "title": "Cumming et al. · Error Bars in Experimental Biology · Fig. 4",
+    "tags": [
+      "sample-size",
+      "sd",
+      "se",
+      "ci",
+      "raw-data"
+    ],
+    "borrow": "每组原始点旁并列展示三种误差范围，并在上方标出样本量。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "demo-print.png",
+    "example_label": "原始散点与组均值"
+  },
+  {
+    "id": "E3-P306",
+    "source": "https://media.nature.com/original/magazine-assets/d41586-019-00857-9/d41586-019-00857-9.pdf#page=2",
+    "title": "Amrhein et al. · Scientists Rise Up Against Statistical Significance · p. 306 · Beware False Conclusions",
+    "tags": [
+      "forest-plot",
+      "uncertainty",
+      "confidence-intervals"
+    ],
+    "borrow": "用一条竖虚线对齐相同的点估计，再用独立实线标出无效应位置，使区间宽度的差异一目了然。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "forest-panel.png",
+    "example_label": "各中心的估计值和区间"
+  },
+  {
+    "id": "V1-F2",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6480976/#f2",
+    "title": "分布图的并列比较 · Fig. 2",
+    "tags": [
+      "comparison",
+      "distribution",
+      "violin",
+      "boxplot",
+      "jitter",
+      "dotplot",
+      "bar",
+      "mean",
+      "ci"
+    ],
+    "borrow": "同一对组在三个面板中保留颜色和左右顺序，依次用散点、堆点和小提琴展示分布。重画时统一纵轴范围，交代堆点分箱宽度。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "authors": [
+      "Micah Allen",
+      "Davide Poggiali",
+      "Kirstie Whitaker",
+      "Tom Rhys Marshall",
+      "Jordy van Langen",
+      "Rogier A. Kievit"
+    ],
+    "doi": "10.12688/wellcomeopenres.15191.2",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Allen et al. · Raincloud plots: a multi-platform tool for robust data visualization · Fig. 2",
+    "example": "demo-print.png",
+    "example_label": "原始散点与组均值"
+  },
+  {
+    "id": "V1-F3",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6480976/#f3",
+    "title": "密度、箱线与散点 · Fig. 3",
+    "tags": [
+      "raincloud",
+      "distribution",
+      "density",
+      "boxplot",
+      "jitter",
+      "raw-data",
+      "skewness"
+    ],
+    "borrow": "沿同一横轴把半侧密度放在箱线图上方、观测点排在下方，用同色把两层连起来。长尾处留出最远观测点的位置，图注写明箱须规则。",
+    "kinds": [
+      "plot"
+    ],
+    "authors": [
+      "Micah Allen",
+      "Davide Poggiali",
+      "Kirstie Whitaker",
+      "Tom Rhys Marshall",
+      "Jordy van Langen",
+      "Rogier A. Kievit"
+    ],
+    "doi": "10.12688/wellcomeopenres.15191.2",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Allen et al. · Raincloud plots: a multi-platform tool for robust data visualization · Fig. 3",
+    "example": "paired-panel.png",
+    "example_label": "配对测量和差值分布"
+  },
+  {
+    "id": "V1-F4",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6480976/#f4",
+    "title": "多组雨云图 · Fig. 4",
+    "tags": [
+      "raincloud",
+      "distribution",
+      "density",
+      "multimodal",
+      "bimodal",
+      "boxplot",
+      "comparison"
+    ],
+    "borrow": "四组分行共用横轴和竖向参考线，黑色箱线压在浅色散点上，双峰轮廓单独放在上方。更换数据后检查峰数对平滑带宽是否敏感。",
+    "kinds": [
+      "plot"
+    ],
+    "authors": [
+      "Micah Allen",
+      "Davide Poggiali",
+      "Kirstie Whitaker",
+      "Tom Rhys Marshall",
+      "Jordy van Langen",
+      "Rogier A. Kievit"
+    ],
+    "doi": "10.12688/wellcomeopenres.15191.2",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Allen et al. · Raincloud plots: a multi-platform tool for robust data visualization · Fig. 4",
+    "example": "paired-panel.png",
+    "example_label": "配对测量和差值分布"
+  },
+  {
+    "id": "V1-FR8",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6480976.2/wellcomeopenres-4-18219-g0011.jpg",
+    "title": "散点避让与类别间距 · Fig. R8",
+    "tags": [
+      "raincloud",
+      "jitter",
+      "distribution",
+      "comparison",
+      "ordinal",
+      "overplotting",
+      "density"
+    ],
+    "borrow": "两栏固定组别、颜色和密度轮廓，只改变散点在类别轴上的铺开宽度。重画时保留每个观测的原始纵坐标，限制横向偏移以免跨组。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "authors": [
+      "Micah Allen",
+      "Davide Poggiali",
+      "Kirstie Whitaker",
+      "Tom Rhys Marshall",
+      "Jordy van Langen",
+      "Rogier A. Kievit"
+    ],
+    "doi": "10.12688/wellcomeopenres.15191.2",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Allen et al. · Raincloud plots: a multi-platform tool for robust data visualization · Fig. R8",
+    "example": "demo-print.png",
+    "example_label": "原始散点与组均值"
+  },
+  {
+    "id": "V1-FR11",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6480976.2/wellcomeopenres-4-18219-g0014.jpg",
+    "title": "重复测量与均值连线 · Fig. R11",
+    "tags": [
+      "raincloud",
+      "repeated-measures",
+      "longitudinal",
+      "interaction",
+      "time-series",
+      "distribution",
+      "mean",
+      "standard-error"
+    ],
+    "borrow": "每个时间点把散点、箱线和半侧密度横向错开，以同色虚线连接各组均值。图中误差棒为均值加减一个标准误，连线描述组均值变化，不能用于追踪个体。",
+    "kinds": [
+      "plot"
+    ],
+    "authors": [
+      "Micah Allen",
+      "Davide Poggiali",
+      "Kirstie Whitaker",
+      "Tom Rhys Marshall",
+      "Jordy van Langen",
+      "Rogier A. Kievit"
+    ],
+    "doi": "10.12688/wellcomeopenres.15191.2",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Allen et al. · Raincloud plots: a multi-platform tool for robust data visualization · Fig. R11",
+    "example": "demo-panel.png",
+    "example_label": "脉冲实验的分组与个体响应"
+  },
+  {
+    "id": "V2-F1",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12527513/#fig1",
+    "title": "效应量与权重的森林图 · Fig. 1",
+    "tags": [
+      "forest",
+      "forest-plot",
+      "confidence-interval",
+      "interval",
+      "ci",
+      "effect-size",
+      "meta-analysis",
+      "uncertainty",
+      "weighted"
+    ],
+    "borrow": "每项研究占一行，深色方块面积表示权重，浅灰横线给出 95% 置信区间。底部菱形与汇总值虚线对齐，重画时标明实线的零效应含义和权重算法。",
+    "kinds": [
+      "plot"
+    ],
+    "authors": [
+      "Kaitlyn G. Fitzgerald",
+      "David Khella",
+      "Avery Charles",
+      "Elizabeth Tipton"
+    ],
+    "doi": "10.1017/rsm.2025.4",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Fitzgerald et al. · Meta-analytic rain cloud plots: Improving evidence communication through data visualization design principles · Fig. 1",
+    "example": "forest-panel.png",
+    "example_label": "各中心的估计值和区间"
+  },
+  {
+    "id": "V2-F5",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12527513/#fig5",
+    "title": "逐格标注的百分比热图 · Fig. 5",
+    "tags": [
+      "heatmap",
+      "matrix",
+      "percentage",
+      "annotation",
+      "contrast",
+      "direct-labels",
+      "comparison"
+    ],
+    "borrow": "题目按行、图型按列排列，百分比直接写进单元格，深色格用白字。给发散色阶选有含义的中点，各组分母不同时逐组注明。",
+    "kinds": [
+      "plot"
+    ],
+    "authors": [
+      "Kaitlyn G. Fitzgerald",
+      "David Khella",
+      "Avery Charles",
+      "Elizabeth Tipton"
+    ],
+    "doi": "10.1017/rsm.2025.4",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Fitzgerald et al. · Meta-analytic rain cloud plots: Improving evidence communication through data visualization design principles · Fig. 5",
+    "example": "blur-panel.png",
+    "example_label": "图像模糊与分类变化"
+  },
+  {
+    "id": "V2-F6",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12527513/#fig6",
+    "title": "模拟均值与不确定性 · Fig. 6",
+    "tags": [
+      "uncertainty",
+      "simulation",
+      "dotplot",
+      "mean",
+      "distribution",
+      "estimation",
+      "annotation"
+    ],
+    "borrow": "大实心点定位各组均值，半透明小点围绕它显示模拟均值的分布。用一条引线说明小点的含义，图注交代模拟方法和次数，避免读者按受访者计数。",
+    "kinds": [
+      "plot"
+    ],
+    "authors": [
+      "Kaitlyn G. Fitzgerald",
+      "David Khella",
+      "Avery Charles",
+      "Elizabeth Tipton"
+    ],
+    "doi": "10.1017/rsm.2025.4",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Fitzgerald et al. · Meta-analytic rain cloud plots: Improving evidence communication through data visualization design principles · Fig. 6",
+    "example": "drift-panel.png",
+    "example_label": "天平漂移与逐次测量"
+  },
+  {
+    "id": "V2-F7",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12527513/#fig7",
+    "title": "直接标注的交互作用图 · Fig. 7",
+    "tags": [
+      "interaction",
+      "line",
+      "direct-labels",
+      "comparison",
+      "trend",
+      "series"
+    ],
+    "borrow": "横轴按研究数量的实际间距排点，各线末端就近写图型名称。相邻终点的标签上下错开，浅色曲线需加深或另配点形，保证白底可辨。",
+    "kinds": [
+      "plot"
+    ],
+    "authors": [
+      "Kaitlyn G. Fitzgerald",
+      "David Khella",
+      "Avery Charles",
+      "Elizabeth Tipton"
+    ],
+    "doi": "10.1017/rsm.2025.4",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Fitzgerald et al. · Meta-analytic rain cloud plots: Improving evidence communication through data visualization design principles · Fig. 7",
+    "example": "chemistry-panel.png",
+    "example_label": "光谱与峰位变化"
+  }
+]

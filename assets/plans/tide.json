@@ -1,0 +1,133 @@
+{
+  "page_mm": [
+    183,
+    168
+  ],
+  "references": [
+    "J8-F3",
+    "J8-F4"
+  ],
+  "adaptation": [
+    "Use the full span of J8-F4 for a shared clock and its bottom baseline for three endpoint comparisons.",
+    "Use the narrow and wide split in J8-F3 to align two time courses beside the spatial result.",
+    "Replace discrete interventions by vectors on the half-hour grid, preserving component scales."
+  ],
+  "panels": [
+    {
+      "id": "A",
+      "role": "custom",
+      "chart": "Velocity vectors on a shared tide clock",
+      "box_mm": [
+        0,
+        0,
+        183,
+        38
+      ],
+      "question": "How does the current rotate before and after high water?",
+      "encoding": "Each vector starts at the same time tick on its site rail and points along the two components of mean velocity. The highlighted interval runs from high water to the interpolated zero of mean landward velocity.",
+      "alternative": "A scalar speed strip would conceal the sign and direction of the flow."
+    },
+    {
+      "id": "B",
+      "role": "standard",
+      "chart": "Water level across cycles",
+      "box_mm": [
+        0,
+        38,
+        61,
+        35
+      ]
+    },
+    {
+      "id": "C",
+      "role": "standard",
+      "chart": "Mean landward velocity by site",
+      "box_mm": [
+        61,
+        38,
+        61,
+        35
+      ]
+    },
+    {
+      "id": "D",
+      "role": "standard",
+      "chart": "Mean cross-channel velocity by site",
+      "box_mm": [
+        122,
+        38,
+        61,
+        35
+      ]
+    },
+    {
+      "id": "E",
+      "role": "custom",
+      "chart": "Displacement after high water along a particle path",
+      "box_mm": [
+        0,
+        73,
+        80,
+        58
+      ],
+      "question": "How far does a parcel continue inland while water level is already falling?",
+      "encoding": "Integrate the two velocity components at each station from low water. A square marks high water, a diamond marks the landward turning point and the highlighted link spans the intervening path. Horizontal distance between the marks gives extra inland travel.",
+      "alternative": "An excursion range bar would omit both the cross-channel motion and the late turn."
+    },
+    {
+      "id": "F",
+      "role": "standard",
+      "chart": "Landward velocity around high water in individual cycles",
+      "box_mm": [
+        80,
+        73,
+        103,
+        29
+      ]
+    },
+    {
+      "id": "G",
+      "role": "standard",
+      "chart": "Extra inland travel after high water in individual cycles",
+      "box_mm": [
+        80,
+        102,
+        103,
+        29
+      ]
+    },
+    {
+      "id": "H",
+      "role": "standard",
+      "chart": "Paired high-water to reversal delays",
+      "box_mm": [
+        0,
+        131,
+        61,
+        37
+      ]
+    },
+    {
+      "id": "I",
+      "role": "standard",
+      "chart": "Tidal range and peak landward speed",
+      "box_mm": [
+        61,
+        131,
+        61,
+        37
+      ]
+    },
+    {
+      "id": "J",
+      "role": "standard",
+      "chart": "Reversal delay and extra inland travel by cycle",
+      "box_mm": [
+        122,
+        131,
+        61,
+        37
+      ]
+    }
+  ]
+}

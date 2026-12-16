@@ -1,0 +1,134 @@
+{
+  "page_mm": [
+    183,
+    168
+  ],
+  "references": [
+    "J8-F3",
+    "J8-F4",
+    "XHS-11"
+  ],
+  "adaptation": [
+    "Keep the wide and narrow split of J8-F3, and align the smaller endpoints on a common baseline as in J8-F4.",
+    "As in XHS-11, align the overview and the detailed track by column and use an external scale.",
+    "Replace ranked columns with physical easting and assign equal map distances to each direction."
+  ],
+  "panels": [
+    {
+      "id": "A",
+      "role": "standard",
+      "chart": "Midnight mean urban temperature excess and east–west transect",
+      "box_mm": [
+        0,
+        0,
+        112,
+        72
+      ]
+    },
+    {
+      "id": "B",
+      "role": "standard",
+      "chart": "Hourly excess at the three marked cells",
+      "box_mm": [
+        112,
+        0,
+        71,
+        36
+      ]
+    },
+    {
+      "id": "C",
+      "role": "standard",
+      "chart": "Fall in local air temperature by night and site",
+      "box_mm": [
+        112,
+        36,
+        71,
+        36
+      ]
+    },
+    {
+      "id": "D",
+      "role": "custom",
+      "chart": "Last hot sample by position on the transect",
+      "box_mm": [
+        0,
+        72,
+        112,
+        32
+      ],
+      "question": "Which parts of the transect cool below 2 °C excess before dawn?",
+      "encoding": "The map and the curtain share easting and a colour scale. Each tick gives the last hourly sample at or above 2 °C in that column. Open tips flag columns still hot when the record ends.",
+      "alternative": "A map of last hot hour would hide the temperature profile."
+    },
+    {
+      "id": "E",
+      "role": "custom",
+      "chart": "Directional contraction of the hot area",
+      "box_mm": [
+        112,
+        72,
+        71,
+        60
+      ],
+      "question": "Where is the area above the 2 °C excess threshold retained?",
+      "encoding": "From the centre, bin all grid cells by bearing into 16 sectors. The area of each nested wedge is proportional to the hot area in that sector at the marked hour. Ring labels give area in square kilometres.",
+      "alternative": "A grouped bar chart would separate adjacent bearings at the north boundary."
+    },
+    {
+      "id": "F",
+      "role": "standard",
+      "chart": "Mean excess in concentric distance bands",
+      "box_mm": [
+        0,
+        104,
+        56,
+        28
+      ]
+    },
+    {
+      "id": "G",
+      "role": "standard",
+      "chart": "Canopy cover and midnight excess in the 2–4 km annulus",
+      "box_mm": [
+        56,
+        104,
+        56,
+        28
+      ]
+    },
+    {
+      "id": "H",
+      "role": "standard",
+      "chart": "Area above the threshold on the mean map and on each night",
+      "box_mm": [
+        0,
+        132,
+        61,
+        36
+      ]
+    },
+    {
+      "id": "I",
+      "role": "standard",
+      "chart": "Wind speed and integrated hot area by night",
+      "box_mm": [
+        61,
+        132,
+        61,
+        36
+      ]
+    },
+    {
+      "id": "J",
+      "role": "standard",
+      "chart": "Sensitivity to the excess threshold at three times",
+      "box_mm": [
+        122,
+        132,
+        61,
+        36
+      ]
+    }
+  ]
+}

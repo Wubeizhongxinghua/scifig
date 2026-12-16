@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="370" viewBox="0 0 1120 370" lang="en">
+  <title>Paired measurements at 128 simulated positions</title>
+  <desc>Measure the same positions twice, subtract, then count reductions of at least six decibels.</desc>
+  <rect x="0" y="0" width="1120" height="370" fill="white" />
+  <g id="stages">
+    <text x="21" y="34" fill="#231F20" font-size="21" font-weight="650" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Pair the same position</text>
+    <path d="M21 47H329" stroke="#B2B4B7" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="380" y="34" fill="#231F20" font-size="21" font-weight="650" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Locate gaps along each road</text>
+    <path d="M380 47H801" stroke="#B2B4B7" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="853" y="34" fill="#231F20" font-size="21" font-weight="650" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Reduction ≥ 6 dB</text>
+    <path d="M853 47H1099" stroke="#B2B4B7" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M338 179h28l-7 -5m7 5l-7 5" stroke="#49494A" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M813 179h28l-7 -5m7 5l-7 5" stroke="#49494A" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="one-position">
+    <text x="22" y="78" fill="#231F20" font-size="17" font-weight="650" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Grove   /   37.5 m</text>
+    <text x="21" y="128" fill="#3E506E" font-size="15" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Before</text>
+    <path d="M83 128h8l13 -9v33l-13 -9h-8Z" fill="#3E506E" />
+    <path d="M110 126q10 10 0 20" stroke="#3E506E" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M119 120q16 16 0 32" stroke="#3E506E" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M128 114q22 22 0 44" stroke="#3E506E" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M78 164H213" stroke="#B2B4B7" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="182" y="112" width="14" height="27" rx="7" fill="white" stroke="#3E506E" stroke-width="2" />
+    <path d="M177 126v6a12 12 0 0 0 24 0v-6M189 144v18m-10 0h20" stroke="#3E506E" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="324" y="140" fill="#3E506E" font-size="18" font-weight="650" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">75.4 dBA</text>
+    <text x="21" y="217" fill="#B45A44" font-size="15" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">After</text>
+    <path d="M83 217h8l13 -9v33l-13 -9h-8Z" fill="#B45A44" />
+    <path d="M110 215q10 10 0 20" stroke="#B45A44" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M119 209q16 16 0 32" stroke="#B45A44" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M128 203q22 22 0 44" stroke="#B45A44" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="150" y="190" width="9" height="61" fill="#49494A" />
+    <rect x="145" y="249" width="19" height="3" fill="#49494A" />
+    <path d="M78 253H213" stroke="#B2B4B7" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="182" y="201" width="14" height="27" rx="7" fill="white" stroke="#B45A44" stroke-width="2" />
+    <path d="M177 215v6a12 12 0 0 0 24 0v-6M189 233v18m-10 0h20" stroke="#B45A44" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="324" y="229" fill="#B45A44" font-size="18" font-weight="650" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">66.0 dBA</text>
+    <text x="22" y="302" fill="#231F20" font-size="17" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Reduction</text>
+    <text x="324" y="302" fill="#231F20" font-size="20" font-weight="650" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">9.4 dB</text>
+  </g>
+  <g id="site-maps">
+    <text x="381" y="97" fill="#231F20" font-size="16" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Grove</text>
+    <rect x="467" y="71" width="320" height="5" fill="#49494A" />
+    <circle cx="472.0" cy="91" r="3.55" fill="white" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="482.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="492.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="502.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="512.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="522.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="532.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="542.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="552.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="562.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="572.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="582.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="592.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="602.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="612.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="622.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="632.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="642.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="652.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="662.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="672.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="682.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="692.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="702.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="712.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="722.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="732.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="742.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="752.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="762.0" cy="91" r="3.55" fill="#41678D" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="772.0" cy="91" r="3.55" fill="white" stroke="#41678D" stroke-width="1.4" />
+    <circle cx="782.0" cy="91" r="3.55" fill="white" stroke="#41678D" stroke-width="1.4" />
+    <rect x="854" y="85" width="165" height="13" fill="#E9ECEF" />
+    <rect x="854" y="85" width="149.53125" height="13" fill="#41678D" />
+    <text x="1097" y="97" fill="#231F20" font-size="16" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">29 / 32</text>
+    <text x="381" y="157" fill="#231F20" font-size="16" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Wharf</text>
+    <rect x="467" y="131" width="150" height="5" fill="#49494A" />
+    <rect x="637" y="131" width="150" height="5" fill="#49494A" />
+    <circle cx="472.0" cy="151" r="3.55" fill="white" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="482.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="492.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="502.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="512.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="522.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="532.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="542.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="552.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="562.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="572.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="582.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="592.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="602.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="612.0" cy="151" r="3.55" fill="white" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="622.0" cy="151" r="3.55" fill="white" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="632.0" cy="151" r="3.55" fill="white" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="642.0" cy="151" r="3.55" fill="white" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="652.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="662.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="672.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="682.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="692.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="702.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="712.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="722.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="732.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="742.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="752.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="762.0" cy="151" r="3.55" fill="#C78646" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="772.0" cy="151" r="3.55" fill="white" stroke="#C78646" stroke-width="1.4" />
+    <circle cx="782.0" cy="151" r="3.55" fill="white" stroke="#C78646" stroke-width="1.4" />
+    <rect x="854" y="145" width="165" height="13" fill="#E9ECEF" />
+    <rect x="854" y="145" width="128.90625" height="13" fill="#C78646" />
+    <text x="1097" y="157" fill="#231F20" font-size="16" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">25 / 32</text>
+    <text x="381" y="217" fill="#231F20" font-size="16" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Market</text>
+    <rect x="467" y="191" width="90" height="5" fill="#49494A" />
+    <rect x="577" y="191" width="100" height="5" fill="#49494A" />
+    <rect x="697" y="191" width="90" height="5" fill="#49494A" />
+    <circle cx="472.0" cy="211" r="3.55" fill="white" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="482.0" cy="211" r="3.55" fill="white" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="492.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="502.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="512.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="522.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="532.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="542.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="552.0" cy="211" r="3.55" fill="white" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="562.0" cy="211" r="3.55" fill="white" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="572.0" cy="211" r="3.55" fill="white" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="582.0" cy="211" r="3.55" fill="white" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="592.0" cy="211" r="3.55" fill="white" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="602.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="612.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="622.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="632.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="642.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="652.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="662.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="672.0" cy="211" r="3.55" fill="white" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="682.0" cy="211" r="3.55" fill="white" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="692.0" cy="211" r="3.55" fill="white" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="702.0" cy="211" r="3.55" fill="white" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="712.0" cy="211" r="3.55" fill="white" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="722.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="732.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="742.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="752.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="762.0" cy="211" r="3.55" fill="#3D8C83" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="772.0" cy="211" r="3.55" fill="white" stroke="#3D8C83" stroke-width="1.4" />
+    <circle cx="782.0" cy="211" r="3.55" fill="white" stroke="#3D8C83" stroke-width="1.4" />
+    <rect x="854" y="205" width="165" height="13" fill="#E9ECEF" />
+    <rect x="854" y="205" width="92.8125" height="13" fill="#3D8C83" />
+    <text x="1097" y="217" fill="#231F20" font-size="16" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">18 / 32</text>
+    <text x="381" y="277" fill="#231F20" font-size="16" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Depot</text>
+    <rect x="467" y="251" width="70" height="5" fill="#49494A" />
+    <rect x="557" y="251" width="60" height="5" fill="#49494A" />
+    <rect x="637" y="251" width="60" height="5" fill="#49494A" />
+    <rect x="717" y="251" width="70" height="5" fill="#49494A" />
+    <circle cx="472.0" cy="271" r="3.55" fill="white" stroke="#915779" stroke-width="1.4" />
+    <circle cx="482.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="492.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="502.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="512.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="522.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="532.0" cy="271" r="3.55" fill="white" stroke="#915779" stroke-width="1.4" />
+    <circle cx="542.0" cy="271" r="3.55" fill="white" stroke="#915779" stroke-width="1.4" />
+    <circle cx="552.0" cy="271" r="3.55" fill="white" stroke="#915779" stroke-width="1.4" />
+    <circle cx="562.0" cy="271" r="3.55" fill="white" stroke="#915779" stroke-width="1.4" />
+    <circle cx="572.0" cy="271" r="3.55" fill="white" stroke="#915779" stroke-width="1.4" />
+    <circle cx="582.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="592.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="602.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="612.0" cy="271" r="3.55" fill="white" stroke="#915779" stroke-width="1.4" />
+    <circle cx="622.0" cy="271" r="3.55" fill="white" stroke="#915779" stroke-width="1.4" />
+    <circle cx="632.0" cy="271" r="3.55" fill="white" stroke="#915779" stroke-width="1.4" />
+    <circle cx="642.0" cy="271" r="3.55" fill="white" stroke="#915779" stroke-width="1.4" />
+    <circle cx="652.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="662.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="672.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="682.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="692.0" cy="271" r="3.55" fill="white" stroke="#915779" stroke-width="1.4" />
+    <circle cx="702.0" cy="271" r="3.55" fill="white" stroke="#915779" stroke-width="1.4" />
+    <circle cx="712.0" cy="271" r="3.55" fill="white" stroke="#915779" stroke-width="1.4" />
+    <circle cx="722.0" cy="271" r="3.55" fill="white" stroke="#915779" stroke-width="1.4" />
+    <circle cx="732.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="742.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="752.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="762.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="772.0" cy="271" r="3.55" fill="#915779" stroke="#915779" stroke-width="1.4" />
+    <circle cx="782.0" cy="271" r="3.55" fill="white" stroke="#915779" stroke-width="1.4" />
+    <rect x="854" y="265" width="165" height="13" fill="#E9ECEF" />
+    <rect x="854" y="265" width="87.65625" height="13" fill="#915779" />
+    <text x="1097" y="277" fill="#231F20" font-size="16" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">17 / 32</text>
+    <path d="M467 291h320" stroke="#B2B4B7" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M467 291v5" stroke="#49494A" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="467" y="314" fill="#49494A" font-size="14" font-weight="550" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">0</text>
+    <path d="M547 291v5" stroke="#49494A" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="547" y="314" fill="#49494A" font-size="14" font-weight="550" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">40</text>
+    <path d="M627 291v5" stroke="#49494A" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="627" y="314" fill="#49494A" font-size="14" font-weight="550" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">80</text>
+    <path d="M707 291v5" stroke="#49494A" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="707" y="314" fill="#49494A" font-size="14" font-weight="550" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">120</text>
+    <path d="M787 291v5" stroke="#49494A" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="787" y="314" fill="#49494A" font-size="14" font-weight="550" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">160</text>
+    <path d="M21 326H1099" stroke="#B2B4B7" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="22" y="354" fill="#49494A" font-size="16" font-weight="500" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Simulated paired survey</text>
+    <rect x="383" y="345" width="23" height="5" fill="#49494A" />
+    <text x="414" y="354" fill="#49494A" font-size="15" font-weight="500" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Barrier</text>
+    <text x="790" y="354" fill="#49494A" font-size="16" font-weight="500" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">Position along road (m)</text>
+    <circle cx="860" cy="348" r="5" fill="#231F20" stroke="#231F20" stroke-width="1.5" />
+    <text x="872" y="354" fill="#231F20" font-size="16" font-weight="500" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">≥ 6 dB</text>
+    <circle cx="986" cy="348" r="5" fill="white" stroke="#231F20" stroke-width="1.5" />
+    <text x="998" y="354" fill="#231F20" font-size="16" font-weight="500" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">&lt; 6 dB</text>
+  </g>
+</svg>

@@ -1,0 +1,199 @@
+[
+  {
+    "id": "XHS-01",
+    "title": "Accept · 图 1 · 预测与残差",
+    "source": "https://www.xiaohongshu.com/explore/6b02cc1b000000002b0002ff",
+    "tags": [
+      "prediction",
+      "regression",
+      "scatter",
+      "residual",
+      "marginal",
+      "histogram"
+    ],
+    "borrow": "主散点与残差同宽，顶部和右侧的直方图紧贴各自的变量范围。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "demo-diagnostics.png",
+    "example_label": "预测值、边缘分布和残差"
+  },
+  {
+    "id": "XHS-02",
+    "title": "Accept · 图 2 · 特征重要性",
+    "source": "https://www.xiaohongshu.com/explore/6b02cc1b000000002b0002ff",
+    "tags": [
+      "shap",
+      "beeswarm",
+      "ranking",
+      "bar"
+    ],
+    "borrow": "浅色均值条与带方向的蜂群点共用行，顶部和底部的横轴各标单位。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "sensor-panel.png",
+    "example_label": "分组误差和样本贡献"
+  },
+  {
+    "id": "XHS-03",
+    "title": "Accept · 图 3 · 单变量依赖",
+    "source": "https://www.xiaohongshu.com/explore/6b02cc1b000000002b0002ff",
+    "tags": [
+      "shap",
+      "dependence",
+      "curve",
+      "marginal"
+    ],
+    "borrow": "让分界线连接上方分布和下方曲线，金色单点只标需要核读的转折。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "calibration-panel.png",
+    "example_label": "预报校准和误差分解"
+  },
+  {
+    "id": "XHS-04",
+    "title": "Accept · 图 4 · 依赖小多图",
+    "source": "https://www.xiaohongshu.com/explore/6b02cc1b000000002b0002ff",
+    "tags": [
+      "shap",
+      "dependence",
+      "small-multiples"
+    ],
+    "borrow": "保持相同的变量顺序、参考线和面板间距，按实际变量数结束最后一行。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "pulse-panel.png",
+    "example_label": "按触发时刻对齐脉冲"
+  },
+  {
+    "id": "XHS-05",
+    "title": "Accept · 图 5 · 主效应与交互",
+    "source": "https://www.xiaohongshu.com/explore/6b02cc1b000000002b0002ff",
+    "tags": [
+      "interaction",
+      "bar",
+      "grouped"
+    ],
+    "borrow": "每组两根柱从共同零点起，图例只出现一次。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "reference-panel.png",
+    "example_label": "相机设置与测量指标"
+  },
+  {
+    "id": "XHS-06",
+    "title": "Accept · 图 6 · 互补三角矩阵",
+    "source": "https://www.xiaohongshu.com/explore/6b02cc1b000000002b0002ff",
+    "tags": [
+      "matrix",
+      "heatmap",
+      "distribution",
+      "interaction",
+      "custom"
+    ],
+    "borrow": "用矩阵上下三角分别编码查值和分布，行列次序完全相同。两种数值另配色键。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "blur-panel.png",
+    "example_label": "图像模糊与分类变化"
+  },
+  {
+    "id": "XHS-07",
+    "title": "Accept · 图 7 · 变量对",
+    "source": "https://www.xiaohongshu.com/explore/6b02cc1b000000002b0002ff",
+    "tags": [
+      "interaction",
+      "scatter",
+      "comparison"
+    ],
+    "borrow": "共用线型键，局部色条分别对齐各自的散点轴。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "spectrum-panel.png",
+    "example_label": "光谱随时间的变化"
+  },
+  {
+    "id": "XHS-08",
+    "title": "Accept · 图 8 · 双重编码网络",
+    "source": "https://www.xiaohongshu.com/explore/6b02cc1b000000002b0002ff",
+    "tags": [
+      "network",
+      "interaction",
+      "custom"
+    ],
+    "borrow": "节点面积与边宽分别度量两个量，两个键分开且与对应图元一致。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "biology-panel.png",
+    "example_label": "细胞状态转移和分类计数"
+  },
+  {
+    "id": "XHS-09",
+    "title": "Accept · 图 9 · 单例贡献",
+    "source": "https://www.xiaohongshu.com/explore/6b02cc1b000000002b0002ff",
+    "tags": [
+      "shap",
+      "force",
+      "waterfall"
+    ],
+    "borrow": "把各例的基线、预测和正负方向放在相同位置，方便逐行核读。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "fragments-panel.png",
+    "example_label": "长度分布和区间贡献"
+  },
+  {
+    "id": "XHS-10",
+    "title": "Accept · 图 10 · 二维依赖",
+    "source": "https://www.xiaohongshu.com/explore/6b02cc1b000000002b0002ff",
+    "tags": [
+      "pdp",
+      "contour",
+      "heatmap"
+    ],
+    "borrow": "共享横轴和可比较的色阶，标出支持范围，保留真实阶梯变化。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "urban-panel.png",
+    "example_label": "夜间温度的空间变化"
+  },
+  {
+    "id": "XHS-11",
+    "title": "Accept · 图 11 · 矩阵与双向汇总",
+    "source": "https://www.xiaohongshu.com/explore/6b02cc1b000000002b0002ff",
+    "tags": [
+      "matrix",
+      "heatmap",
+      "tracks",
+      "marginal",
+      "shap",
+      "custom"
+    ],
+    "borrow": "顶部沿列画窄轨道，右侧按行加短条。使用同一个排列索引，外侧单独给色条。",
+    "kinds": [
+      "plot",
+      "panel"
+    ],
+    "example": "drift-panel.png",
+    "example_label": "天平漂移与逐次测量"
+  }
+]

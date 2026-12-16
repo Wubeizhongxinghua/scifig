@@ -1,0 +1,43 @@
+{
+  "page_mm": [183, 163],
+  "references": ["V2-F1", "J8-F4"],
+  "design": [
+    "V2-F1 aligns each interval with a square scaled by weight and puts a summary diamond below the centers. Show two diamonds for two target populations and state the number of images behind each weight.",
+    "J8-F4 gives the main comparison the full width and shares a baseline across supporting plots. Replace the paired measurements with center rates from independent samples and keep all centers in descending order of volume."
+  ],
+  "panels": [
+    {
+      "id": "A",
+      "role": "standard",
+      "chart": "Forest plot of error rate differences with counts, image shares and two fixed-center summaries",
+      "box_mm": [0, 0, 183, 77]
+    },
+    {
+      "id": "B",
+      "role": "standard",
+      "chart": "Absolute error rates by algorithm and center",
+      "box_mm": [0, 77, 60, 46]
+    },
+    {
+      "id": "C",
+      "role": "standard",
+      "chart": "Cumulative weights for the largest centers under each policy",
+      "box_mm": [60, 77, 57, 46]
+    },
+    {
+      "id": "D",
+      "role": "standard",
+      "chart": "Pooled point estimates after omitting each center and renormalizing the weights",
+      "box_mm": [117, 77, 66, 46]
+    },
+    {
+      "id": "E",
+      "role": "custom",
+      "chart": "Additive decomposition of the gap between the two pooled error differences",
+      "box_mm": [0, 123, 183, 40],
+      "question": "Which centers explain the gap when the target changes from equal centers to equal images?",
+      "encoding": "Start at the mean across centers. Each floating bar adds the center's change in weight times its error difference. Read the signed term above that column and trace the steps to the image mean. The intermediate levels are partial sums, not new weighted averages.",
+      "alternatives": "A pair of ranked bars compares weights but hides the effect direction. An additive bridge with a row of signed terms identifies how both the weight change and the center difference contribute to the gap."
+    }
+  ]
+}

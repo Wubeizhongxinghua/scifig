@@ -1,0 +1,133 @@
+{
+  "page_mm": [
+    183,
+    168
+  ],
+  "references": [
+    "J8-F3",
+    "XHS-11"
+  ],
+  "adaptation": [
+    "Keep a wide measurement field and narrow summaries across two tiers as in J8-F3. Use the same physical positions for length bins in the mean profiles and the matrix.",
+    "Align every right-hand track with the same row permutation as in XHS-11. Sort by paired change in short fraction instead of absolute signal. The map is centered at zero, in percentage points per 2 bp.",
+    "Each synthetic pair is equally weighted, regardless of its two independent fragment counts. No pairing of individual fragments is assumed."
+  ],
+  "panels": [
+    {
+      "id": "A",
+      "role": "standard",
+      "chart": "Mean length profiles with between-sample standard deviations",
+      "box_mm": [
+        0,
+        0,
+        96,
+        47
+      ]
+    },
+    {
+      "id": "B",
+      "role": "standard",
+      "chart": "Paired short fractions, with medians",
+      "box_mm": [
+        96,
+        0,
+        41,
+        47
+      ]
+    },
+    {
+      "id": "C",
+      "role": "standard",
+      "chart": "Paired changes in median length versus short fraction",
+      "box_mm": [
+        137,
+        0,
+        46,
+        47
+      ]
+    },
+    {
+      "id": "D",
+      "role": "standard",
+      "chart": "Difference in normalized counts by sample pair and length bin",
+      "box_mm": [
+        0,
+        47,
+        96,
+        73
+      ]
+    },
+    {
+      "id": "E",
+      "role": "custom",
+      "chart": "Contributions to the short-fraction change",
+      "box_mm": [
+        96,
+        47,
+        41,
+        73
+      ],
+      "question": "How do gains and losses in the two short bins combine within each pair?",
+      "encoding": "Bars grow to either side of zero. Stack components of the same sign, start opposing components at zero, and mark the signed sum with a black tick. Sort all three tracks by that sum.",
+      "alternative": "A stacked 100% bar cannot show negative contributions or the cancellation of gains and losses."
+    },
+    {
+      "id": "F",
+      "role": "standard",
+      "chart": "Reference and repeat library depth on the same rows",
+      "box_mm": [
+        137,
+        47,
+        46,
+        73
+      ]
+    },
+    {
+      "id": "G",
+      "role": "standard",
+      "chart": "Changes in five length quantiles across pairs",
+      "box_mm": [
+        0,
+        120,
+        48,
+        48
+      ]
+    },
+    {
+      "id": "H",
+      "role": "standard",
+      "chart": "Mean shift in cumulative fraction over varying length limits",
+      "box_mm": [
+        48,
+        120,
+        46,
+        48
+      ]
+    },
+    {
+      "id": "I",
+      "role": "standard",
+      "chart": "Number of pairs with increased fraction at five limits",
+      "box_mm": [
+        94,
+        120,
+        39,
+        48
+      ]
+    },
+    {
+      "id": "J",
+      "role": "custom",
+      "chart": "Length-window mass balance",
+      "box_mm": [
+        133,
+        120,
+        50,
+        48
+      ],
+      "question": "Where does the change below 150 bp reappear in the rest of the distribution?",
+      "encoding": "Start at zero. Each floating step spans the mean signed change in a disjoint window. A connector preserves the cumulative level. The final edge returns to zero because each profile sums to one.",
+      "alternative": "Plotting just two overlaid distributions makes it difficult to trace how the changes cancel across windows."
+    }
+  ]
+}

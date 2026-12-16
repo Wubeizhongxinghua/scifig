@@ -1,0 +1,129 @@
+{
+  "page_mm": [
+    183,
+    168
+  ],
+  "references": [
+    "J8-F3",
+    "J8-F2"
+  ],
+  "adaptation": "A narrow reference anchors a wider group view. Aligned comparison axes preserve the selected order. Adapt to continuous spectral coordinates.",
+  "panels": [
+    {
+      "id": "a",
+      "chart": "Ternary transect",
+      "role": "custom",
+      "box_mm": [
+        2,
+        1,
+        56,
+        60
+      ],
+      "question": "Which mixtures trace the ethanol gradient at fixed glycerol?",
+      "encoding": "Locate all compositions at barycentric coordinates, follow the dashed line at 20% glycerol and trace three selected formulations to the spectra.",
+      "alternative": "Separate component bars hide the feasible ternary region."
+    },
+    {
+      "id": "b",
+      "chart": "Mean spectra and spread",
+      "role": "standard",
+      "box_mm": [
+        58,
+        1,
+        53,
+        60
+      ]
+    },
+    {
+      "id": "c",
+      "chart": "Composition and spectral atlas",
+      "role": "custom",
+      "box_mm": [
+        111,
+        1,
+        71,
+        60
+      ],
+      "question": "Does the spectral band shift smoothly across the full set of mixtures?",
+      "encoding": "Read each horizontal composition bar and its aligned absorption spectrum. Sort by mean replicate peak, mark M1 to M3 on matching rows.",
+      "alternative": "Superimposing 25 spectra hides the identity of adjacent peaks."
+    },
+    {
+      "id": "d",
+      "chart": "Peak-normalized spectra",
+      "role": "standard",
+      "box_mm": [
+        2,
+        62,
+        45,
+        49
+      ]
+    },
+    {
+      "id": "e",
+      "chart": "Replicate peaks",
+      "role": "standard",
+      "box_mm": [
+        47,
+        62,
+        45,
+        49
+      ]
+    },
+    {
+      "id": "f",
+      "chart": "Fixed-glycerol peak positions",
+      "role": "standard",
+      "box_mm": [
+        92,
+        62,
+        45,
+        49
+      ]
+    },
+    {
+      "id": "g",
+      "chart": "Fixed-glycerol peak heights",
+      "role": "standard",
+      "box_mm": [
+        137,
+        62,
+        45,
+        49
+      ]
+    },
+    {
+      "id": "h",
+      "chart": "Bandwidth against peak position",
+      "role": "standard",
+      "box_mm": [
+        2,
+        112,
+        64,
+        50
+      ]
+    },
+    {
+      "id": "i",
+      "chart": "Linear mixture fit",
+      "role": "standard",
+      "box_mm": [
+        66,
+        112,
+        53,
+        50
+      ]
+    },
+    {
+      "id": "j",
+      "chart": "Signed errors by glycerol",
+      "role": "standard",
+      "box_mm": [
+        119,
+        112,
+        63,
+        50
+      ]
+    }
+  ]
+}

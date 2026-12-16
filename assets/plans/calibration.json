@@ -1,0 +1,74 @@
+{
+  "page_mm": [
+    183,
+    147
+  ],
+  "references": [
+    "XHS-01",
+    "J8-F4"
+  ],
+  "design": [
+    "XHS-01 aligns the marginal histogram and signed errors to a square prediction plot. Group binary outcomes by forecast probability and show observed fractions with pointwise Wilson intervals.",
+    "J8-F4 places small comparisons on a shared baseline and joins a broad view to a compact summary. Align the temperature fit with paired score gains and link a probability ruler to the actual outcomes for each alert group."
+  ],
+  "panels": [
+    {
+      "id": "A",
+      "role": "standard",
+      "chart": "Reliability curves with aligned forecast frequencies and signed calibration gaps",
+      "box_mm": [
+        0,
+        0,
+        79,
+        110
+      ]
+    },
+    {
+      "id": "B",
+      "role": "standard",
+      "chart": "Mean log loss over temperature on separate calibration days",
+      "box_mm": [
+        79,
+        0,
+        52,
+        51
+      ]
+    },
+    {
+      "id": "C",
+      "role": "standard",
+      "chart": "Paired differences in Brier score by raw probability and overall",
+      "box_mm": [
+        131,
+        0,
+        52,
+        51
+      ]
+    },
+    {
+      "id": "D",
+      "role": "standard",
+      "chart": "Empirical proportion of test forecasts issuing an alert at each threshold",
+      "box_mm": [
+        79,
+        51,
+        104,
+        59
+      ]
+    },
+    {
+      "id": "E",
+      "role": "custom",
+      "chart": "Matched probability scales with outcomes of the original alerts",
+      "box_mm": [
+        0,
+        110,
+        183,
+        37
+      ],
+      "question": "Which raw alerts fall below 70% after calibration, and how often did it rain on those days?",
+      "encoding": "Follow the boundary of each ribbon from the raw to the calibrated probability scale above 50%. Width measures probability range. At right, bar length counts original alerts for each decision and the two segments count wet and dry outcomes.",
+      "alternatives": "A transition matrix counts changed alerts but hides the old cutoff corresponding to 70%. Paired probability rulers retain both cutoffs and connect each decision to the observed outcomes."
+    }
+  ]
+}

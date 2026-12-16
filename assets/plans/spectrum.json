@@ -1,0 +1,134 @@
+{
+  "page_mm": [
+    183,
+    170
+  ],
+  "references": [
+    "J8-F3",
+    "J8-F4",
+    "XHS-11"
+  ],
+  "adaptation": [
+    "Use the same wide and narrow split across two rows as in J8-F3 and align smaller endpoint views on a common baseline as in J8-F4.",
+    "Align the map with a profile on the wavelength axis and another profile on the delay axis. Place the continuous color scale outside the data.",
+    "Replace the sorted columns of XHS-11 with midpoint boundaries on the irregular physical time grid."
+  ],
+  "panels": [
+    {
+      "id": "A",
+      "role": "standard",
+      "chart": "Transient absorption map",
+      "box_mm": [
+        0,
+        0,
+        110,
+        56
+      ]
+    },
+    {
+      "id": "B",
+      "role": "standard",
+      "chart": "Spectra at three sampled delays",
+      "box_mm": [
+        110,
+        0,
+        73,
+        56
+      ]
+    },
+    {
+      "id": "C",
+      "role": "standard",
+      "chart": "Band means across all delays",
+      "box_mm": [
+        0,
+        56,
+        110,
+        40
+      ]
+    },
+    {
+      "id": "D",
+      "role": "custom",
+      "chart": "Peak and half-amplitude tracks",
+      "box_mm": [
+        110,
+        56,
+        73,
+        40
+      ],
+      "question": "How long after each absolute peak does its band first fall to half amplitude?",
+      "encoding": "Each row follows the normalized magnitude on its own baseline. A colored span links the peak symbol to a terminal tick at the first later sample at or below half the peak. Text gives the elapsed time.",
+      "alternative": "A bar of elapsed times loses the delay of each peak."
+    },
+    {
+      "id": "E",
+      "role": "standard",
+      "chart": "Initial rise relative to each absolute peak",
+      "box_mm": [
+        0,
+        96,
+        61,
+        37
+      ]
+    },
+    {
+      "id": "F",
+      "role": "standard",
+      "chart": "Difference between the two positive bands",
+      "box_mm": [
+        61,
+        96,
+        61,
+        37
+      ]
+    },
+    {
+      "id": "G",
+      "role": "custom",
+      "chart": "Two-band trajectory with time landmarks",
+      "box_mm": [
+        122,
+        96,
+        61,
+        37
+      ],
+      "question": "How do the two positive bands vary together as the spectrum shifts?",
+      "encoding": "Each vertex pairs the mean at 572 nm on x with the simultaneous mean at 632 nm on y. Arrows follow increasing delay. Symbols identify the same snapshots as in the map.",
+      "alternative": "Separate delay curves show the amplitudes but hide the two paths through the same 572 nm response."
+    },
+    {
+      "id": "H",
+      "role": "standard",
+      "chart": "Wavelength of the spectral maximum",
+      "box_mm": [
+        0,
+        133,
+        61,
+        37
+      ]
+    },
+    {
+      "id": "I",
+      "role": "standard",
+      "chart": "Positive, negative and net wavelength integrals",
+      "box_mm": [
+        61,
+        133,
+        61,
+        37
+      ]
+    },
+    {
+      "id": "J",
+      "role": "standard",
+      "chart": "Signed integral from 0 to 12 ps",
+      "box_mm": [
+        122,
+        133,
+        61,
+        37
+      ]
+    }
+  ]
+}

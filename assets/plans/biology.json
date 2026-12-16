@@ -1,0 +1,129 @@
+{
+  "page_mm": [
+    183,
+    168
+  ],
+  "references": [
+    "J8-F4",
+    "J8-F3"
+  ],
+  "adaptation": "Keep raw paired points in front of thin links. Place a narrow summary beside the long row-level view. Use matched wells as the statistical unit.",
+  "panels": [
+    {
+      "id": "a",
+      "chart": "Pooled cell flow",
+      "role": "custom",
+      "box_mm": [
+        2,
+        1,
+        64,
+        55
+      ],
+      "question": "How many cells persist or change state?",
+      "encoding": "Widths preserve pooled matched counts between the two endpoints. Endpoint totals and counts on the two persistent bands allow arithmetic checks.",
+      "alternative": "Marginal bars alone hide opposing flows."
+    },
+    {
+      "id": "b",
+      "chart": "Conditional transition matrix",
+      "role": "standard",
+      "box_mm": [
+        66,
+        1,
+        44,
+        55
+      ]
+    },
+    {
+      "id": "c",
+      "chart": "Directional counts by well",
+      "role": "custom",
+      "box_mm": [
+        110,
+        1,
+        72,
+        55
+      ],
+      "question": "Which wells contribute opposing flows and what is the balance?",
+      "encoding": "Each mark represents one switching cell. Count leftward losses and rightward gains along each well row. Match to the well total and signed count.",
+      "alternative": "Summing net counts discards turnover in both directions."
+    },
+    {
+      "id": "d",
+      "chart": "Paired active fractions",
+      "role": "standard",
+      "box_mm": [
+        2,
+        57,
+        52,
+        51
+      ]
+    },
+    {
+      "id": "e",
+      "chart": "Paired conditional rates",
+      "role": "standard",
+      "box_mm": [
+        54,
+        57,
+        52,
+        51
+      ]
+    },
+    {
+      "id": "f",
+      "chart": "Any switch by well",
+      "role": "standard",
+      "box_mm": [
+        106,
+        57,
+        76,
+        51
+      ]
+    },
+    {
+      "id": "g",
+      "chart": "Baseline against net shift",
+      "role": "standard",
+      "box_mm": [
+        2,
+        109,
+        45,
+        53
+      ]
+    },
+    {
+      "id": "h",
+      "chart": "Size and direction imbalance",
+      "role": "standard",
+      "box_mm": [
+        47,
+        109,
+        45,
+        53
+      ]
+    },
+    {
+      "id": "i",
+      "chart": "Net shift by well",
+      "role": "standard",
+      "box_mm": [
+        92,
+        109,
+        45,
+        53
+      ]
+    },
+    {
+      "id": "j",
+      "chart": "Bootstrap distribution",
+      "role": "standard",
+      "box_mm": [
+        137,
+        109,
+        45,
+        53
+      ]
+    }
+  ]
+}

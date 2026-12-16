@@ -1,0 +1,62 @@
+[
+  {
+    "id": "WF-09",
+    "file": "calibration-workflow.en.png",
+    "source": "scifig · examples/draw_calibration.py · en",
+    "title": "Forecast calibration and independent evaluation",
+    "tags": [
+      "calibration",
+      "validation",
+      "split",
+      "parallel",
+      "held-out",
+      "reliability",
+      "forecast",
+      "english",
+      "workflow",
+      "branching"
+    ],
+    "borrow": "固定模型的分数分两路。上路用校准集拟合温度，只有锁定后的参数传到测试集。下路用同一例预报说明阈值变化，在最右侧另列测试集总体评分。训练阶段为概念示意，其余为模拟值。",
+    "kinds": [
+      "schematic"
+    ],
+    "pixels": [
+      4320,
+      1368
+    ],
+    "sha256": "4a4c2d5ad5fba3bc92c22fa6db1fa56fbf4eeba53d21e0b48a528eea3992de04",
+    "format": "example",
+    "svg": "calibration-workflow.en.svg",
+    "svg_sha256": "bbc6324855d39ff9f8a1ae4d799ba7f32d16fe16acf7be3b5d7da27f26203ed1"
+  },
+  {
+    "id": "WF-10",
+    "file": "calibration-workflow.zh-CN.png",
+    "source": "scifig · examples/draw_calibration.py · zh-CN",
+    "title": "预报校准与独立评价",
+    "tags": [
+      "calibration",
+      "validation",
+      "split",
+      "parallel",
+      "held-out",
+      "reliability",
+      "forecast",
+      "chinese",
+      "workflow",
+      "branching"
+    ],
+    "borrow": "固定模型的分数分两路。上路用校准集拟合温度，只有锁定后的参数传到测试集。下路用同一例预报说明阈值变化，在最右侧另列测试集总体评分。训练阶段为概念示意，其余为模拟值。",
+    "kinds": [
+      "schematic"
+    ],
+    "pixels": [
+      4320,
+      1368
+    ],
+    "sha256": "6430298ac9aca8372ed6d51baf07e3623514fe559579c587c64a49819a803551",
+    "format": "example",
+    "svg": "calibration-workflow.zh-CN.svg",
+    "svg_sha256": "53b04f434cdd55908ce46e4a9e8b156aa2bd1e080fa407ed38cb4e9d1ac5cb34"
+  }
+]

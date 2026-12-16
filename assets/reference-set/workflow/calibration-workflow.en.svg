@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="342" viewBox="0 0 1080 342" lang="en" role="img" aria-labelledby="title desc">
+  <title id="title">Calibrating next-day rain forecasts</title>
+  <desc id="desc">The simulation starts with a trained model. Fit one temperature by minimizing log loss on independent calibration forecasts. Hold it fixed for testing. The dashed line marks the alert threshold for one example. Brier scores summarize all test cases.</desc>
+  <rect x="0" y="0" width="1080" height="342" fill="white" />
+  <g id="separate-training-set">
+    <text x="24" y="32" fill="#203245" font-size="22" font-weight="700" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Train on separate data</text>
+    <path d="M24 45 H301" stroke="#c6d0d5" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="24" y="75" fill="#536477" font-size="17" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Simulated next-day rain forecasts</text>
+    <g id="weather-records">
+      <path d="M25 180 l80 0 29 41 -80 0 Z" stroke="#507997" stroke-width="1.2" fill="#e8f1f7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M25 169 l80 0 29 41 -80 0 Z" stroke="#507997" stroke-width="1.2" fill="#e8f1f7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M25 158 l80 0 29 41 -80 0 Z" stroke="#507997" stroke-width="1.2" fill="#e8f1f7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M36 159 Q47 169 64 169 T91 176 T121 198" stroke="#507997" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M32 167 Q46 177 61 176 T85 184 T107 198" stroke="#507997" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M43 182 Q62 180 69 187 T93 198" stroke="#507997" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M81 159 Q84 164 100 168 T125 188" stroke="#507997" stroke-width="1.1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="60" cy="176" r="3.1" fill="#fff" stroke="#2f796e" stroke-width="1.8" />
+      <circle cx="91" cy="176" r="3.1" fill="#fff" stroke="#2f796e" stroke-width="1.8" />
+      <circle cx="85" cy="195" r="3.1" fill="#fff" stroke="#2f796e" stroke-width="1.8" />
+      <circle cx="102" cy="168" r="3.1" fill="#fff" stroke="#2f796e" stroke-width="1.8" />
+      <circle cx="88" cy="114" r="14" fill="#DAAA4D" stroke="none" stroke-width="1.2" />
+      <path d="M88 96 V92" stroke="#DAAA4D" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="rotate(0 88 114)" />
+      <path d="M88 96 V92" stroke="#DAAA4D" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="rotate(45 88 114)" />
+      <path d="M88 96 V92" stroke="#DAAA4D" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="rotate(90 88 114)" />
+      <path d="M88 96 V92" stroke="#DAAA4D" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="rotate(135 88 114)" />
+      <path d="M88 96 V92" stroke="#DAAA4D" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="rotate(180 88 114)" />
+      <path d="M88 96 V92" stroke="#DAAA4D" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="rotate(225 88 114)" />
+      <path d="M88 96 V92" stroke="#DAAA4D" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="rotate(270 88 114)" />
+      <path d="M88 96 V92" stroke="#DAAA4D" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="rotate(315 88 114)" />
+      <path d="M47 136 a11 11 0 0 1 0 -22 a17 17 0 0 1 33 1 a11 11 0 0 1 0 21 Z" stroke="#507997" stroke-width="1.35" fill="#e8f1f7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M42 132 Q44 134 48 134 H80 Q88 134 89 127" stroke="#b4cdde" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M51 141 l-4 9" stroke="#507997" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M64 141 l-4 9" stroke="#507997" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M77 141 l-4 9" stroke="#507997" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g id="frozen-model">
+      <path d="M139 173 H178 M171 169 l7 4 -7 4" stroke="#586c7c" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M191 190 l23 -13 H282 l-23 13 Z" stroke="#507997" stroke-width="1.1" fill="#e8f1f7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M191 190 h68 v9 h-68 Z" stroke="#507997" stroke-width="1.1" fill="#b4cdde" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M259 190 l23 -13 v9 l-23 13 Z" stroke="#507997" stroke-width="1.1" fill="#507997" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M191 174 l23 -13 H282 l-23 13 Z" stroke="#507997" stroke-width="1.1" fill="#e8f1f7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M191 174 h68 v9 h-68 Z" stroke="#507997" stroke-width="1.1" fill="#b4cdde" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M259 174 l23 -13 v9 l-23 13 Z" stroke="#507997" stroke-width="1.1" fill="#507997" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M191 158 l23 -13 H282 l-23 13 Z" stroke="#507997" stroke-width="1.1" fill="#e8f1f7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M191 158 h68 v9 h-68 Z" stroke="#507997" stroke-width="1.1" fill="#b4cdde" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M259 158 l23 -13 v9 l-23 13 Z" stroke="#507997" stroke-width="1.1" fill="#507997" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M191 142 l23 -13 H282 l-23 13 Z" stroke="#507997" stroke-width="1.1" fill="#e8f1f7" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M191 142 h68 v9 h-68 Z" stroke="#507997" stroke-width="1.1" fill="#b4cdde" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M259 142 l23 -13 v9 l-23 13 Z" stroke="#507997" stroke-width="1.1" fill="#507997" stroke-linecap="round" stroke-linejoin="round" />
+      <g transform="translate(266 185)">
+        <path d="M-8 0 V-7 a8 8 0 0 1 16 0 V0" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M-8 0 V-7 a8 8 0 0 1 16 0 V0" stroke="#315979" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        <rect x="-13" y="-2" width="26" height="21" rx="4" fill="#315979" stroke="white" stroke-width="1.8" />
+        <circle cx="0" cy="6" r="2.6" fill="#fff" stroke="none" stroke-width="1.2" />
+        <path d="M0 6 V12" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+    </g>
+    <text x="81" y="249" fill="#203245" font-size="17" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">Past weather</text>
+    <text x="81" y="273" fill="#536477" font-size="16" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">and rainfall</text>
+    <text x="236" y="249" fill="#203245" font-size="17" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">Frozen model</text>
+    <text x="236" y="273" fill="#536477" font-size="16" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">Output logit z</text>
+    <path d="M24 293 H301" stroke="#c6d0d5" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="24" y="320" fill="#536477" font-size="16" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">All three sets are disjoint.</text>
+    <path d="M291 173 H305 q12 0 12 -12 V121 q0 -12 12 -12 H353 M346 105 l7 4 -7 4" stroke="#586c7c" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M291 173 H305 q12 0 12 12 V271 q0 12 12 12 H353 M346 279 l7 4 -7 4" stroke="#586c7c" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <g id="calibration-set">
+    <text x="366" y="32" fill="#203245" font-size="22" font-weight="700" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Fit temperature T on the calibration set</text>
+    <text x="1056" y="32" fill="#536477" font-size="17" font-weight="500" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">n = 6,000</text>
+    <path d="M366 45 H1056" stroke="#c6d0d5" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="401" y="71" fill="#203245" font-size="16" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">Logit z</text>
+    <text x="481" y="71" fill="#203245" font-size="16" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">Rain</text>
+    <path d="M366 79 H514" stroke="#c6d0d5" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="401" y="98" fill="#536477" font-size="16" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">−3.36</text>
+    <text x="481" y="98" fill="#536477" font-size="16" font-weight="550" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">No</text>
+    <path d="M366 105 H514" stroke="#c6d0d5" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="401" y="124" fill="#536477" font-size="16" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">0.55</text>
+    <text x="481" y="124" fill="#2f796e" font-size="16" font-weight="550" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">Yes</text>
+    <path d="M366 131 H514" stroke="#c6d0d5" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="401" y="150" fill="#536477" font-size="16" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">−7.65</text>
+    <text x="481" y="150" fill="#536477" font-size="16" font-weight="550" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">No</text>
+    <path d="M531 109 H574 M567 105 l7 4 -7 4" stroke="#586c7c" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <g id="calibration-log-loss">
+      <text x="684" y="70" fill="#203245" font-size="16" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">Mean log loss</text>
+      <path d="M623 79 V141 H771" stroke="#586c7c" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M619 136.29999999999998 H771" stroke="#c6d0d5" stroke-width="0.85" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4" />
+      <text x="614" y="141.29999999999998" fill="#536477" font-size="14" font-weight="400" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">0.55</text>
+      <path d="M619 89.30000000000001 H771" stroke="#c6d0d5" stroke-width="0.85" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4" />
+      <text x="614" y="94.30000000000001" fill="#536477" font-size="14" font-weight="400" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">0.65</text>
+      <text x="623" y="159" fill="#536477" font-size="14" font-weight="400" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">1</text>
+      <text x="697" y="159" fill="#536477" font-size="14" font-weight="400" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">3</text>
+      <text x="771" y="159" fill="#536477" font-size="14" font-weight="400" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">5</text>
+      <text x="789" y="146" fill="#203245" font-size="15" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">T</text>
+      <path d="M623.00,82.45 624.48,88.05 625.96,93.05 627.44,97.55 628.92,101.58 630.40,105.21 631.88,108.48 633.36,111.42 634.84,114.07 636.32,116.45 637.80,118.60 639.28,120.54 640.76,122.29 642.24,123.86 643.72,125.27 645.20,126.54 646.68,127.68 648.16,128.70 649.64,129.60 651.12,130.41 652.60,131.13 654.08,131.77 655.56,132.33 657.04,132.81 658.52,133.24 660.00,133.60 661.48,133.92 662.96,134.18 664.44,134.39 665.92,134.57 667.40,134.70 668.88,134.80 670.36,134.87 671.84,134.91 673.32,134.92 674.80,134.90 676.28,134.86 677.76,134.80 679.24,134.72 680.72,134.62 682.20,134.50 683.68,134.37 685.16,134.22 686.64,134.06 688.12,133.89 689.60,133.70 691.08,133.51 692.56,133.30 694.04,133.09 695.52,132.87 697.00,132.65 698.48,132.41 699.96,132.18 701.44,131.93 702.92,131.68 704.40,131.43 705.88,131.17 707.36,130.91 708.84,130.65 710.32,130.38 711.80,130.11 713.28,129.84 714.76,129.57 716.24,129.30 717.72,129.02 719.20,128.75 720.68,128.47 722.16,128.19 723.64,127.91 725.12,127.63 726.60,127.35 728.08,127.08 729.56,126.80 731.04,126.52 732.52,126.24 734.00,125.96 735.48,125.69 736.96,125.41 738.44,125.14 739.92,124.86 741.40,124.59 742.88,124.32 744.36,124.04 745.84,123.77 747.32,123.51 748.80,123.24 750.28,122.97 751.76,122.71 753.24,122.44 754.72,122.18 756.20,121.92 757.68,121.66 759.16,121.40 760.64,121.15 762.12,120.89 763.60,120.64 765.08,120.39 766.56,120.14 768.04,119.89 769.52,119.64 771.00,119.40" stroke="#2f796e" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M673.0790393884979 134.9169875793366 V141" stroke="#2f796e" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 3" />
+      <circle cx="673.0790393884979" cy="134.9169875793366" r="4.8" fill="#fff" stroke="#2f796e" stroke-width="2.2" />
+    </g>
+    <path d="M799 109 H843 M836 105 l7 4 -7 4" stroke="#586c7c" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <g transform="translate(883 88)">
+      <path d="M-8 0 V-7 a8 8 0 0 1 16 0 V0" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M-8 0 V-7 a8 8 0 0 1 16 0 V0" stroke="#315979" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="-13" y="-2" width="26" height="21" rx="4" fill="#315979" stroke="white" stroke-width="1.8" />
+      <circle cx="0" cy="6" r="2.6" fill="#fff" stroke="none" stroke-width="1.2" />
+      <path d="M0 6 V12" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <text x="969" y="97" fill="#315979" font-size="21" font-weight="700" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">T = 2.353</text>
+    <text x="954" y="137" fill="#203245" font-size="17" font-weight="450" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">p = sigmoid(z / T)</text>
+  </g>
+  <g id="independent-test-set">
+    <text x="366" y="195" fill="#203245" font-size="22" font-weight="700" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Use fixed T on the independent test set</text>
+    <text x="1056" y="195" fill="#536477" font-size="17" font-weight="500" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">n = 12,000</text>
+    <path d="M366 208 H1056" stroke="#c6d0d5" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="437" y="236" fill="#203245" font-size="16" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">Test case 36</text>
+    <text x="437" y="275" fill="#203245" font-size="18" font-weight="550" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">z = 0.900</text>
+    <text x="437" y="312" fill="#536477" font-size="16" font-weight="450" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">No rain observed</text>
+    <path d="M510 269 H548 M541 265 l7 4 -7 4" stroke="#586c7c" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="736" y="236" fill="#203245" font-size="16" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">Rain probability</text>
+    <text x="960" y="236" fill="#203245" font-size="16" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">Brier score (all cases)</text>
+    <path d="M855 221 V324" stroke="#c6d0d5" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="562" y="272" fill="#203245" font-size="16" font-weight="500" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Raw (T = 1)</text>
+    <rect x="661" y="262" width="114" height="8" fill="#e8f1f7" />
+    <rect x="661" y="262" width="81.057" height="8" fill="#B25048" />
+    <text x="840" y="272" fill="#B25048" font-size="17" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">71.1%</text>
+    <circle cx="910" cy="266" r="5.2" fill="#B25048" stroke="#B25048" stroke-width="2.1" />
+    <text x="974" y="272" fill="#203245" font-size="18" font-weight="500" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">0.1962</text>
+    <text x="562" y="312" fill="#203245" font-size="16" font-weight="500" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="start" data-scifig-text-role="body">Calibrated</text>
+    <rect x="661" y="302" width="114" height="8" fill="#e8f1f7" />
+    <rect x="661" y="302" width="67.772" height="8" fill="#315979" />
+    <text x="840" y="312" fill="#315979" font-size="17" font-weight="600" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="end" data-scifig-text-role="body">59.4%</text>
+    <rect x="905" y="301" width="10" height="10" fill="#315979" stroke="#315979" stroke-width="2.1" />
+    <text x="974" y="312" fill="#203245" font-size="18" font-weight="500" font-family="'DejaVu Sans Mono', Menlo, Consolas, monospace" text-anchor="middle" data-scifig-text-role="body">0.1811</text>
+    <path d="M740.8 250 V275 M740.8 297 V318" stroke="#586c7c" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3" />
+    <text x="740.8" y="291" fill="#536477" font-size="14" font-weight="550" font-family="Arial, 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif" text-anchor="middle" data-scifig-text-role="body">70% alert</text>
+  </g>
+</svg>

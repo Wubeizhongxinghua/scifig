@@ -1,0 +1,70 @@
+# scifig data-panel style (matplotlib >= 3.5)
+# Single column 3.4 in (85 mm), double column 7.0 in (180 mm).
+# Colours are written as rgb tuples because '#' starts a comment in mplstyle files.
+# Palette (hex): blue #527ba0, rust #a95340, green #2f796e, amber #9a702f,
+#                lilac #84698f, slate #536477, ink #203245.
+
+font.family: sans-serif
+font.sans-serif: Arial, Helvetica, DejaVu Sans, Noto Sans CJK SC, Microsoft YaHei, PingFang SC
+font.size: 8
+
+axes.titlesize: 9
+axes.labelsize: 8
+axes.titleweight: medium
+axes.labelweight: normal
+axes.linewidth: 0.8
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: False
+axes.axisbelow: True
+axes.prop_cycle: cycler("color", [(0.322,0.482,0.627),(0.663,0.325,0.251),(0.184,0.475,0.431),(0.604,0.439,0.184),(0.518,0.412,0.561),(0.325,0.392,0.467)])
+
+xtick.labelsize: 7
+ytick.labelsize: 7
+xtick.direction: out
+ytick.direction: out
+xtick.major.width: 0.8
+ytick.major.width: 0.8
+xtick.major.size: 3
+ytick.major.size: 3
+xtick.minor.size: 1.6
+ytick.minor.size: 1.6
+xtick.minor.width: 0.6
+ytick.minor.width: 0.6
+xtick.major.pad: 3
+ytick.major.pad: 3
+
+lines.linewidth: 1.2
+lines.markersize: 3.6
+lines.markeredgewidth: 0.8
+lines.solid_capstyle: round
+lines.dash_capstyle: round
+
+patch.linewidth: 0.8
+patch.edgecolor: (0.125,0.196,0.271)
+
+errorbar.capsize: 2.4
+
+legend.fontsize: 7.5
+legend.frameon: False
+legend.handlelength: 1.4
+legend.handletextpad: 0.5
+legend.borderaxespad: 0.4
+legend.labelspacing: 0.35
+
+scatter.edgecolors: "#203245"
+
+figure.dpi: 300
+figure.facecolor: white
+savefig.dpi: 300
+savefig.bbox: tight
+savefig.pad_inches: 0.02
+savefig.facecolor: white
+
+svg.fonttype: none
+pdf.fonttype: 42
+pdf.use14corefonts: False
+ps.fonttype: 42
+
+text.usetex: False
+axes.unicode_minus: True

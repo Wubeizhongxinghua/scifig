@@ -1,0 +1,81 @@
+# scifig print style — Nature-oriented defaults at final size.
+# Check the target journal; set figsize explicitly for the requested width and height.
+# Nature research figure guide: 5–7 pt text, with 8 pt bold lowercase panel letters.
+# Set panel letters explicitly, separately from axes titles.
+# Colours are rgb tuples because '#' starts a comment in mplstyle files.
+# Hex equivalents: #006699 #ED1C23 #47B4AB #F5BD5C #4499E7 #57625B
+
+font.family: sans-serif
+font.sans-serif: Arial, Helvetica, DejaVu Sans, Noto Sans CJK SC
+font.size: 5.5
+mathtext.fontset: custom
+mathtext.rm: Arial
+mathtext.it: Arial:italic
+mathtext.bf: Arial:bold
+mathtext.default: regular
+
+axes.titlesize: 7
+axes.labelsize: 7
+axes.titleweight: medium
+axes.titlepad: 3
+axes.labelpad: 2
+axes.linewidth: 0.25
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: False
+axes.axisbelow: True
+axes.unicode_minus: True
+axes.prop_cycle: cycler("color", [(0.0,0.4,0.6),(0.929,0.110,0.137),(0.278,0.706,0.671),(0.961,0.741,0.361),(0.267,0.6,0.906),(0.341,0.384,0.357)])
+
+xtick.labelsize: 5
+ytick.labelsize: 5
+xtick.direction: out
+ytick.direction: out
+xtick.major.width: 0.25
+ytick.major.width: 0.25
+xtick.major.size: 2.5
+ytick.major.size: 2.5
+xtick.minor.size: 1.5
+ytick.minor.size: 1.5
+xtick.minor.width: 0.25
+ytick.minor.width: 0.25
+xtick.major.pad: 1.5
+ytick.major.pad: 1.5
+
+lines.linewidth: 0.75
+lines.markersize: 2.2
+lines.markeredgewidth: 0.5
+lines.solid_capstyle: round
+lines.dash_capstyle: round
+
+patch.linewidth: 0.25
+patch.edgecolor: (0.125,0.196,0.271)
+
+errorbar.capsize: 1.2
+
+legend.fontsize: 5.5
+legend.frameon: False
+legend.handlelength: 1.2
+legend.handletextpad: 0.4
+legend.borderaxespad: 0.3
+legend.labelspacing: 0.25
+
+scatter.edgecolors: "#203245"
+
+grid.linewidth: 0.25
+grid.color: (0.82,0.82,0.82)
+grid.alpha: 1.0
+
+figure.dpi: 600
+figure.facecolor: white
+figure.figsize: 7.2047244094, 2.6
+savefig.dpi: 600
+savefig.bbox: standard
+savefig.facecolor: white
+
+svg.fonttype: none
+pdf.fonttype: 42
+pdf.use14corefonts: False
+ps.fonttype: 42
+
+text.usetex: False

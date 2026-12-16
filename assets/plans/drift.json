@@ -1,0 +1,134 @@
+{
+  "page_mm": [
+    183,
+    168
+  ],
+  "references": [
+    "J8-F4",
+    "J6-F3",
+    "XHS-11"
+  ],
+  "adaptation": [
+    "Follow J8-F4 in giving the overview the longest axis. Place the four smaller diagnostics on the same baseline.",
+    "Preserve the instrument order from individual observations to summaries as in J6-F3. Label the miniature records at their left edges.",
+    "Replace the matrix columns in XHS-11 with daily groups of six individual time points. All rows retain the same day spacing and the same milligram scale."
+  ],
+  "panels": [
+    {
+      "id": "A",
+      "role": "custom",
+      "chart": "Six readings of a check mass per day",
+      "box_mm": [
+        0,
+        0,
+        130,
+        52
+      ],
+      "question": "Which within-day patterns persist while the daily mean moves?",
+      "encoding": "Each instrument has its own zero line. Narrow coloured traces join the six readings of one day only. A small mark at the daily mean and a fine connecting line follow slower motion across days. A common scale bar gives the error in milligrams.",
+      "alternative": "A smoothed curve of all observations would confound the within-day sequence with the movement of daily means."
+    },
+    {
+      "id": "B",
+      "role": "standard",
+      "chart": "Fitted slope and two standard errors",
+      "box_mm": [
+        130,
+        0,
+        53,
+        52
+      ]
+    },
+    {
+      "id": "C",
+      "role": "standard",
+      "chart": "Within-day sample standard deviations",
+      "box_mm": [
+        0,
+        52,
+        46,
+        38
+      ]
+    },
+    {
+      "id": "D",
+      "role": "standard",
+      "chart": "Last reading minus first reading",
+      "box_mm": [
+        46,
+        52,
+        46,
+        38
+      ]
+    },
+    {
+      "id": "E",
+      "role": "standard",
+      "chart": "Distribution of daily means",
+      "box_mm": [
+        92,
+        52,
+        45,
+        38
+      ]
+    },
+    {
+      "id": "F",
+      "role": "standard",
+      "chart": "Daily deviations from the linear fit",
+      "box_mm": [
+        137,
+        52,
+        46,
+        38
+      ]
+    },
+    {
+      "id": "G",
+      "role": "standard",
+      "chart": "Mean-centred error by position in the run",
+      "box_mm": [
+        0,
+        90,
+        91,
+        39
+      ]
+    },
+    {
+      "id": "H",
+      "role": "standard",
+      "chart": "Root mean square difference of daily means by lag",
+      "box_mm": [
+        91,
+        90,
+        92,
+        39
+      ]
+    },
+    {
+      "id": "I",
+      "role": "custom",
+      "chart": "Exact squared error decomposition",
+      "box_mm": [
+        0,
+        129,
+        91,
+        39
+      ],
+      "question": "How much squared error comes from fixed bias, linear drift, residual day effects and within-day scatter?",
+      "encoding": "For each instrument the widths on a common squared-error axis add to the mean squared error. A bracket above the two day-level components joins them as a single between-day term. Aligned numbers at the right report its share of the total.",
+      "alternative": "Four independent bars lose the equality between squared error and the sum of the contributions."
+    },
+    {
+      "id": "J",
+      "role": "standard",
+      "chart": "Error after removing an initial offset or a daily offset",
+      "box_mm": [
+        91,
+        129,
+        92,
+        39
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mplconfig/
+.pytest_cache/
+
+# Generated figures and intermediate renders
+out/
+build/
+dist/
+*.pdf
+*.svg
+*.png
+*.jpg
+
+# Keep gallery assets
+!figures/*.png
+!figures/*.svg
+!figures/*-panel.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Reference images are tracked with their source catalog.
+!assets/reference-set/*/*.jpg
+!assets/reference-set/*/*.png
+!assets/reference-set/*/*.svg

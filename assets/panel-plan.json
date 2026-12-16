@@ -1,0 +1,128 @@
+{
+  "page_mm": [
+    184,
+    170
+  ],
+  "references": [
+    "J8-F4",
+    "J6-F3",
+    "XHS-11",
+    "S5-F2"
+  ],
+  "panels": [
+    {
+      "id": "A",
+      "role": "standard",
+      "chart": "Frame loss heatmap",
+      "box_mm": [
+        0,
+        0,
+        125,
+        45
+      ]
+    },
+    {
+      "id": "B",
+      "role": "standard",
+      "chart": "Pooled loss bars",
+      "box_mm": [
+        125,
+        0,
+        59,
+        45
+      ]
+    },
+    {
+      "id": "C",
+      "role": "standard",
+      "chart": "Paired localization RMSE",
+      "box_mm": [
+        0,
+        45,
+        62,
+        45
+      ]
+    },
+    {
+      "id": "D",
+      "role": "standard",
+      "chart": "Paired signal-to-noise ratio",
+      "box_mm": [
+        62,
+        45,
+        61,
+        45
+      ]
+    },
+    {
+      "id": "E",
+      "role": "standard",
+      "chart": "Paired energy per recording",
+      "box_mm": [
+        123,
+        45,
+        61,
+        45
+      ]
+    },
+    {
+      "id": "F",
+      "role": "custom",
+      "chart": "Aligned camera changes",
+      "box_mm": [
+        0,
+        90,
+        94,
+        80
+      ],
+      "question": "Which cameras traded more energy for a given reduction in error?",
+      "encoding": "Align outward error and energy axes on the same camera. Rank by error reduction and add the change in SNR to each row."
+    },
+    {
+      "id": "G",
+      "role": "standard",
+      "chart": "Change in RMSE and SNR",
+      "box_mm": [
+        94,
+        90,
+        45,
+        40
+      ]
+    },
+    {
+      "id": "H",
+      "role": "standard",
+      "chart": "Distribution of energy per retained frame",
+      "box_mm": [
+        139,
+        90,
+        45,
+        40
+      ]
+    },
+    {
+      "id": "I",
+      "role": "standard",
+      "chart": "Cumulative camera coverage by loss tolerance",
+      "box_mm": [
+        94,
+        130,
+        45,
+        40
+      ]
+    },
+    {
+      "id": "J",
+      "role": "custom",
+      "chart": "Attainable camera counts at joint limits",
+      "box_mm": [
+        139,
+        130,
+        45,
+        40
+      ],
+      "question": "How many cameras could operate within both limits if each could choose one mode?",
+      "encoding": "At each pair of upper bounds, take the union of qualifying modes within camera before counting cameras. Trace the first tested budget that covers half the cameras or more."
+    }
+  ]
+}

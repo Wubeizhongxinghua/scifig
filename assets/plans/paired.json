@@ -1,0 +1,30 @@
+{
+  "page_mm": [183, 154],
+  "references": ["V1-F4", "S5-F2", "J8-F4"],
+  "adaptation": "Keep V1-F4's common scale for the four distributions and S5-F2's links between matched values. Use J8-F4's full-width overview. Separate each box from the raw points, and align the pairs to physical microphone positions with a track for the barrier.",
+  "panels": [
+    {
+      "id": "A", "role": "custom", "box_mm": [1, 1, 181, 48],
+      "chart": "Microphone pairs with barrier geometry",
+      "question": "Where along a barrier do the two sound levels converge?",
+      "encoding": "Each vertical span joins readings from the same microphone. Follow the column up to the horizontal strip to check whether the position faces a wall or a gap. Strip lengths use the same metre scale as the microphones.",
+      "alternative": "A paired slope plot retains the change at each microphone but loses the distance to the nearest gap or end."
+    },
+    {
+      "id": "B", "role": "standard", "box_mm": [1, 50, 111, 58],
+      "chart": "Rainclouds of within-position reductions"
+    },
+    {
+      "id": "C", "role": "standard", "box_mm": [113, 50, 69, 58],
+      "chart": "Proportion of reductions meeting the example target"
+    },
+    {
+      "id": "D", "role": "standard", "box_mm": [1, 109, 111, 44],
+      "chart": "Pooled median and interquartile range by distance to the nearest opening or end"
+    },
+    {
+      "id": "E", "role": "standard", "box_mm": [113, 109, 69, 44],
+      "chart": "Paired fractions of microphones above 65 dBA"
+    }
+  ]
+}
